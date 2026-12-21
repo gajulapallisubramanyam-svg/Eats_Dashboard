@@ -207,3 +207,4 @@ git push
 
 - Never commit `.env` files. They are already in `.gitignore`.
 - Ports: `delivery_dash` uses **5050**, `eats_second_order` uses **8765**. Both can run at once.
+# Eats_Dashboard
