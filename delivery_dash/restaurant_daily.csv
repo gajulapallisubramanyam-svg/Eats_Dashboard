@@ -1,0 +1,2441 @@
+date,day_of_week,city_id,city_name,country,mega_region,online_restaurants,active_merchants_with_order,avg_orders_per_restaurant,restaurant_online_ratio,pct_restaurants_with_zero_orders
+2025-04-01,Tuesday,1,New York,United States,US & Canada,14991,10997,2.19,0.7336,0.2803
+2025-04-01,Tuesday,2,Los Angeles,United States,US & Canada,10755,7670,2.08,0.7132,0.2929
+2025-04-01,Tuesday,3,Chicago,United States,US & Canada,7649,5369,2.23,0.7019,0.2974
+2025-04-01,Tuesday,4,Toronto,Canada,US & Canada,5476,3841,2.17,0.7015,0.2866
+2025-04-01,Tuesday,5,Miami,United States,US & Canada,4654,3431,2.16,0.7373,0.2837
+2025-04-01,Tuesday,6,London,United Kingdom,EMEA,10945,7918,2.04,0.7234,0.2884
+2025-04-01,Tuesday,7,Paris,France,EMEA,8004,5885,2.09,0.7353,0.2885
+2025-04-01,Tuesday,8,Amsterdam,Netherlands,EMEA,3913,2804,2.06,0.7166,0.2906
+2025-04-01,Tuesday,9,Berlin,Germany,EMEA,4627,3347,2.2,0.7233,0.2853
+2025-04-01,Tuesday,10,Dubai,UAE,EMEA,5206,3720,2.21,0.7146,0.2909
+2025-04-01,Tuesday,11,São Paulo,Brazil,LatAm,12785,9354,2.1,0.7316,0.2994
+2025-04-01,Tuesday,12,Mexico City,Mexico,LatAm,8550,6246,2.12,0.7305,0.2802
+2025-04-01,Tuesday,13,Buenos Aires,Argentina,LatAm,4928,3607,2.24,0.7319,0.28
+2025-04-01,Tuesday,14,Bogotá,Colombia,LatAm,4120,2916,2.26,0.7078,0.2939
+2025-04-01,Tuesday,15,Lima,Peru,LatAm,3040,2158,2.1,0.71,0.2906
+2025-04-01,Tuesday,16,Tokyo,Japan,APAC,7185,5157,2.18,0.7177,0.29
+2025-04-01,Tuesday,17,Sydney,Australia,APAC,4597,3368,2.06,0.7327,0.2786
+2025-04-01,Tuesday,18,Singapore,Singapore,APAC,5708,3993,2.11,0.6995,0.2978
+2025-04-01,Tuesday,19,Jakarta,Indonesia,APAC,8647,6273,2.2,0.7255,0.2924
+2025-04-01,Tuesday,20,Mumbai,India,APAC,11747,8627,2.11,0.7344,0.2824
+2025-04-02,Wednesday,1,New York,United States,US & Canada,15046,10925,2.1,0.7261,0.2998
+2025-04-02,Wednesday,2,Los Angeles,United States,US & Canada,11218,7897,2.25,0.704,0.2939
+2025-04-02,Wednesday,3,Chicago,United States,US & Canada,7790,5557,2.09,0.7133,0.2992
+2025-04-02,Wednesday,4,Toronto,Canada,US & Canada,5695,4218,2.22,0.7406,0.2799
+2025-04-02,Wednesday,5,Miami,United States,US & Canada,4881,3602,2.1,0.738,0.2911
+2025-04-02,Wednesday,6,London,United Kingdom,EMEA,11605,8452,2.11,0.7283,0.2791
+2025-04-02,Wednesday,7,Paris,France,EMEA,8066,5693,2.19,0.7058,0.301
+2025-04-02,Wednesday,8,Amsterdam,Netherlands,EMEA,3868,2779,2.22,0.7184,0.2848
+2025-04-02,Wednesday,9,Berlin,Germany,EMEA,5162,3778,2.11,0.7318,0.2907
+2025-04-02,Wednesday,10,Dubai,UAE,EMEA,5239,3765,2.25,0.7187,0.2834
+2025-04-02,Wednesday,11,São Paulo,Brazil,LatAm,12907,9090,2.14,0.7043,0.2896
+2025-04-02,Wednesday,12,Mexico City,Mexico,LatAm,8923,6574,2.06,0.7368,0.2857
+2025-04-02,Wednesday,13,Buenos Aires,Argentina,LatAm,5020,3581,2.25,0.7133,0.301
+2025-04-02,Wednesday,14,Bogotá,Colombia,LatAm,4012,2880,2.25,0.7179,0.2823
+2025-04-02,Wednesday,15,Lima,Peru,LatAm,3208,2242,2.16,0.699,0.2791
+2025-04-02,Wednesday,16,Tokyo,Japan,APAC,7339,5361,2.24,0.7305,0.3004
+2025-04-02,Wednesday,17,Sydney,Australia,APAC,4642,3291,2.16,0.709,0.2978
+2025-04-02,Wednesday,18,Singapore,Singapore,APAC,5808,4064,2.14,0.6998,0.3013
+2025-04-02,Wednesday,19,Jakarta,Indonesia,APAC,8760,6238,2.07,0.7121,0.2873
+2025-04-02,Wednesday,20,Mumbai,India,APAC,12102,8909,2.21,0.7362,0.3009
+2025-04-03,Thursday,1,New York,United States,US & Canada,15826,11683,2.22,0.7382,0.2969
+2025-04-03,Thursday,2,Los Angeles,United States,US & Canada,11421,8076,2.11,0.7071,0.2904
+2025-04-03,Thursday,3,Chicago,United States,US & Canada,7666,5655,2.06,0.7377,0.2983
+2025-04-03,Thursday,4,Toronto,Canada,US & Canada,5947,4291,2.2,0.7216,0.3001
+2025-04-03,Thursday,5,Miami,United States,US & Canada,4828,3375,2.19,0.6991,0.2873
+2025-04-03,Thursday,6,London,United Kingdom,EMEA,11801,8349,2.09,0.7075,0.2849
+2025-04-03,Thursday,7,Paris,France,EMEA,8452,6213,2.24,0.7351,0.2787
+2025-04-03,Thursday,8,Amsterdam,Netherlands,EMEA,4094,2936,2.25,0.7171,0.2938
+2025-04-03,Thursday,9,Berlin,Germany,EMEA,4824,3403,2.1,0.7054,0.2841
+2025-04-03,Thursday,10,Dubai,UAE,EMEA,5428,3894,2.09,0.7173,0.2929
+2025-04-03,Thursday,11,São Paulo,Brazil,LatAm,13191,9629,2.24,0.73,0.292
+2025-04-03,Thursday,12,Mexico City,Mexico,LatAm,9276,6656,2.16,0.7175,0.2987
+2025-04-03,Thursday,13,Buenos Aires,Argentina,LatAm,5377,3908,2.17,0.7268,0.2946
+2025-04-03,Thursday,14,Bogotá,Colombia,LatAm,4245,3079,2.21,0.7254,0.2875
+2025-04-03,Thursday,15,Lima,Peru,LatAm,3270,2306,2.18,0.7052,0.2851
+2025-04-03,Thursday,16,Tokyo,Japan,APAC,7467,5376,2.2,0.72,0.2889
+2025-04-03,Thursday,17,Sydney,Australia,APAC,4952,3540,2.23,0.7149,0.2915
+2025-04-03,Thursday,18,Singapore,Singapore,APAC,6120,4498,2.2,0.7349,0.2965
+2025-04-03,Thursday,19,Jakarta,Indonesia,APAC,9131,6436,2.18,0.7048,0.2802
+2025-04-03,Thursday,20,Mumbai,India,APAC,12314,9070,2.09,0.7366,0.2884
+2025-04-04,Friday,1,New York,United States,US & Canada,17491,12476,2.09,0.7133,0.2888
+2025-04-04,Friday,2,Los Angeles,United States,US & Canada,12527,8913,2.07,0.7115,0.2805
+2025-04-04,Friday,3,Chicago,United States,US & Canada,8579,6088,2.16,0.7096,0.287
+2025-04-04,Friday,4,Toronto,Canada,US & Canada,6395,4517,2.25,0.7063,0.2909
+2025-04-04,Friday,5,Miami,United States,US & Canada,5388,3884,2.19,0.7209,0.2954
+2025-04-04,Friday,6,London,United Kingdom,EMEA,12447,9207,2.08,0.7397,0.294
+2025-04-04,Friday,7,Paris,France,EMEA,9132,6572,2.11,0.7197,0.2838
+2025-04-04,Friday,8,Amsterdam,Netherlands,EMEA,4458,3251,2.11,0.7292,0.2864
+2025-04-04,Friday,9,Berlin,Germany,EMEA,5532,3884,2.06,0.7021,0.2878
+2025-04-04,Friday,10,Dubai,UAE,EMEA,6216,4459,2.1,0.7173,0.292
+2025-04-04,Friday,11,São Paulo,Brazil,LatAm,13970,10014,2.17,0.7168,0.2976
+2025-04-04,Friday,12,Mexico City,Mexico,LatAm,9942,7114,2.09,0.7156,0.2799
+2025-04-04,Friday,13,Buenos Aires,Argentina,LatAm,5730,4147,2.14,0.7238,0.2911
+2025-04-04,Friday,14,Bogotá,Colombia,LatAm,4716,3453,2.21,0.7322,0.2797
+2025-04-04,Friday,15,Lima,Peru,LatAm,3621,2639,2.19,0.7289,0.3004
+2025-04-04,Friday,16,Tokyo,Japan,APAC,8214,5784,2.13,0.7042,0.2885
+2025-04-04,Friday,17,Sydney,Australia,APAC,5327,3841,2.19,0.7211,0.2855
+2025-04-04,Friday,18,Singapore,Singapore,APAC,6917,5108,2.09,0.7384,0.2897
+2025-04-04,Friday,19,Jakarta,Indonesia,APAC,9538,6761,2.18,0.7088,0.2845
+2025-04-04,Friday,20,Mumbai,India,APAC,13823,10159,2.12,0.7349,0.2832
+2025-04-05,Saturday,1,New York,United States,US & Canada,18763,13157,2.07,0.7012,0.2939
+2025-04-05,Saturday,2,Los Angeles,United States,US & Canada,14208,10419,2.08,0.7333,0.2984
+2025-04-05,Saturday,3,Chicago,United States,US & Canada,9382,6951,2.13,0.7409,0.2873
+2025-04-05,Saturday,4,Toronto,Canada,US & Canada,6976,5062,2.14,0.7257,0.2799
+2025-04-05,Saturday,5,Miami,United States,US & Canada,5440,3873,2.06,0.7119,0.2866
+2025-04-05,Saturday,6,London,United Kingdom,EMEA,14735,10322,2.08,0.7005,0.2864
+2025-04-05,Saturday,7,Paris,France,EMEA,10343,7532,2.17,0.7282,0.2966
+2025-04-05,Saturday,8,Amsterdam,Netherlands,EMEA,4857,3416,2.05,0.7034,0.2966
+2025-04-05,Saturday,9,Berlin,Germany,EMEA,5947,4334,2.25,0.7288,0.2931
+2025-04-05,Saturday,10,Dubai,UAE,EMEA,6671,4660,2.06,0.6986,0.3006
+2025-04-05,Saturday,11,São Paulo,Brazil,LatAm,15891,11739,2.06,0.7387,0.2924
+2025-04-05,Saturday,12,Mexico City,Mexico,LatAm,11205,8121,2.15,0.7248,0.2884
+2025-04-05,Saturday,13,Buenos Aires,Argentina,LatAm,6589,4805,2.08,0.7292,0.3004
+2025-04-05,Saturday,14,Bogotá,Colombia,LatAm,5259,3887,2.21,0.7392,0.2878
+2025-04-05,Saturday,15,Lima,Peru,LatAm,4060,2872,2.1,0.7075,0.2818
+2025-04-05,Saturday,16,Tokyo,Japan,APAC,10386,7402,2.11,0.7127,0.2798
+2025-04-05,Saturday,17,Sydney,Australia,APAC,5848,4216,2.25,0.7209,0.2845
+2025-04-05,Saturday,18,Singapore,Singapore,APAC,7428,5284,2.25,0.7113,0.3005
+2025-04-05,Saturday,19,Jakarta,Indonesia,APAC,10740,7866,2.14,0.7324,0.3004
+2025-04-05,Saturday,20,Mumbai,India,APAC,13887,9729,2.11,0.7006,0.2913
+2025-04-06,Sunday,1,New York,United States,US & Canada,17882,12716,2.24,0.7111,0.2906
+2025-04-06,Sunday,2,Los Angeles,United States,US & Canada,13817,9916,2.06,0.7177,0.3012
+2025-04-06,Sunday,3,Chicago,United States,US & Canada,8909,6569,2.13,0.7373,0.285
+2025-04-06,Sunday,4,Toronto,Canada,US & Canada,6753,4812,2.14,0.7126,0.2867
+2025-04-06,Sunday,5,Miami,United States,US & Canada,5745,4062,2.05,0.7071,0.2939
+2025-04-06,Sunday,6,London,United Kingdom,EMEA,13369,9755,2.19,0.7297,0.2973
+2025-04-06,Sunday,7,Paris,France,EMEA,10253,7231,2.07,0.7053,0.2929
+2025-04-06,Sunday,8,Amsterdam,Netherlands,EMEA,4605,3239,2.25,0.7033,0.2891
+2025-04-06,Sunday,9,Berlin,Germany,EMEA,5807,4099,2.06,0.7059,0.2838
+2025-04-06,Sunday,10,Dubai,UAE,EMEA,6313,4538,2.19,0.7189,0.2946
+2025-04-06,Sunday,11,São Paulo,Brazil,LatAm,14945,11077,2.19,0.7412,0.2839
+2025-04-06,Sunday,12,Mexico City,Mexico,LatAm,10628,7432,2.15,0.6993,0.2931
+2025-04-06,Sunday,13,Buenos Aires,Argentina,LatAm,6203,4444,2.19,0.7164,0.2901
+2025-04-06,Sunday,14,Bogotá,Colombia,LatAm,4911,3556,2.14,0.724,0.3015
+2025-04-06,Sunday,15,Lima,Peru,LatAm,3819,2809,2.06,0.7356,0.295
+2025-04-06,Sunday,16,Tokyo,Japan,APAC,10276,7546,2.06,0.7343,0.2852
+2025-04-06,Sunday,17,Sydney,Australia,APAC,5508,3992,2.25,0.7247,0.2885
+2025-04-06,Sunday,18,Singapore,Singapore,APAC,7357,5187,2.22,0.705,0.2789
+2025-04-06,Sunday,19,Jakarta,Indonesia,APAC,10388,7398,2.14,0.7122,0.2915
+2025-04-06,Sunday,20,Mumbai,India,APAC,12980,9089,2.07,0.7002,0.2917
+2025-04-07,Monday,1,New York,United States,US & Canada,14622,10392,2.14,0.7107,0.3013
+2025-04-07,Monday,2,Los Angeles,United States,US & Canada,11155,8072,2.18,0.7236,0.2847
+2025-04-07,Monday,3,Chicago,United States,US & Canada,7536,5560,2.26,0.7378,0.2784
+2025-04-07,Monday,4,Toronto,Canada,US & Canada,5595,4127,2.16,0.7376,0.2939
+2025-04-07,Monday,5,Miami,United States,US & Canada,4608,3413,2.17,0.7406,0.3003
+2025-04-07,Monday,6,London,United Kingdom,EMEA,11222,8137,2.16,0.7251,0.2999
+2025-04-07,Monday,7,Paris,France,EMEA,8349,5963,2.12,0.7142,0.3013
+2025-04-07,Monday,8,Amsterdam,Netherlands,EMEA,3826,2697,2.07,0.7049,0.2983
+2025-04-07,Monday,9,Berlin,Germany,EMEA,4722,3490,2.25,0.7391,0.2888
+2025-04-07,Monday,10,Dubai,UAE,EMEA,5324,3899,2.16,0.7324,0.2967
+2025-04-07,Monday,11,São Paulo,Brazil,LatAm,12196,8834,2.13,0.7243,0.2921
+2025-04-07,Monday,12,Mexico City,Mexico,LatAm,8534,6197,2.17,0.7262,0.2869
+2025-04-07,Monday,13,Buenos Aires,Argentina,LatAm,4942,3594,2.24,0.7272,0.2931
+2025-04-07,Monday,14,Bogotá,Colombia,LatAm,4079,2914,2.09,0.7145,0.2795
+2025-04-07,Monday,15,Lima,Peru,LatAm,3156,2234,2.13,0.7079,0.301
+2025-04-07,Monday,16,Tokyo,Japan,APAC,7031,5035,2.09,0.7161,0.2793
+2025-04-07,Monday,17,Sydney,Australia,APAC,4704,3291,2.25,0.6997,0.2815
+2025-04-07,Monday,18,Singapore,Singapore,APAC,5677,3998,2.1,0.7043,0.2869
+2025-04-07,Monday,19,Jakarta,Indonesia,APAC,8232,5934,2.06,0.7209,0.2933
+2025-04-07,Monday,20,Mumbai,India,APAC,10609,7701,2.21,0.7259,0.2864
+2025-04-08,Tuesday,1,New York,United States,US & Canada,15110,10908,2.16,0.7219,0.2868
+2025-04-08,Tuesday,2,Los Angeles,United States,US & Canada,11060,7960,2.09,0.7197,0.2995
+2025-04-08,Tuesday,3,Chicago,United States,US & Canada,7352,5313,2.13,0.7226,0.2838
+2025-04-08,Tuesday,4,Toronto,Canada,US & Canada,5477,3966,2.26,0.7242,0.2876
+2025-04-08,Tuesday,5,Miami,United States,US & Canada,4758,3376,2.12,0.7095,0.2928
+2025-04-08,Tuesday,6,London,United Kingdom,EMEA,11036,7747,2.13,0.702,0.2892
+2025-04-08,Tuesday,7,Paris,France,EMEA,8140,5902,2.25,0.7251,0.2869
+2025-04-08,Tuesday,8,Amsterdam,Netherlands,EMEA,3881,2758,2.25,0.7106,0.2993
+2025-04-08,Tuesday,9,Berlin,Germany,EMEA,4690,3281,2.12,0.6996,0.2785
+2025-04-08,Tuesday,10,Dubai,UAE,EMEA,5388,3912,2.18,0.726,0.2852
+2025-04-08,Tuesday,11,São Paulo,Brazil,LatAm,12751,9072,2.15,0.7115,0.2846
+2025-04-08,Tuesday,12,Mexico City,Mexico,LatAm,9044,6371,2.24,0.7045,0.2896
+2025-04-08,Tuesday,13,Buenos Aires,Argentina,LatAm,5023,3580,2.19,0.7127,0.2972
+2025-04-08,Tuesday,14,Bogotá,Colombia,LatAm,4061,2921,2.07,0.7192,0.3009
+2025-04-08,Tuesday,15,Lima,Peru,LatAm,3128,2250,2.19,0.7193,0.2971
+2025-04-08,Tuesday,16,Tokyo,Japan,APAC,7363,5190,2.1,0.7049,0.2904
+2025-04-08,Tuesday,17,Sydney,Australia,APAC,4521,3220,2.25,0.7122,0.2952
+2025-04-08,Tuesday,18,Singapore,Singapore,APAC,5705,4135,2.24,0.7248,0.2969
+2025-04-08,Tuesday,19,Jakarta,Indonesia,APAC,8735,6237,2.16,0.714,0.2852
+2025-04-08,Tuesday,20,Mumbai,India,APAC,12035,8651,2.2,0.7188,0.2829
+2025-04-09,Wednesday,1,New York,United States,US & Canada,15320,11197,2.22,0.7309,0.2909
+2025-04-09,Wednesday,2,Los Angeles,United States,US & Canada,11451,8079,2.19,0.7055,0.2944
+2025-04-09,Wednesday,3,Chicago,United States,US & Canada,7573,5569,2.09,0.7354,0.2956
+2025-04-09,Wednesday,4,Toronto,Canada,US & Canada,5486,4048,2.12,0.7379,0.2912
+2025-04-09,Wednesday,5,Miami,United States,US & Canada,4672,3334,2.15,0.7136,0.2832
+2025-04-09,Wednesday,6,London,United Kingdom,EMEA,11229,8010,2.25,0.7133,0.2939
+2025-04-09,Wednesday,7,Paris,France,EMEA,8456,6161,2.07,0.7286,0.2884
+2025-04-09,Wednesday,8,Amsterdam,Netherlands,EMEA,4088,2874,2.09,0.7031,0.2903
+2025-04-09,Wednesday,9,Berlin,Germany,EMEA,4751,3502,2.2,0.7371,0.2879
+2025-04-09,Wednesday,10,Dubai,UAE,EMEA,5530,3948,2.09,0.714,0.2882
+2025-04-09,Wednesday,11,São Paulo,Brazil,LatAm,13210,9396,2.06,0.7113,0.2991
+2025-04-09,Wednesday,12,Mexico City,Mexico,LatAm,9013,6486,2.26,0.7196,0.2896
+2025-04-09,Wednesday,13,Buenos Aires,Argentina,LatAm,4974,3554,2.1,0.7145,0.2807
+2025-04-09,Wednesday,14,Bogotá,Colombia,LatAm,4182,3017,2.24,0.7214,0.2959
+2025-04-09,Wednesday,15,Lima,Peru,LatAm,3288,2391,2.22,0.7271,0.2886
+2025-04-09,Wednesday,16,Tokyo,Japan,APAC,7248,5146,2.1,0.71,0.2864
+2025-04-09,Wednesday,17,Sydney,Australia,APAC,4664,3341,2.19,0.7163,0.2824
+2025-04-09,Wednesday,18,Singapore,Singapore,APAC,5976,4364,2.12,0.7302,0.2801
+2025-04-09,Wednesday,19,Jakarta,Indonesia,APAC,8590,6077,2.12,0.7075,0.3007
+2025-04-09,Wednesday,20,Mumbai,India,APAC,11812,8327,2.22,0.705,0.2843
+2025-04-10,Thursday,1,New York,United States,US & Canada,16142,11366,2.22,0.7041,0.2807
+2025-04-10,Thursday,2,Los Angeles,United States,US & Canada,11577,8202,2.11,0.7085,0.281
+2025-04-10,Thursday,3,Chicago,United States,US & Canada,7867,5512,2.07,0.7006,0.2833
+2025-04-10,Thursday,4,Toronto,Canada,US & Canada,5861,4236,2.17,0.7228,0.2851
+2025-04-10,Thursday,5,Miami,United States,US & Canada,4790,3347,2.15,0.6988,0.2821
+2025-04-10,Thursday,6,London,United Kingdom,EMEA,11523,8362,2.2,0.7257,0.2912
+2025-04-10,Thursday,7,Paris,France,EMEA,8648,6207,2.11,0.7177,0.2974
+2025-04-10,Thursday,8,Amsterdam,Netherlands,EMEA,3976,2908,2.16,0.7315,0.2887
+2025-04-10,Thursday,9,Berlin,Germany,EMEA,5001,3645,2.13,0.7288,0.2802
+2025-04-10,Thursday,10,Dubai,UAE,EMEA,5590,4074,2.13,0.7288,0.2915
+2025-04-10,Thursday,11,São Paulo,Brazil,LatAm,13888,10204,2.13,0.7347,0.2969
+2025-04-10,Thursday,12,Mexico City,Mexico,LatAm,9145,6387,2.2,0.6984,0.2855
+2025-04-10,Thursday,13,Buenos Aires,Argentina,LatAm,5213,3726,2.25,0.7148,0.3007
+2025-04-10,Thursday,14,Bogotá,Colombia,LatAm,4364,3116,2.22,0.7141,0.2791
+2025-04-10,Thursday,15,Lima,Peru,LatAm,3339,2474,2.15,0.741,0.2959
+2025-04-10,Thursday,16,Tokyo,Japan,APAC,7660,5442,2.07,0.7105,0.2858
+2025-04-10,Thursday,17,Sydney,Australia,APAC,4912,3543,2.19,0.7213,0.2834
+2025-04-10,Thursday,18,Singapore,Singapore,APAC,6098,4267,2.26,0.6997,0.2896
+2025-04-10,Thursday,19,Jakarta,Indonesia,APAC,9216,6446,2.25,0.6994,0.2845
+2025-04-10,Thursday,20,Mumbai,India,APAC,12264,8593,2.08,0.7007,0.2956
+2025-04-11,Friday,1,New York,United States,US & Canada,16714,11808,2.04,0.7065,0.2968
+2025-04-11,Friday,2,Los Angeles,United States,US & Canada,12853,9168,2.13,0.7133,0.2842
+2025-04-11,Friday,3,Chicago,United States,US & Canada,8794,6289,2.06,0.7151,0.2958
+2025-04-11,Friday,4,Toronto,Canada,US & Canada,6416,4544,2.22,0.7083,0.2959
+2025-04-11,Friday,5,Miami,United States,US & Canada,5284,3847,2.11,0.7281,0.2963
+2025-04-11,Friday,6,London,United Kingdom,EMEA,12562,8805,2.13,0.7009,0.2837
+2025-04-11,Friday,7,Paris,France,EMEA,9441,6662,2.06,0.7056,0.299
+2025-04-11,Friday,8,Amsterdam,Netherlands,EMEA,4455,3286,2.24,0.7377,0.2833
+2025-04-11,Friday,9,Berlin,Germany,EMEA,5558,3984,2.11,0.7168,0.2988
+2025-04-11,Friday,10,Dubai,UAE,EMEA,5922,4165,2.21,0.7033,0.2997
+2025-04-11,Friday,11,São Paulo,Brazil,LatAm,14976,11063,2.06,0.7387,0.2891
+2025-04-11,Friday,12,Mexico City,Mexico,LatAm,10237,7435,2.21,0.7263,0.2848
+2025-04-11,Friday,13,Buenos Aires,Argentina,LatAm,5878,4302,2.11,0.7318,0.2795
+2025-04-11,Friday,14,Bogotá,Colombia,LatAm,4640,3368,2.05,0.7259,0.2986
+2025-04-11,Friday,15,Lima,Peru,LatAm,3637,2696,2.25,0.7413,0.2884
+2025-04-11,Friday,16,Tokyo,Japan,APAC,8545,6037,2.12,0.7065,0.2883
+2025-04-11,Friday,17,Sydney,Australia,APAC,5461,4033,2.1,0.7386,0.2984
+2025-04-11,Friday,18,Singapore,Singapore,APAC,6710,4963,2.05,0.7397,0.2903
+2025-04-11,Friday,19,Jakarta,Indonesia,APAC,9941,7298,2.19,0.7341,0.2967
+2025-04-11,Friday,20,Mumbai,India,APAC,13533,9803,2.18,0.7244,0.2922
+2025-04-12,Saturday,1,New York,United States,US & Canada,19425,13687,2.21,0.7046,0.2835
+2025-04-12,Saturday,2,Los Angeles,United States,US & Canada,14446,10219,2.14,0.7074,0.2971
+2025-04-12,Saturday,3,Chicago,United States,US & Canada,9579,6713,2.15,0.7008,0.3001
+2025-04-12,Saturday,4,Toronto,Canada,US & Canada,7162,5146,2.11,0.7185,0.2961
+2025-04-12,Saturday,5,Miami,United States,US & Canada,5902,4193,2.1,0.7104,0.2814
+2025-04-12,Saturday,6,London,United Kingdom,EMEA,14861,10777,2.22,0.7252,0.2885
+2025-04-12,Saturday,7,Paris,France,EMEA,10782,7972,2.2,0.7394,0.2786
+2025-04-12,Saturday,8,Amsterdam,Netherlands,EMEA,5109,3584,2.13,0.7015,0.2805
+2025-04-12,Saturday,9,Berlin,Germany,EMEA,6081,4400,2.21,0.7236,0.2827
+2025-04-12,Saturday,10,Dubai,UAE,EMEA,6474,4773,2.23,0.7373,0.2793
+2025-04-12,Saturday,11,São Paulo,Brazil,LatAm,16454,11865,2.13,0.7211,0.2983
+2025-04-12,Saturday,12,Mexico City,Mexico,LatAm,11457,8422,2.19,0.7351,0.2809
+2025-04-12,Saturday,13,Buenos Aires,Argentina,LatAm,6401,4507,2.21,0.7041,0.2811
+2025-04-12,Saturday,14,Bogotá,Colombia,LatAm,5301,3907,2.23,0.7371,0.2861
+2025-04-12,Saturday,15,Lima,Peru,LatAm,3997,2898,2.11,0.7251,0.3001
+2025-04-12,Saturday,16,Tokyo,Japan,APAC,9690,7155,2.19,0.7384,0.2939
+2025-04-12,Saturday,17,Sydney,Australia,APAC,5993,4394,2.1,0.7332,0.2876
+2025-04-12,Saturday,18,Singapore,Singapore,APAC,7536,5389,2.19,0.7151,0.2968
+2025-04-12,Saturday,19,Jakarta,Indonesia,APAC,10904,7682,2.18,0.7045,0.2814
+2025-04-12,Saturday,20,Mumbai,India,APAC,14810,10447,2.16,0.7054,0.2845
+2025-04-13,Sunday,1,New York,United States,US & Canada,18186,12961,2.11,0.7127,0.2869
+2025-04-13,Sunday,2,Los Angeles,United States,US & Canada,13622,9847,2.22,0.7229,0.2996
+2025-04-13,Sunday,3,Chicago,United States,US & Canada,9159,6707,2.25,0.7323,0.2789
+2025-04-13,Sunday,4,Toronto,Canada,US & Canada,6696,4695,2.06,0.7011,0.2787
+2025-04-13,Sunday,5,Miami,United States,US & Canada,5622,4152,2.25,0.7386,0.2787
+2025-04-13,Sunday,6,London,United Kingdom,EMEA,13584,9647,2.18,0.7102,0.2895
+2025-04-13,Sunday,7,Paris,France,EMEA,9219,6487,2.07,0.7037,0.2928
+2025-04-13,Sunday,8,Amsterdam,Netherlands,EMEA,4785,3544,2.2,0.7407,0.2868
+2025-04-13,Sunday,9,Berlin,Germany,EMEA,5944,4208,2.2,0.708,0.2936
+2025-04-13,Sunday,10,Dubai,UAE,EMEA,6459,4638,2.13,0.7181,0.2924
+2025-04-13,Sunday,11,São Paulo,Brazil,LatAm,15803,11334,2.18,0.7172,0.2942
+2025-04-13,Sunday,12,Mexico City,Mexico,LatAm,10568,7444,2.1,0.7044,0.2799
+2025-04-13,Sunday,13,Buenos Aires,Argentina,LatAm,5962,4352,2.14,0.7299,0.2886
+2025-04-13,Sunday,14,Bogotá,Colombia,LatAm,4901,3593,2.2,0.7331,0.2979
+2025-04-13,Sunday,15,Lima,Peru,LatAm,3763,2736,2.09,0.727,0.2788
+2025-04-13,Sunday,16,Tokyo,Japan,APAC,8951,6324,2.24,0.7065,0.289
+2025-04-13,Sunday,17,Sydney,Australia,APAC,5688,4213,2.19,0.7406,0.2923
+2025-04-13,Sunday,18,Singapore,Singapore,APAC,7329,5265,2.11,0.7184,0.2837
+2025-04-13,Sunday,19,Jakarta,Indonesia,APAC,10399,7536,2.23,0.7247,0.2877
+2025-04-13,Sunday,20,Mumbai,India,APAC,14345,10425,2.04,0.7267,0.2917
+2025-04-14,Monday,1,New York,United States,US & Canada,14747,10417,2.07,0.7064,0.2802
+2025-04-14,Monday,2,Los Angeles,United States,US & Canada,11375,8414,2.19,0.7397,0.2794
+2025-04-14,Monday,3,Chicago,United States,US & Canada,7373,5382,2.11,0.7299,0.2926
+2025-04-14,Monday,4,Toronto,Canada,US & Canada,5480,3839,2.14,0.7005,0.2959
+2025-04-14,Monday,5,Miami,United States,US & Canada,4650,3329,2.07,0.716,0.3011
+2025-04-14,Monday,6,London,United Kingdom,EMEA,11246,7975,2.13,0.7091,0.2949
+2025-04-14,Monday,7,Paris,France,EMEA,7502,5440,2.14,0.7251,0.2844
+2025-04-14,Monday,8,Amsterdam,Netherlands,EMEA,3949,2848,2.23,0.7213,0.2916
+2025-04-14,Monday,9,Berlin,Germany,EMEA,4689,3327,2.06,0.7096,0.3007
+2025-04-14,Monday,10,Dubai,UAE,EMEA,5149,3660,2.15,0.7109,0.2952
+2025-04-14,Monday,11,São Paulo,Brazil,LatAm,12534,8794,2.06,0.7016,0.2985
+2025-04-14,Monday,12,Mexico City,Mexico,LatAm,9013,6618,2.14,0.7343,0.2801
+2025-04-14,Monday,13,Buenos Aires,Argentina,LatAm,5121,3729,2.11,0.7282,0.3009
+2025-04-14,Monday,14,Bogotá,Colombia,LatAm,3952,2862,2.1,0.7242,0.2942
+2025-04-14,Monday,15,Lima,Peru,LatAm,3131,2319,2.18,0.7406,0.2894
+2025-04-14,Monday,16,Tokyo,Japan,APAC,7463,5499,2.06,0.7369,0.2835
+2025-04-14,Monday,17,Sydney,Australia,APAC,4595,3369,2.14,0.7332,0.2956
+2025-04-14,Monday,18,Singapore,Singapore,APAC,5699,4147,2.24,0.7276,0.2878
+2025-04-14,Monday,19,Jakarta,Indonesia,APAC,8297,5961,2.11,0.7184,0.2903
+2025-04-14,Monday,20,Mumbai,India,APAC,11603,8233,2.22,0.7096,0.2974
+2025-04-15,Tuesday,1,New York,United States,US & Canada,14866,10384,2.15,0.6985,0.2827
+2025-04-15,Tuesday,2,Los Angeles,United States,US & Canada,10972,7755,2.22,0.7068,0.2787
+2025-04-15,Tuesday,3,Chicago,United States,US & Canada,7444,5323,2.13,0.7151,0.2955
+2025-04-15,Tuesday,4,Toronto,Canada,US & Canada,5404,3874,2.16,0.7168,0.2918
+2025-04-15,Tuesday,5,Miami,United States,US & Canada,4644,3363,2.11,0.7241,0.2885
+2025-04-15,Tuesday,6,London,United Kingdom,EMEA,10917,7962,2.18,0.7293,0.2838
+2025-04-15,Tuesday,7,Paris,France,EMEA,8487,5961,2.12,0.7024,0.2896
+2025-04-15,Tuesday,8,Amsterdam,Netherlands,EMEA,3809,2682,2.11,0.704,0.2807
+2025-04-15,Tuesday,9,Berlin,Germany,EMEA,4865,3579,2.08,0.7356,0.2902
+2025-04-15,Tuesday,10,Dubai,UAE,EMEA,5258,3845,2.23,0.7312,0.2787
+2025-04-15,Tuesday,11,São Paulo,Brazil,LatAm,12848,9496,2.07,0.7391,0.2797
+2025-04-15,Tuesday,12,Mexico City,Mexico,LatAm,8721,6112,2.11,0.7008,0.2955
+2025-04-15,Tuesday,13,Buenos Aires,Argentina,LatAm,4941,3451,2.16,0.6985,0.2916
+2025-04-15,Tuesday,14,Bogotá,Colombia,LatAm,4071,2952,2.08,0.7252,0.2948
+2025-04-15,Tuesday,15,Lima,Peru,LatAm,3062,2214,2.2,0.7229,0.2899
+2025-04-15,Tuesday,16,Tokyo,Japan,APAC,7387,5197,2.13,0.7036,0.2924
+2025-04-15,Tuesday,17,Sydney,Australia,APAC,4616,3228,2.16,0.6994,0.2789
+2025-04-15,Tuesday,18,Singapore,Singapore,APAC,5965,4404,2.06,0.7383,0.3003
+2025-04-15,Tuesday,19,Jakarta,Indonesia,APAC,8685,6282,2.08,0.7233,0.2881
+2025-04-15,Tuesday,20,Mumbai,India,APAC,12016,8451,2.18,0.7033,0.2917
+2025-04-16,Wednesday,1,New York,United States,US & Canada,15203,10720,2.05,0.7051,0.2954
+2025-04-16,Wednesday,2,Los Angeles,United States,US & Canada,11693,8375,2.2,0.7162,0.2808
+2025-04-16,Wednesday,3,Chicago,United States,US & Canada,7611,5372,2.1,0.7058,0.2962
+2025-04-16,Wednesday,4,Toronto,Canada,US & Canada,5625,3952,2.18,0.7026,0.2942
+2025-04-16,Wednesday,5,Miami,United States,US & Canada,4879,3518,2.06,0.721,0.2872
+2025-04-16,Wednesday,6,London,United Kingdom,EMEA,11539,8122,2.18,0.7039,0.2841
+2025-04-16,Wednesday,7,Paris,France,EMEA,8212,5986,2.19,0.7289,0.2922
+2025-04-16,Wednesday,8,Amsterdam,Netherlands,EMEA,4401,3172,2.11,0.7208,0.2935
+2025-04-16,Wednesday,9,Berlin,Germany,EMEA,4838,3543,2.11,0.7323,0.2871
+2025-04-16,Wednesday,10,Dubai,UAE,EMEA,5305,3892,2.14,0.7337,0.2822
+2025-04-16,Wednesday,11,São Paulo,Brazil,LatAm,13074,9154,2.1,0.7002,0.2918
+2025-04-16,Wednesday,12,Mexico City,Mexico,LatAm,8914,6497,2.1,0.7289,0.2968
+2025-04-16,Wednesday,13,Buenos Aires,Argentina,LatAm,5164,3629,2.07,0.7028,0.2799
+2025-04-16,Wednesday,14,Bogotá,Colombia,LatAm,4301,3146,2.19,0.7314,0.2907
+2025-04-16,Wednesday,15,Lima,Peru,LatAm,3278,2410,2.25,0.7353,0.2865
+2025-04-16,Wednesday,16,Tokyo,Japan,APAC,7504,5446,2.07,0.7257,0.297
+2025-04-16,Wednesday,17,Sydney,Australia,APAC,4635,3346,2.17,0.7218,0.2927
+2025-04-16,Wednesday,18,Singapore,Singapore,APAC,6059,4456,2.1,0.7355,0.2968
+2025-04-16,Wednesday,19,Jakarta,Indonesia,APAC,8594,6299,2.12,0.7329,0.2971
+2025-04-16,Wednesday,20,Mumbai,India,APAC,11883,8613,2.2,0.7248,0.2884
+2025-04-17,Thursday,1,New York,United States,US & Canada,16146,11833,2.2,0.7329,0.2863
+2025-04-17,Thursday,2,Los Angeles,United States,US & Canada,11677,8395,2.16,0.7189,0.2793
+2025-04-17,Thursday,3,Chicago,United States,US & Canada,7942,5747,2.18,0.7236,0.3006
+2025-04-17,Thursday,4,Toronto,Canada,US & Canada,5873,4196,2.25,0.7145,0.2904
+2025-04-17,Thursday,5,Miami,United States,US & Canada,4690,3340,2.2,0.7121,0.291
+2025-04-17,Thursday,6,London,United Kingdom,EMEA,11592,8143,2.11,0.7025,0.2875
+2025-04-17,Thursday,7,Paris,France,EMEA,9249,6708,2.06,0.7253,0.2834
+2025-04-17,Thursday,8,Amsterdam,Netherlands,EMEA,4590,3256,2.14,0.7093,0.2986
+2025-04-17,Thursday,9,Berlin,Germany,EMEA,5129,3688,2.08,0.7191,0.2786
+2025-04-17,Thursday,10,Dubai,UAE,EMEA,5655,4133,2.18,0.7309,0.2911
+2025-04-17,Thursday,11,São Paulo,Brazil,LatAm,13422,9385,2.21,0.6992,0.2791
+2025-04-17,Thursday,12,Mexico City,Mexico,LatAm,9367,6830,2.13,0.7292,0.2914
+2025-04-17,Thursday,13,Buenos Aires,Argentina,LatAm,5337,3733,2.16,0.6995,0.2894
+2025-04-17,Thursday,14,Bogotá,Colombia,LatAm,4351,3072,2.2,0.706,0.3012
+2025-04-17,Thursday,15,Lima,Peru,LatAm,3222,2270,2.17,0.7046,0.2978
+2025-04-17,Thursday,16,Tokyo,Japan,APAC,7621,5549,2.23,0.7281,0.3009
+2025-04-17,Thursday,17,Sydney,Australia,APAC,4829,3408,2.11,0.7057,0.2869
+2025-04-17,Thursday,18,Singapore,Singapore,APAC,6055,4267,2.11,0.7047,0.3016
+2025-04-17,Thursday,19,Jakarta,Indonesia,APAC,9273,6782,2.18,0.7314,0.2811
+2025-04-17,Thursday,20,Mumbai,India,APAC,12328,8781,2.14,0.7123,0.2892
+2025-04-18,Friday,1,New York,United States,US & Canada,17465,12278,2.22,0.703,0.2807
+2025-04-18,Friday,2,Los Angeles,United States,US & Canada,12899,9419,2.1,0.7302,0.2879
+2025-04-18,Friday,3,Chicago,United States,US & Canada,8980,6395,2.13,0.7121,0.2822
+2025-04-18,Friday,4,Toronto,Canada,US & Canada,6445,4755,2.22,0.7378,0.2869
+2025-04-18,Friday,5,Miami,United States,US & Canada,5266,3872,2.2,0.7353,0.2913
+2025-04-18,Friday,6,London,United Kingdom,EMEA,12809,9242,2.1,0.7215,0.2811
+2025-04-18,Friday,7,Paris,France,EMEA,10045,7106,2.22,0.7074,0.284
+2025-04-18,Friday,8,Amsterdam,Netherlands,EMEA,4525,3315,2.23,0.7325,0.2791
+2025-04-18,Friday,9,Berlin,Germany,EMEA,5563,3956,2.2,0.7111,0.293
+2025-04-18,Friday,10,Dubai,UAE,EMEA,5992,4328,2.21,0.7223,0.2927
+2025-04-18,Friday,11,São Paulo,Brazil,LatAm,14866,10634,2.18,0.7153,0.2808
+2025-04-18,Friday,12,Mexico City,Mexico,LatAm,10342,7241,2.23,0.7002,0.2857
+2025-04-18,Friday,13,Buenos Aires,Argentina,LatAm,5950,4408,2.23,0.7408,0.2853
+2025-04-18,Friday,14,Bogotá,Colombia,LatAm,4801,3469,2.26,0.7225,0.2927
+2025-04-18,Friday,15,Lima,Peru,LatAm,3704,2705,2.21,0.7304,0.2923
+2025-04-18,Friday,16,Tokyo,Japan,APAC,8709,6358,2.09,0.7301,0.2824
+2025-04-18,Friday,17,Sydney,Australia,APAC,5363,3858,2.07,0.7194,0.3009
+2025-04-18,Friday,18,Singapore,Singapore,APAC,6614,4638,2.15,0.7012,0.298
+2025-04-18,Friday,19,Jakarta,Indonesia,APAC,9672,7096,2.1,0.7337,0.2991
+2025-04-18,Friday,20,Mumbai,India,APAC,13793,10000,2.23,0.725,0.2841
+2025-04-19,Saturday,1,New York,United States,US & Canada,19042,13417,2.22,0.7046,0.286
+2025-04-19,Saturday,2,Los Angeles,United States,US & Canada,14697,10741,2.25,0.7308,0.2864
+2025-04-19,Saturday,3,Chicago,United States,US & Canada,9907,7025,2.05,0.7091,0.2859
+2025-04-19,Saturday,4,Toronto,Canada,US & Canada,7282,5309,2.07,0.729,0.2895
+2025-04-19,Saturday,5,Miami,United States,US & Canada,5925,4374,2.05,0.7383,0.2924
+2025-04-19,Saturday,6,London,United Kingdom,EMEA,14370,10473,2.15,0.7288,0.3001
+2025-04-19,Saturday,7,Paris,France,EMEA,11752,8406,2.05,0.7153,0.2941
+2025-04-19,Saturday,8,Amsterdam,Netherlands,EMEA,5115,3781,2.2,0.7392,0.289
+2025-04-19,Saturday,9,Berlin,Germany,EMEA,5959,4290,2.15,0.7199,0.2999
+2025-04-19,Saturday,10,Dubai,UAE,EMEA,6800,5031,2.15,0.7398,0.2892
+2025-04-19,Saturday,11,São Paulo,Brazil,LatAm,16312,11802,2.06,0.7235,0.2918
+2025-04-19,Saturday,12,Mexico City,Mexico,LatAm,11183,7836,2.05,0.7007,0.2953
+2025-04-19,Saturday,13,Buenos Aires,Argentina,LatAm,6444,4522,2.07,0.7018,0.2972
+2025-04-19,Saturday,14,Bogotá,Colombia,LatAm,5170,3629,2.2,0.7019,0.2868
+2025-04-19,Saturday,15,Lima,Peru,LatAm,4095,2896,2.07,0.7072,0.2918
+2025-04-19,Saturday,16,Tokyo,Japan,APAC,9261,6552,2.08,0.7075,0.2948
+2025-04-19,Saturday,17,Sydney,Australia,APAC,6130,4295,2.19,0.7007,0.28
+2025-04-19,Saturday,18,Singapore,Singapore,APAC,7763,5754,2.26,0.7412,0.2865
+2025-04-19,Saturday,19,Jakarta,Indonesia,APAC,11208,8093,2.14,0.7221,0.2965
+2025-04-19,Saturday,20,Mumbai,India,APAC,15218,10755,2.05,0.7067,0.2928
+2025-04-20,Sunday,1,New York,United States,US & Canada,18839,13866,2.06,0.736,0.2996
+2025-04-20,Sunday,2,Los Angeles,United States,US & Canada,14049,9869,2.19,0.7025,0.2811
+2025-04-20,Sunday,3,Chicago,United States,US & Canada,9023,6432,2.17,0.7128,0.2863
+2025-04-20,Sunday,4,Toronto,Canada,US & Canada,7013,5041,2.06,0.7188,0.2943
+2025-04-20,Sunday,5,Miami,United States,US & Canada,5822,4281,2.21,0.7354,0.294
+2025-04-20,Sunday,6,London,United Kingdom,EMEA,14068,9909,2.2,0.7044,0.2898
+2025-04-20,Sunday,7,Paris,France,EMEA,10195,7175,2.14,0.7038,0.2974
+2025-04-20,Sunday,8,Amsterdam,Netherlands,EMEA,4896,3560,2.06,0.7271,0.2793
+2025-04-20,Sunday,9,Berlin,Germany,EMEA,5920,4181,2.22,0.7062,0.2845
+2025-04-20,Sunday,10,Dubai,UAE,EMEA,6608,4619,2.07,0.699,0.2843
+2025-04-20,Sunday,11,São Paulo,Brazil,LatAm,15081,11026,2.17,0.7311,0.2936
+2025-04-20,Sunday,12,Mexico City,Mexico,LatAm,10687,7627,2.09,0.7137,0.2814
+2025-04-20,Sunday,13,Buenos Aires,Argentina,LatAm,6112,4384,2.15,0.7173,0.2978
+2025-04-20,Sunday,14,Bogotá,Colombia,LatAm,5126,3663,2.22,0.7145,0.2945
+2025-04-20,Sunday,15,Lima,Peru,LatAm,3919,2824,2.08,0.7207,0.2817
+2025-04-20,Sunday,16,Tokyo,Japan,APAC,9205,6445,2.15,0.7002,0.2946
+2025-04-20,Sunday,17,Sydney,Australia,APAC,5660,4076,2.07,0.7202,0.2957
+2025-04-20,Sunday,18,Singapore,Singapore,APAC,7252,5356,2.21,0.7386,0.2849
+2025-04-20,Sunday,19,Jakarta,Indonesia,APAC,10210,7375,2.22,0.7223,0.2991
+2025-04-20,Sunday,20,Mumbai,India,APAC,14775,10644,2.17,0.7204,0.2873
+2025-04-21,Monday,1,New York,United States,US & Canada,15346,11190,2.08,0.7292,0.2886
+2025-04-21,Monday,2,Los Angeles,United States,US & Canada,11278,8337,2.18,0.7392,0.2847
+2025-04-21,Monday,3,Chicago,United States,US & Canada,7359,5314,2.24,0.7221,0.299
+2025-04-21,Monday,4,Toronto,Canada,US & Canada,5471,3910,2.21,0.7147,0.2952
+2025-04-21,Monday,5,Miami,United States,US & Canada,5019,3514,2.24,0.7001,0.299
+2025-04-21,Monday,6,London,United Kingdom,EMEA,10977,7872,2.06,0.7171,0.2825
+2025-04-21,Monday,7,Paris,France,EMEA,8414,5982,2.08,0.711,0.2864
+2025-04-21,Monday,8,Amsterdam,Netherlands,EMEA,4001,2897,2.09,0.724,0.3015
+2025-04-21,Monday,9,Berlin,Germany,EMEA,4675,3446,2.25,0.7372,0.2793
+2025-04-21,Monday,10,Dubai,UAE,EMEA,5239,3794,2.08,0.7241,0.2939
+2025-04-21,Monday,11,São Paulo,Brazil,LatAm,12462,8767,2.2,0.7035,0.2821
+2025-04-21,Monday,12,Mexico City,Mexico,LatAm,8963,6484,2.24,0.7234,0.2877
+2025-04-21,Monday,13,Buenos Aires,Argentina,LatAm,4917,3449,2.19,0.7015,0.2974
+2025-04-21,Monday,14,Bogotá,Colombia,LatAm,4055,2911,2.23,0.718,0.2929
+2025-04-21,Monday,15,Lima,Peru,LatAm,3062,2250,2.11,0.7348,0.2896
+2025-04-21,Monday,16,Tokyo,Japan,APAC,7105,5204,2.1,0.7324,0.2796
+2025-04-21,Monday,17,Sydney,Australia,APAC,4566,3265,2.11,0.7151,0.2832
+2025-04-21,Monday,18,Singapore,Singapore,APAC,5946,4272,2.06,0.7184,0.2988
+2025-04-21,Monday,19,Jakarta,Indonesia,APAC,8643,6345,2.14,0.7341,0.294
+2025-04-21,Monday,20,Mumbai,India,APAC,11993,8508,2.24,0.7094,0.287
+2025-04-22,Tuesday,1,New York,United States,US & Canada,15367,11060,2.25,0.7197,0.291
+2025-04-22,Tuesday,2,Los Angeles,United States,US & Canada,11117,8230,2.21,0.7403,0.2989
+2025-04-22,Tuesday,3,Chicago,United States,US & Canada,7829,5681,2.2,0.7256,0.2912
+2025-04-22,Tuesday,4,Toronto,Canada,US & Canada,5523,3951,2.16,0.7154,0.2887
+2025-04-22,Tuesday,5,Miami,United States,US & Canada,5093,3612,2.09,0.7093,0.2928
+2025-04-22,Tuesday,6,London,United Kingdom,EMEA,11318,8262,2.09,0.73,0.3008
+2025-04-22,Tuesday,7,Paris,France,EMEA,8511,6078,2.1,0.7141,0.301
+2025-04-22,Tuesday,8,Amsterdam,Netherlands,EMEA,3912,2841,2.17,0.7262,0.298
+2025-04-22,Tuesday,9,Berlin,Germany,EMEA,4738,3379,2.17,0.7132,0.2831
+2025-04-22,Tuesday,10,Dubai,UAE,EMEA,5276,3868,2.07,0.7331,0.2996
+2025-04-22,Tuesday,11,São Paulo,Brazil,LatAm,12885,9236,2.09,0.7168,0.2799
+2025-04-22,Tuesday,12,Mexico City,Mexico,LatAm,9156,6447,2.11,0.7041,0.2836
+2025-04-22,Tuesday,13,Buenos Aires,Argentina,LatAm,4936,3505,2.08,0.71,0.2886
+2025-04-22,Tuesday,14,Bogotá,Colombia,LatAm,4176,2981,2.19,0.7139,0.2913
+2025-04-22,Tuesday,15,Lima,Peru,LatAm,3151,2278,2.05,0.723,0.2947
+2025-04-22,Tuesday,16,Tokyo,Japan,APAC,7559,5492,2.21,0.7265,0.2928
+2025-04-22,Tuesday,17,Sydney,Australia,APAC,4776,3430,2.06,0.7181,0.2845
+2025-04-22,Tuesday,18,Singapore,Singapore,APAC,5777,4183,2.1,0.724,0.2975
+2025-04-22,Tuesday,19,Jakarta,Indonesia,APAC,8803,6167,2.18,0.7005,0.3001
+2025-04-22,Tuesday,20,Mumbai,India,APAC,11696,8383,2.18,0.7167,0.2957
+2025-04-23,Wednesday,1,New York,United States,US & Canada,15295,11135,2.09,0.728,0.3005
+2025-04-23,Wednesday,2,Los Angeles,United States,US & Canada,12571,9080,2.13,0.7223,0.2947
+2025-04-23,Wednesday,3,Chicago,United States,US & Canada,7929,5614,2.13,0.708,0.297
+2025-04-23,Wednesday,4,Toronto,Canada,US & Canada,5566,4067,2.1,0.7307,0.2835
+2025-04-23,Wednesday,5,Miami,United States,US & Canada,4689,3389,2.14,0.7228,0.2902
+2025-04-23,Wednesday,6,London,United Kingdom,EMEA,11801,8437,2.08,0.7149,0.2797
+2025-04-23,Wednesday,7,Paris,France,EMEA,8293,6050,2.23,0.7295,0.2906
+2025-04-23,Wednesday,8,Amsterdam,Netherlands,EMEA,4106,3035,2.25,0.7392,0.2845
+2025-04-23,Wednesday,9,Berlin,Germany,EMEA,4917,3618,2.24,0.7358,0.2826
+2025-04-23,Wednesday,10,Dubai,UAE,EMEA,5312,3938,2.16,0.7414,0.2923
+2025-04-23,Wednesday,11,São Paulo,Brazil,LatAm,13127,9474,2.1,0.7217,0.29
+2025-04-23,Wednesday,12,Mexico City,Mexico,LatAm,9367,6650,2.08,0.7099,0.3016
+2025-04-23,Wednesday,13,Buenos Aires,Argentina,LatAm,5209,3740,2.25,0.7179,0.2838
+2025-04-23,Wednesday,14,Bogotá,Colombia,LatAm,4225,2986,2.07,0.7068,0.2951
+2025-04-23,Wednesday,15,Lima,Peru,LatAm,3318,2339,2.11,0.7049,0.3016
+2025-04-23,Wednesday,16,Tokyo,Japan,APAC,7542,5417,2.18,0.7183,0.2882
+2025-04-23,Wednesday,17,Sydney,Australia,APAC,4925,3545,2.15,0.7197,0.2834
+2025-04-23,Wednesday,18,Singapore,Singapore,APAC,6142,4438,2.17,0.7225,0.2805
+2025-04-23,Wednesday,19,Jakarta,Indonesia,APAC,8677,6077,2.12,0.7004,0.2982
+2025-04-23,Wednesday,20,Mumbai,India,APAC,12061,8776,2.08,0.7276,0.2849
+2025-04-24,Thursday,1,New York,United States,US & Canada,15547,10967,2.19,0.7054,0.2904
+2025-04-24,Thursday,2,Los Angeles,United States,US & Canada,13288,9659,2.14,0.7269,0.2826
+2025-04-24,Thursday,3,Chicago,United States,US & Canada,7851,5595,2.25,0.7127,0.2799
+2025-04-24,Thursday,4,Toronto,Canada,US & Canada,5822,4175,2.12,0.7171,0.2982
+2025-04-24,Thursday,5,Miami,United States,US & Canada,4874,3498,2.17,0.7177,0.2897
+2025-04-24,Thursday,6,London,United Kingdom,EMEA,11676,8268,2.11,0.7081,0.2859
+2025-04-24,Thursday,7,Paris,France,EMEA,8756,6314,2.14,0.7211,0.2854
+2025-04-24,Thursday,8,Amsterdam,Netherlands,EMEA,4163,2955,2.09,0.7098,0.2919
+2025-04-24,Thursday,9,Berlin,Germany,EMEA,5018,3677,2.06,0.7328,0.2967
+2025-04-24,Thursday,10,Dubai,UAE,EMEA,5519,3958,2.24,0.7171,0.2943
+2025-04-24,Thursday,11,São Paulo,Brazil,LatAm,13783,9812,2.2,0.7119,0.2927
+2025-04-24,Thursday,12,Mexico City,Mexico,LatAm,9479,6838,2.16,0.7214,0.2846
+2025-04-24,Thursday,13,Buenos Aires,Argentina,LatAm,5474,3913,2.19,0.7148,0.2952
+2025-04-24,Thursday,14,Bogotá,Colombia,LatAm,4318,3147,2.14,0.7288,0.288
+2025-04-24,Thursday,15,Lima,Peru,LatAm,3252,2319,2.16,0.7131,0.2927
+2025-04-24,Thursday,16,Tokyo,Japan,APAC,7892,5734,2.05,0.7266,0.2844
+2025-04-24,Thursday,17,Sydney,Australia,APAC,4886,3556,2.26,0.7278,0.2903
+2025-04-24,Thursday,18,Singapore,Singapore,APAC,6174,4538,2.13,0.735,0.3004
+2025-04-24,Thursday,19,Jakarta,Indonesia,APAC,8994,6306,2.08,0.7011,0.284
+2025-04-24,Thursday,20,Mumbai,India,APAC,12876,9143,2.1,0.7101,0.2833
+2025-04-25,Friday,1,New York,United States,US & Canada,16923,11919,2.2,0.7043,0.2928
+2025-04-25,Friday,2,Los Angeles,United States,US & Canada,13334,9632,2.06,0.7224,0.279
+2025-04-25,Friday,3,Chicago,United States,US & Canada,8958,6575,2.19,0.734,0.2998
+2025-04-25,Friday,4,Toronto,Canada,US & Canada,6360,4600,2.12,0.7233,0.2787
+2025-04-25,Friday,5,Miami,United States,US & Canada,5515,3871,2.23,0.7019,0.2802
+2025-04-25,Friday,6,London,United Kingdom,EMEA,13020,9249,2.11,0.7104,0.2864
+2025-04-25,Friday,7,Paris,France,EMEA,9281,6687,2.07,0.7205,0.2933
+2025-04-25,Friday,8,Amsterdam,Netherlands,EMEA,4421,3120,2.21,0.7057,0.2904
+2025-04-25,Friday,9,Berlin,Germany,EMEA,5479,3945,2.24,0.72,0.2785
+2025-04-25,Friday,10,Dubai,UAE,EMEA,6291,4489,2.16,0.7135,0.2869
+2025-04-25,Friday,11,São Paulo,Brazil,LatAm,14418,10511,2.1,0.729,0.2797
+2025-04-25,Friday,12,Mexico City,Mexico,LatAm,10320,7233,2.22,0.7009,0.2917
+2025-04-25,Friday,13,Buenos Aires,Argentina,LatAm,5763,4030,2.07,0.6993,0.2882
+2025-04-25,Friday,14,Bogotá,Colombia,LatAm,4669,3315,2.24,0.71,0.3001
+2025-04-25,Friday,15,Lima,Peru,LatAm,3660,2637,2.05,0.7206,0.2824
+2025-04-25,Friday,16,Tokyo,Japan,APAC,8694,6283,2.22,0.7227,0.3005
+2025-04-25,Friday,17,Sydney,Australia,APAC,6035,4215,2.19,0.6985,0.2834
+2025-04-25,Friday,18,Singapore,Singapore,APAC,6675,4762,2.24,0.7134,0.2824
+2025-04-25,Friday,19,Jakarta,Indonesia,APAC,9942,7112,2.25,0.7153,0.2856
+2025-04-25,Friday,20,Mumbai,India,APAC,13463,9809,2.18,0.7286,0.2978
+2025-04-26,Saturday,1,New York,United States,US & Canada,19808,14361,2.1,0.725,0.2998
+2025-04-26,Saturday,2,Los Angeles,United States,US & Canada,14852,10973,2.09,0.7388,0.2851
+2025-04-26,Saturday,3,Chicago,United States,US & Canada,10008,7282,2.05,0.7276,0.2789
+2025-04-26,Saturday,4,Toronto,Canada,US & Canada,7442,5384,2.11,0.7235,0.2888
+2025-04-26,Saturday,5,Miami,United States,US & Canada,6181,4523,2.1,0.7318,0.2967
+2025-04-26,Saturday,6,London,United Kingdom,EMEA,14602,10588,2.17,0.7251,0.2978
+2025-04-26,Saturday,7,Paris,France,EMEA,10476,7539,2.08,0.7196,0.2999
+2025-04-26,Saturday,8,Amsterdam,Netherlands,EMEA,5083,3698,2.1,0.7276,0.2929
+2025-04-26,Saturday,9,Berlin,Germany,EMEA,6110,4310,2.06,0.7054,0.2998
+2025-04-26,Saturday,10,Dubai,UAE,EMEA,7124,5225,2.15,0.7335,0.2841
+2025-04-26,Saturday,11,São Paulo,Brazil,LatAm,16741,12276,2.22,0.7333,0.2957
+2025-04-26,Saturday,12,Mexico City,Mexico,LatAm,11368,8066,2.24,0.7095,0.2809
+2025-04-26,Saturday,13,Buenos Aires,Argentina,LatAm,6601,4883,2.21,0.7397,0.2988
+2025-04-26,Saturday,14,Bogotá,Colombia,LatAm,5330,3881,2.13,0.7281,0.2899
+2025-04-26,Saturday,15,Lima,Peru,LatAm,4080,3008,2.05,0.7373,0.2961
+2025-04-26,Saturday,16,Tokyo,Japan,APAC,10254,7557,2.07,0.737,0.2843
+2025-04-26,Saturday,17,Sydney,Australia,APAC,6734,4739,2.16,0.7037,0.287
+2025-04-26,Saturday,18,Singapore,Singapore,APAC,7909,5774,2.06,0.7301,0.301
+2025-04-26,Saturday,19,Jakarta,Indonesia,APAC,11214,7883,2.1,0.703,0.2965
+2025-04-26,Saturday,20,Mumbai,India,APAC,15338,11307,2.17,0.7372,0.2929
+2025-04-27,Sunday,1,New York,United States,US & Canada,18738,13145,2.08,0.7015,0.2867
+2025-04-27,Sunday,2,Los Angeles,United States,US & Canada,13871,9948,2.13,0.7172,0.2871
+2025-04-27,Sunday,3,Chicago,United States,US & Canada,9584,7038,2.14,0.7344,0.2978
+2025-04-27,Sunday,4,Toronto,Canada,US & Canada,7050,5051,2.07,0.7164,0.2888
+2025-04-27,Sunday,5,Miami,United States,US & Canada,5782,4175,2.25,0.722,0.2821
+2025-04-27,Sunday,6,London,United Kingdom,EMEA,13894,10179,2.07,0.7326,0.279
+2025-04-27,Sunday,7,Paris,France,EMEA,10368,7490,2.21,0.7224,0.3006
+2025-04-27,Sunday,8,Amsterdam,Netherlands,EMEA,4706,3432,2.18,0.7292,0.2974
+2025-04-27,Sunday,9,Berlin,Germany,EMEA,5796,4185,2.17,0.722,0.2917
+2025-04-27,Sunday,10,Dubai,UAE,EMEA,6660,4807,2.2,0.7217,0.2831
+2025-04-27,Sunday,11,São Paulo,Brazil,LatAm,15470,11022,2.16,0.7125,0.2866
+2025-04-27,Sunday,12,Mexico City,Mexico,LatAm,11173,7961,2.21,0.7125,0.2852
+2025-04-27,Sunday,13,Buenos Aires,Argentina,LatAm,6282,4486,2.06,0.7141,0.2859
+2025-04-27,Sunday,14,Bogotá,Colombia,LatAm,5136,3638,2.07,0.7083,0.2821
+2025-04-27,Sunday,15,Lima,Peru,LatAm,3794,2714,2.25,0.7154,0.2974
+2025-04-27,Sunday,16,Tokyo,Japan,APAC,8795,6143,2.16,0.6985,0.2805
+2025-04-27,Sunday,17,Sydney,Australia,APAC,5912,4191,2.12,0.7089,0.2815
+2025-04-27,Sunday,18,Singapore,Singapore,APAC,7456,5415,2.1,0.7263,0.281
+2025-04-27,Sunday,19,Jakarta,Indonesia,APAC,10256,7370,2.13,0.7186,0.3007
+2025-04-27,Sunday,20,Mumbai,India,APAC,15017,10706,2.13,0.7129,0.2867
+2025-04-28,Monday,1,New York,United States,US & Canada,14891,10733,2.07,0.7208,0.2891
+2025-04-28,Monday,2,Los Angeles,United States,US & Canada,10283,7518,2.19,0.7311,0.2898
+2025-04-28,Monday,3,Chicago,United States,US & Canada,7799,5508,2.05,0.7062,0.2983
+2025-04-28,Monday,4,Toronto,Canada,US & Canada,5658,4085,2.18,0.722,0.2929
+2025-04-28,Monday,5,Miami,United States,US & Canada,4778,3359,2.19,0.7031,0.2833
+2025-04-28,Monday,6,London,United Kingdom,EMEA,11298,8093,2.04,0.7163,0.2935
+2025-04-28,Monday,7,Paris,France,EMEA,8029,5813,2.06,0.724,0.2876
+2025-04-28,Monday,8,Amsterdam,Netherlands,EMEA,3822,2676,2.09,0.7001,0.2842
+2025-04-28,Monday,9,Berlin,Germany,EMEA,4654,3316,2.09,0.7125,0.2786
+2025-04-28,Monday,10,Dubai,UAE,EMEA,5424,4001,2.07,0.7376,0.281
+2025-04-28,Monday,11,São Paulo,Brazil,LatAm,14004,10234,2.23,0.7308,0.2918
+2025-04-28,Monday,12,Mexico City,Mexico,LatAm,8718,6334,2.23,0.7266,0.2943
+2025-04-28,Monday,13,Buenos Aires,Argentina,LatAm,4927,3643,2.23,0.7393,0.2903
+2025-04-28,Monday,14,Bogotá,Colombia,LatAm,4065,2978,2.17,0.7326,0.2992
+2025-04-28,Monday,15,Lima,Peru,LatAm,3128,2237,2.09,0.7151,0.2909
+2025-04-28,Monday,16,Tokyo,Japan,APAC,7437,5251,2.18,0.706,0.2963
+2025-04-28,Monday,17,Sydney,Australia,APAC,4820,3385,2.05,0.7023,0.2822
+2025-04-28,Monday,18,Singapore,Singapore,APAC,6063,4325,2.13,0.7134,0.2815
+2025-04-28,Monday,19,Jakarta,Indonesia,APAC,8357,6151,2.12,0.736,0.2965
+2025-04-28,Monday,20,Mumbai,India,APAC,11637,8151,2.25,0.7004,0.2975
+2025-04-29,Tuesday,1,New York,United States,US & Canada,14894,10972,2.23,0.7367,0.2984
+2025-04-29,Tuesday,2,Los Angeles,United States,US & Canada,10890,8043,2.15,0.7386,0.2989
+2025-04-29,Tuesday,3,Chicago,United States,US & Canada,7659,5648,2.22,0.7374,0.2933
+2025-04-29,Tuesday,4,Toronto,Canada,US & Canada,5690,4091,2.13,0.719,0.296
+2025-04-29,Tuesday,5,Miami,United States,US & Canada,4898,3484,2.22,0.7114,0.288
+2025-04-29,Tuesday,6,London,United Kingdom,EMEA,11102,8107,2.23,0.7302,0.2792
+2025-04-29,Tuesday,7,Paris,France,EMEA,8220,6044,2.19,0.7353,0.2897
+2025-04-29,Tuesday,8,Amsterdam,Netherlands,EMEA,4076,3007,2.12,0.7378,0.2873
+2025-04-29,Tuesday,9,Berlin,Germany,EMEA,4688,3288,2.16,0.7014,0.2941
+2025-04-29,Tuesday,10,Dubai,UAE,EMEA,5382,3883,2.07,0.7214,0.2967
+2025-04-29,Tuesday,11,São Paulo,Brazil,LatAm,14361,10626,2.16,0.7399,0.2955
+2025-04-29,Tuesday,12,Mexico City,Mexico,LatAm,8757,6334,2.18,0.7233,0.2802
+2025-04-29,Tuesday,13,Buenos Aires,Argentina,LatAm,5244,3786,2.07,0.722,0.294
+2025-04-29,Tuesday,14,Bogotá,Colombia,LatAm,4098,3031,2.11,0.7397,0.3004
+2025-04-29,Tuesday,15,Lima,Peru,LatAm,3273,2423,2.16,0.7403,0.2847
+2025-04-29,Tuesday,16,Tokyo,Japan,APAC,7317,5214,2.17,0.7126,0.2862
+2025-04-29,Tuesday,17,Sydney,Australia,APAC,4759,3384,2.13,0.7111,0.285
+2025-04-29,Tuesday,18,Singapore,Singapore,APAC,5879,4154,2.15,0.7066,0.2965
+2025-04-29,Tuesday,19,Jakarta,Indonesia,APAC,8957,6514,2.15,0.7272,0.2935
+2025-04-29,Tuesday,20,Mumbai,India,APAC,12155,8949,2.18,0.7362,0.2879
+2025-04-30,Wednesday,1,New York,United States,US & Canada,14709,10860,2.14,0.7383,0.2953
+2025-04-30,Wednesday,2,Los Angeles,United States,US & Canada,10963,7914,2.23,0.7219,0.2999
+2025-04-30,Wednesday,3,Chicago,United States,US & Canada,7922,5579,2.11,0.7042,0.2799
+2025-04-30,Wednesday,4,Toronto,Canada,US & Canada,5849,4315,2.09,0.7377,0.2788
+2025-04-30,Wednesday,5,Miami,United States,US & Canada,4838,3548,2.15,0.7334,0.2943
+2025-04-30,Wednesday,6,London,United Kingdom,EMEA,11882,8803,2.13,0.7409,0.286
+2025-04-30,Wednesday,7,Paris,France,EMEA,8425,6223,2.22,0.7386,0.2882
+2025-04-30,Wednesday,8,Amsterdam,Netherlands,EMEA,4075,2867,2.1,0.7036,0.2929
+2025-04-30,Wednesday,9,Berlin,Germany,EMEA,4954,3600,2.16,0.7267,0.2961
+2025-04-30,Wednesday,10,Dubai,UAE,EMEA,5398,3964,2.21,0.7344,0.2868
+2025-04-30,Wednesday,11,São Paulo,Brazil,LatAm,14292,10256,2.12,0.7176,0.2933
+2025-04-30,Wednesday,12,Mexico City,Mexico,LatAm,9000,6540,2.22,0.7267,0.2994
+2025-04-30,Wednesday,13,Buenos Aires,Argentina,LatAm,5191,3805,2.11,0.733,0.282
+2025-04-30,Wednesday,14,Bogotá,Colombia,LatAm,4282,3085,2.09,0.7204,0.3002
+2025-04-30,Wednesday,15,Lima,Peru,LatAm,3308,2405,2.16,0.727,0.2855
+2025-04-30,Wednesday,16,Tokyo,Japan,APAC,7622,5522,2.16,0.7245,0.2907
+2025-04-30,Wednesday,17,Sydney,Australia,APAC,4766,3414,2.06,0.7163,0.2926
+2025-04-30,Wednesday,18,Singapore,Singapore,APAC,6245,4581,2.11,0.7335,0.2915
+2025-04-30,Wednesday,19,Jakarta,Indonesia,APAC,8966,6498,2.05,0.7247,0.2959
+2025-04-30,Wednesday,20,Mumbai,India,APAC,12389,9087,2.2,0.7335,0.285
+2025-05-01,Thursday,1,New York,United States,US & Canada,17180,12387,2.06,0.721,0.2969
+2025-05-01,Thursday,2,Los Angeles,United States,US & Canada,12413,8849,2.06,0.7129,0.3007
+2025-05-01,Thursday,3,Chicago,United States,US & Canada,8205,6033,2.1,0.7353,0.2879
+2025-05-01,Thursday,4,Toronto,Canada,US & Canada,6291,4613,2.24,0.7333,0.2859
+2025-05-01,Thursday,5,Miami,United States,US & Canada,5233,3694,2.23,0.706,0.2793
+2025-05-01,Thursday,6,London,United Kingdom,EMEA,12565,9000,2.13,0.7163,0.2904
+2025-05-01,Thursday,7,Paris,France,EMEA,9011,6558,2.05,0.7278,0.2917
+2025-05-01,Thursday,8,Amsterdam,Netherlands,EMEA,4405,3261,2.09,0.7403,0.288
+2025-05-01,Thursday,9,Berlin,Germany,EMEA,5359,3757,2.09,0.7011,0.2895
+2025-05-01,Thursday,10,Dubai,UAE,EMEA,5816,4288,2.23,0.7373,0.285
+2025-05-01,Thursday,11,São Paulo,Brazil,LatAm,14004,10335,2.14,0.738,0.2794
+2025-05-01,Thursday,12,Mexico City,Mexico,LatAm,9728,7011,2.13,0.7207,0.2923
+2025-05-01,Thursday,13,Buenos Aires,Argentina,LatAm,5463,3869,2.08,0.7083,0.2982
+2025-05-01,Thursday,14,Bogotá,Colombia,LatAm,4442,3243,2.24,0.7301,0.285
+2025-05-01,Thursday,15,Lima,Peru,LatAm,3474,2505,2.22,0.7211,0.2944
+2025-05-01,Thursday,16,Tokyo,Japan,APAC,8226,5832,2.15,0.709,0.2886
+2025-05-01,Thursday,17,Sydney,Australia,APAC,5137,3723,2.17,0.7248,0.2942
+2025-05-01,Thursday,18,Singapore,Singapore,APAC,6405,4636,2.12,0.7238,0.2911
+2025-05-01,Thursday,19,Jakarta,Indonesia,APAC,9749,7153,2.25,0.7337,0.2852
+2025-05-01,Thursday,20,Mumbai,India,APAC,14042,9995,2.07,0.7118,0.2803
+2025-05-02,Friday,1,New York,United States,US & Canada,17982,12979,2.1,0.7218,0.2819
+2025-05-02,Friday,2,Los Angeles,United States,US & Canada,13621,9720,2.13,0.7136,0.2859
+2025-05-02,Friday,3,Chicago,United States,US & Canada,9194,6747,2.11,0.7338,0.2961
+2025-05-02,Friday,4,Toronto,Canada,US & Canada,6638,4676,2.09,0.7045,0.2899
+2025-05-02,Friday,5,Miami,United States,US & Canada,5860,4335,2.12,0.7398,0.2848
+2025-05-02,Friday,6,London,United Kingdom,EMEA,13896,9847,2.13,0.7086,0.2823
+2025-05-02,Friday,7,Paris,France,EMEA,10083,7348,2.05,0.7288,0.2895
+2025-05-02,Friday,8,Amsterdam,Netherlands,EMEA,4823,3531,2.06,0.7321,0.2901
+2025-05-02,Friday,9,Berlin,Germany,EMEA,5657,4056,2.14,0.7169,0.2974
+2025-05-02,Friday,10,Dubai,UAE,EMEA,6486,4619,2.24,0.7122,0.2793
+2025-05-02,Friday,11,São Paulo,Brazil,LatAm,15417,11224,2.16,0.728,0.29
+2025-05-02,Friday,12,Mexico City,Mexico,LatAm,11144,7995,2.07,0.7174,0.2797
+2025-05-02,Friday,13,Buenos Aires,Argentina,LatAm,5987,4408,2.14,0.7362,0.3002
+2025-05-02,Friday,14,Bogotá,Colombia,LatAm,5092,3566,2.26,0.7003,0.3015
+2025-05-02,Friday,15,Lima,Peru,LatAm,3751,2721,2.19,0.7254,0.288
+2025-05-02,Friday,16,Tokyo,Japan,APAC,8780,6233,2.07,0.7099,0.3016
+2025-05-02,Friday,17,Sydney,Australia,APAC,5834,4083,2.19,0.6999,0.285
+2025-05-02,Friday,18,Singapore,Singapore,APAC,7299,5217,2.14,0.7147,0.2827
+2025-05-02,Friday,19,Jakarta,Indonesia,APAC,10225,7324,2.24,0.7163,0.2981
+2025-05-02,Friday,20,Mumbai,India,APAC,14834,10675,2.13,0.7196,0.2792
+2025-05-03,Saturday,1,New York,United States,US & Canada,22157,16398,2.13,0.7401,0.2838
+2025-05-03,Saturday,2,Los Angeles,United States,US & Canada,14826,10566,2.14,0.7127,0.2855
+2025-05-03,Saturday,3,Chicago,United States,US & Canada,10280,7211,2.14,0.7015,0.2819
+2025-05-03,Saturday,4,Toronto,Canada,US & Canada,7419,5198,2.08,0.7006,0.3002
+2025-05-03,Saturday,5,Miami,United States,US & Canada,6377,4521,2.21,0.709,0.2996
+2025-05-03,Saturday,6,London,United Kingdom,EMEA,15232,10969,2.12,0.7201,0.2902
+2025-05-03,Saturday,7,Paris,France,EMEA,11061,7784,2.22,0.7037,0.2991
+2025-05-03,Saturday,8,Amsterdam,Netherlands,EMEA,5305,3857,2.1,0.7271,0.2788
+2025-05-03,Saturday,9,Berlin,Germany,EMEA,6446,4694,2.09,0.7282,0.2981
+2025-05-03,Saturday,10,Dubai,UAE,EMEA,7374,5452,2.1,0.7393,0.285
+2025-05-03,Saturday,11,São Paulo,Brazil,LatAm,17548,12675,2.25,0.7223,0.2926
+2025-05-03,Saturday,12,Mexico City,Mexico,LatAm,12461,8831,2.13,0.7087,0.2961
+2025-05-03,Saturday,13,Buenos Aires,Argentina,LatAm,6747,4725,2.24,0.7003,0.2885
+2025-05-03,Saturday,14,Bogotá,Colombia,LatAm,5652,3957,2.17,0.7001,0.2977
+2025-05-03,Saturday,15,Lima,Peru,LatAm,4239,3128,2.11,0.7378,0.2924
+2025-05-03,Saturday,16,Tokyo,Japan,APAC,10014,7175,2.18,0.7165,0.2884
+2025-05-03,Saturday,17,Sydney,Australia,APAC,6290,4579,2.22,0.728,0.2863
+2025-05-03,Saturday,18,Singapore,Singapore,APAC,7897,5533,2.18,0.7006,0.2951
+2025-05-03,Saturday,19,Jakarta,Indonesia,APAC,11643,8555,2.11,0.7348,0.293
+2025-05-03,Saturday,20,Mumbai,India,APAC,16470,11870,2.19,0.7207,0.2784
+2025-05-04,Sunday,1,New York,United States,US & Canada,21007,15373,2.25,0.7318,0.2944
+2025-05-04,Sunday,2,Los Angeles,United States,US & Canada,14574,10393,2.12,0.7131,0.2798
+2025-05-04,Sunday,3,Chicago,United States,US & Canada,9922,7132,2.07,0.7188,0.2863
+2025-05-04,Sunday,4,Toronto,Canada,US & Canada,7080,4957,2.12,0.7001,0.2793
+2025-05-04,Sunday,5,Miami,United States,US & Canada,5914,4316,2.13,0.7298,0.2997
+2025-05-04,Sunday,6,London,United Kingdom,EMEA,14363,10349,2.19,0.7205,0.3004
+2025-05-04,Sunday,7,Paris,France,EMEA,10635,7843,2.14,0.7375,0.2923
+2025-05-04,Sunday,8,Amsterdam,Netherlands,EMEA,5102,3745,2.15,0.7341,0.297
+2025-05-04,Sunday,9,Berlin,Germany,EMEA,6217,4355,2.16,0.7005,0.2789
+2025-05-04,Sunday,10,Dubai,UAE,EMEA,6975,4940,2.05,0.7082,0.2917
+2025-05-04,Sunday,11,São Paulo,Brazil,LatAm,16111,11497,2.16,0.7136,0.2843
+2025-05-04,Sunday,12,Mexico City,Mexico,LatAm,11862,8679,2.11,0.7317,0.3016
+2025-05-04,Sunday,13,Buenos Aires,Argentina,LatAm,6526,4722,2.21,0.7235,0.2861
+2025-05-04,Sunday,14,Bogotá,Colombia,LatAm,5433,3859,2.08,0.7102,0.2849
+2025-05-04,Sunday,15,Lima,Peru,LatAm,3974,2941,2.18,0.7401,0.2849
+2025-05-04,Sunday,16,Tokyo,Japan,APAC,9625,6878,2.21,0.7146,0.2857
+2025-05-04,Sunday,17,Sydney,Australia,APAC,6120,4526,2.14,0.7395,0.2901
+2025-05-04,Sunday,18,Singapore,Singapore,APAC,7731,5538,2.12,0.7163,0.2872
+2025-05-04,Sunday,19,Jakarta,Indonesia,APAC,11188,8220,2.05,0.7347,0.287
+2025-05-04,Sunday,20,Mumbai,India,APAC,15450,10827,2.04,0.7008,0.2924
+2025-05-05,Monday,1,New York,United States,US & Canada,17002,12595,2.18,0.7408,0.2895
+2025-05-05,Monday,2,Los Angeles,United States,US & Canada,11566,8485,2.13,0.7336,0.3002
+2025-05-05,Monday,3,Chicago,United States,US & Canada,8099,5715,2.09,0.7057,0.2956
+2025-05-05,Monday,4,Toronto,Canada,US & Canada,5903,4201,2.19,0.7116,0.2998
+2025-05-05,Monday,5,Miami,United States,US & Canada,4852,3557,2.09,0.7332,0.2798
+2025-05-05,Monday,6,London,United Kingdom,EMEA,11793,8631,2.19,0.7319,0.2937
+2025-05-05,Monday,7,Paris,France,EMEA,8620,6304,2.16,0.7313,0.2802
+2025-05-05,Monday,8,Amsterdam,Netherlands,EMEA,4000,2941,2.2,0.7352,0.283
+2025-05-05,Monday,9,Berlin,Germany,EMEA,4868,3521,2.14,0.7233,0.3015
+2025-05-05,Monday,10,Dubai,UAE,EMEA,5480,4018,2.18,0.7332,0.2987
+2025-05-05,Monday,11,São Paulo,Brazil,LatAm,13495,9976,2.17,0.7392,0.2959
+2025-05-05,Monday,12,Mexico City,Mexico,LatAm,9109,6470,2.23,0.7103,0.2818
+2025-05-05,Monday,13,Buenos Aires,Argentina,LatAm,5202,3762,2.12,0.7231,0.2901
+2025-05-05,Monday,14,Bogotá,Colombia,LatAm,4216,2961,2.05,0.7023,0.2874
+2025-05-05,Monday,15,Lima,Peru,LatAm,3404,2451,2.18,0.7199,0.2864
+2025-05-05,Monday,16,Tokyo,Japan,APAC,7904,5763,2.06,0.7291,0.2872
+2025-05-05,Monday,17,Sydney,Australia,APAC,5012,3530,2.18,0.7044,0.2851
+2025-05-05,Monday,18,Singapore,Singapore,APAC,6399,4530,2.19,0.7079,0.288
+2025-05-05,Monday,19,Jakarta,Indonesia,APAC,9011,6605,2.19,0.733,0.282
+2025-05-05,Monday,20,Mumbai,India,APAC,12419,8887,2.2,0.7156,0.2872
+2025-05-06,Tuesday,1,New York,United States,US & Canada,16465,12082,2.15,0.7338,0.3
+2025-05-06,Tuesday,2,Los Angeles,United States,US & Canada,12242,9005,2.18,0.7356,0.2903
+2025-05-06,Tuesday,3,Chicago,United States,US & Canada,7874,5657,2.17,0.7184,0.2952
+2025-05-06,Tuesday,4,Toronto,Canada,US & Canada,6034,4349,2.24,0.7208,0.2804
+2025-05-06,Tuesday,5,Miami,United States,US & Canada,4982,3629,2.19,0.7284,0.2998
+2025-05-06,Tuesday,6,London,United Kingdom,EMEA,11793,8703,2.18,0.738,0.3009
+2025-05-06,Tuesday,7,Paris,France,EMEA,8597,6081,2.05,0.7073,0.279
+2025-05-06,Tuesday,8,Amsterdam,Netherlands,EMEA,4286,3126,2.25,0.7293,0.2788
+2025-05-06,Tuesday,9,Berlin,Germany,EMEA,5015,3704,2.14,0.7385,0.2944
+2025-05-06,Tuesday,10,Dubai,UAE,EMEA,5586,3958,2.08,0.7086,0.2803
+2025-05-06,Tuesday,11,São Paulo,Brazil,LatAm,13552,9843,2.26,0.7263,0.3004
+2025-05-06,Tuesday,12,Mexico City,Mexico,LatAm,9581,6905,2.14,0.7207,0.2983
+2025-05-06,Tuesday,13,Buenos Aires,Argentina,LatAm,5287,3782,2.15,0.7153,0.2843
+2025-05-06,Tuesday,14,Bogotá,Colombia,LatAm,4236,2975,2.05,0.7024,0.2869
+2025-05-06,Tuesday,15,Lima,Peru,LatAm,3399,2403,2.24,0.7071,0.2784
+2025-05-06,Tuesday,16,Tokyo,Japan,APAC,8011,5720,2.23,0.714,0.2962
+2025-05-06,Tuesday,17,Sydney,Australia,APAC,4984,3647,2.2,0.7317,0.2931
+2025-05-06,Tuesday,18,Singapore,Singapore,APAC,6151,4534,2.2,0.7371,0.2805
+2025-05-06,Tuesday,19,Jakarta,Indonesia,APAC,9074,6415,2.11,0.707,0.2913
+2025-05-06,Tuesday,20,Mumbai,India,APAC,12975,9445,2.16,0.7279,0.2803
+2025-05-07,Wednesday,1,New York,United States,US & Canada,16559,11768,2.07,0.7107,0.2851
+2025-05-07,Wednesday,2,Los Angeles,United States,US & Canada,11947,8613,2.11,0.7209,0.2942
+2025-05-07,Wednesday,3,Chicago,United States,US & Canada,8071,5818,2.21,0.7208,0.2868
+2025-05-07,Wednesday,4,Toronto,Canada,US & Canada,6054,4379,2.19,0.7233,0.293
+2025-05-07,Wednesday,5,Miami,United States,US & Canada,4968,3508,2.08,0.7061,0.2935
+2025-05-07,Wednesday,6,London,United Kingdom,EMEA,12410,8864,2.2,0.7143,0.2835
+2025-05-07,Wednesday,7,Paris,France,EMEA,8688,6227,2.1,0.7167,0.2882
+2025-05-07,Wednesday,8,Amsterdam,Netherlands,EMEA,4342,3101,2.24,0.7143,0.2898
+2025-05-07,Wednesday,9,Berlin,Germany,EMEA,5270,3765,2.24,0.7144,0.3004
+2025-05-07,Wednesday,10,Dubai,UAE,EMEA,5854,4326,2.17,0.7389,0.2984
+2025-05-07,Wednesday,11,São Paulo,Brazil,LatAm,13779,10008,2.24,0.7263,0.2988
+2025-05-07,Wednesday,12,Mexico City,Mexico,LatAm,9573,6787,2.24,0.709,0.2793
+2025-05-07,Wednesday,13,Buenos Aires,Argentina,LatAm,5370,3796,2.18,0.7069,0.2843
+2025-05-07,Wednesday,14,Bogotá,Colombia,LatAm,4448,3151,2.13,0.7083,0.2835
+2025-05-07,Wednesday,15,Lima,Peru,LatAm,3349,2456,2.19,0.7335,0.2794
+2025-05-07,Wednesday,16,Tokyo,Japan,APAC,7870,5822,2.2,0.7398,0.2866
+2025-05-07,Wednesday,17,Sydney,Australia,APAC,5061,3661,2.16,0.7233,0.2806
+2025-05-07,Wednesday,18,Singapore,Singapore,APAC,6420,4701,2.16,0.7323,0.2799
+2025-05-07,Wednesday,19,Jakarta,Indonesia,APAC,9267,6862,2.07,0.7405,0.2839
+2025-05-07,Wednesday,20,Mumbai,India,APAC,12507,8737,2.1,0.6986,0.2891
+2025-05-08,Thursday,1,New York,United States,US & Canada,17242,12131,2.2,0.7036,0.3015
+2025-05-08,Thursday,2,Los Angeles,United States,US & Canada,12257,8652,2.13,0.7059,0.295
+2025-05-08,Thursday,3,Chicago,United States,US & Canada,8391,6031,2.1,0.7187,0.284
+2025-05-08,Thursday,4,Toronto,Canada,US & Canada,6382,4578,2.22,0.7174,0.2794
+2025-05-08,Thursday,5,Miami,United States,US & Canada,5266,3771,2.14,0.7161,0.2798
+2025-05-08,Thursday,6,London,United Kingdom,EMEA,12865,9346,2.14,0.7265,0.2883
+2025-05-08,Thursday,7,Paris,France,EMEA,9003,6498,2.16,0.7218,0.297
+2025-05-08,Thursday,8,Amsterdam,Netherlands,EMEA,4378,3196,2.07,0.73,0.2921
+2025-05-08,Thursday,9,Berlin,Germany,EMEA,5365,3944,2.09,0.7352,0.2973
+2025-05-08,Thursday,10,Dubai,UAE,EMEA,5998,4428,2.19,0.7383,0.283
+2025-05-08,Thursday,11,São Paulo,Brazil,LatAm,14639,10588,2.23,0.7233,0.2842
+2025-05-08,Thursday,12,Mexico City,Mexico,LatAm,10038,7252,2.16,0.7225,0.2902
+2025-05-08,Thursday,13,Buenos Aires,Argentina,LatAm,5536,4015,2.08,0.7253,0.2904
+2025-05-08,Thursday,14,Bogotá,Colombia,LatAm,4513,3188,2.21,0.7063,0.2853
+2025-05-08,Thursday,15,Lima,Peru,LatAm,3461,2505,2.15,0.7237,0.2928
+2025-05-08,Thursday,16,Tokyo,Japan,APAC,8207,5817,2.21,0.7088,0.2864
+2025-05-08,Thursday,17,Sydney,Australia,APAC,5289,3737,2.22,0.7065,0.2994
+2025-05-08,Thursday,18,Singapore,Singapore,APAC,6800,4839,2.23,0.7116,0.2788
+2025-05-08,Thursday,19,Jakarta,Indonesia,APAC,9825,7253,2.23,0.7382,0.2803
+2025-05-08,Thursday,20,Mumbai,India,APAC,13580,9866,2.16,0.7265,0.3008
+2025-05-09,Friday,1,New York,United States,US & Canada,18373,13161,2.14,0.7163,0.2834
+2025-05-09,Friday,2,Los Angeles,United States,US & Canada,13783,9962,2.21,0.7228,0.2903
+2025-05-09,Friday,3,Chicago,United States,US & Canada,9301,6871,2.11,0.7387,0.2942
+2025-05-09,Friday,4,Toronto,Canada,US & Canada,6856,4825,2.08,0.7038,0.3005
+2025-05-09,Friday,5,Miami,United States,US & Canada,5681,3976,2.21,0.6999,0.2988
+2025-05-09,Friday,6,London,United Kingdom,EMEA,13576,9536,2.22,0.7024,0.2967
+2025-05-09,Friday,7,Paris,France,EMEA,9999,7019,2.13,0.702,0.2791
+2025-05-09,Friday,8,Amsterdam,Netherlands,EMEA,4929,3468,2.16,0.7035,0.3012
+2025-05-09,Friday,9,Berlin,Germany,EMEA,5708,4014,2.22,0.7032,0.2917
+2025-05-09,Friday,10,Dubai,UAE,EMEA,6668,4854,2.18,0.728,0.2835
+2025-05-09,Friday,11,São Paulo,Brazil,LatAm,15896,11507,2.22,0.7239,0.2807
+2025-05-09,Friday,12,Mexico City,Mexico,LatAm,10921,7877,2.22,0.7213,0.2921
+2025-05-09,Friday,13,Buenos Aires,Argentina,LatAm,6357,4539,2.13,0.714,0.2867
+2025-05-09,Friday,14,Bogotá,Colombia,LatAm,5115,3739,2.05,0.7309,0.2885
+2025-05-09,Friday,15,Lima,Peru,LatAm,3831,2759,2.06,0.7202,0.281
+2025-05-09,Friday,16,Tokyo,Japan,APAC,9156,6435,2.11,0.7028,0.2941
+2025-05-09,Friday,17,Sydney,Australia,APAC,5835,4285,2.14,0.7343,0.2986
+2025-05-09,Friday,18,Singapore,Singapore,APAC,7029,5149,2.07,0.7326,0.2814
+2025-05-09,Friday,19,Jakarta,Indonesia,APAC,10614,7560,2.09,0.7123,0.2946
+2025-05-09,Friday,20,Mumbai,India,APAC,14687,10536,2.08,0.7174,0.2804
+2025-05-10,Saturday,1,New York,United States,US & Canada,20791,15051,2.16,0.7239,0.289
+2025-05-10,Saturday,2,Los Angeles,United States,US & Canada,15307,11038,2.09,0.7211,0.299
+2025-05-10,Saturday,3,Chicago,United States,US & Canada,10116,7442,2.17,0.7357,0.2814
+2025-05-10,Saturday,4,Toronto,Canada,US & Canada,7782,5629,2.13,0.7234,0.3015
+2025-05-10,Saturday,5,Miami,United States,US & Canada,6359,4681,2.09,0.7362,0.2926
+2025-05-10,Saturday,6,London,United Kingdom,EMEA,15651,11356,2.25,0.7256,0.2857
+2025-05-10,Saturday,7,Paris,France,EMEA,11452,8302,2.24,0.7249,0.2905
+2025-05-10,Saturday,8,Amsterdam,Netherlands,EMEA,5321,3929,2.21,0.7384,0.2887
+2025-05-10,Saturday,9,Berlin,Germany,EMEA,6451,4775,2.2,0.7402,0.2922
+2025-05-10,Saturday,10,Dubai,UAE,EMEA,7494,5377,2.22,0.7175,0.2953
+2025-05-10,Saturday,11,São Paulo,Brazil,LatAm,16979,12089,2.17,0.712,0.2984
+2025-05-10,Saturday,12,Mexico City,Mexico,LatAm,12604,8819,2.06,0.6997,0.2989
+2025-05-10,Saturday,13,Buenos Aires,Argentina,LatAm,6921,5102,2.11,0.7372,0.288
+2025-05-10,Saturday,14,Bogotá,Colombia,LatAm,5467,3831,2.13,0.7007,0.2966
+2025-05-10,Saturday,15,Lima,Peru,LatAm,4224,3033,2.05,0.718,0.2899
+2025-05-10,Saturday,16,Tokyo,Japan,APAC,10310,7403,2.14,0.718,0.2923
+2025-05-10,Saturday,17,Sydney,Australia,APAC,6326,4553,2.22,0.7197,0.2862
+2025-05-10,Saturday,18,Singapore,Singapore,APAC,7940,5724,2.09,0.7209,0.2801
+2025-05-10,Saturday,19,Jakarta,Indonesia,APAC,12000,8425,2.1,0.7021,0.3012
+2025-05-10,Saturday,20,Mumbai,India,APAC,16193,11421,2.24,0.7053,0.2793
+2025-05-11,Sunday,1,New York,United States,US & Canada,19463,13646,2.13,0.7011,0.2905
+2025-05-11,Sunday,2,Los Angeles,United States,US & Canada,14557,10621,2.13,0.7296,0.2808
+2025-05-11,Sunday,3,Chicago,United States,US & Canada,9865,7203,2.05,0.7302,0.2958
+2025-05-11,Sunday,4,Toronto,Canada,US & Canada,7162,5018,2.22,0.7007,0.2958
+2025-05-11,Sunday,5,Miami,United States,US & Canada,6002,4261,2.13,0.71,0.2851
+2025-05-11,Sunday,6,London,United Kingdom,EMEA,15016,10583,2.24,0.7048,0.2797
+2025-05-11,Sunday,7,Paris,France,EMEA,10589,7789,2.18,0.7356,0.2898
+2025-05-11,Sunday,8,Amsterdam,Netherlands,EMEA,5225,3692,2.12,0.7066,0.295
+2025-05-11,Sunday,9,Berlin,Germany,EMEA,6274,4608,2.21,0.7345,0.2986
+2025-05-11,Sunday,10,Dubai,UAE,EMEA,7002,4914,2.12,0.7018,0.2865
+2025-05-11,Sunday,11,São Paulo,Brazil,LatAm,16709,12179,2.07,0.7289,0.3016
+2025-05-11,Sunday,12,Mexico City,Mexico,LatAm,11878,8622,2.04,0.7259,0.2876
+2025-05-11,Sunday,13,Buenos Aires,Argentina,LatAm,6425,4710,2.07,0.733,0.2818
+2025-05-11,Sunday,14,Bogotá,Colombia,LatAm,5378,3770,2.16,0.701,0.2886
+2025-05-11,Sunday,15,Lima,Peru,LatAm,4091,2994,2.18,0.7318,0.295
+2025-05-11,Sunday,16,Tokyo,Japan,APAC,9739,6905,2.25,0.709,0.2809
+2025-05-11,Sunday,17,Sydney,Australia,APAC,6190,4397,2.21,0.7104,0.288
+2025-05-11,Sunday,18,Singapore,Singapore,APAC,7711,5454,2.22,0.7073,0.2995
+2025-05-11,Sunday,19,Jakarta,Indonesia,APAC,11037,7821,2.18,0.7086,0.2934
+2025-05-11,Sunday,20,Mumbai,India,APAC,15757,11640,2.14,0.7387,0.2988
+2025-05-12,Monday,1,New York,United States,US & Canada,15991,11739,2.12,0.7341,0.2796
+2025-05-12,Monday,2,Los Angeles,United States,US & Canada,11817,8583,2.17,0.7263,0.2972
+2025-05-12,Monday,3,Chicago,United States,US & Canada,7950,5769,2.15,0.7257,0.3008
+2025-05-12,Monday,4,Toronto,Canada,US & Canada,5925,4348,2.06,0.7339,0.2981
+2025-05-12,Monday,5,Miami,United States,US & Canada,5017,3624,2.08,0.7223,0.2917
+2025-05-12,Monday,6,London,United Kingdom,EMEA,11917,8478,2.1,0.7114,0.2852
+2025-05-12,Monday,7,Paris,France,EMEA,8701,6229,2.12,0.7159,0.2895
+2025-05-12,Monday,8,Amsterdam,Netherlands,EMEA,4112,2925,2.14,0.7114,0.2973
+2025-05-12,Monday,9,Berlin,Germany,EMEA,5152,3629,2.08,0.7043,0.2794
+2025-05-12,Monday,10,Dubai,UAE,EMEA,5765,4151,2.17,0.7201,0.2837
+2025-05-12,Monday,11,São Paulo,Brazil,LatAm,13467,9789,2.07,0.7269,0.2904
+2025-05-12,Monday,12,Mexico City,Mexico,LatAm,9444,6747,2.23,0.7144,0.2926
+2025-05-12,Monday,13,Buenos Aires,Argentina,LatAm,5339,3859,2.25,0.7228,0.2998
+2025-05-12,Monday,14,Bogotá,Colombia,LatAm,4286,3035,2.13,0.7082,0.2962
+2025-05-12,Monday,15,Lima,Peru,LatAm,3418,2531,2.13,0.7404,0.2924
+2025-05-12,Monday,16,Tokyo,Japan,APAC,7946,5856,2.22,0.737,0.2974
+2025-05-12,Monday,17,Sydney,Australia,APAC,5057,3647,2.16,0.7211,0.2849
+2025-05-12,Monday,18,Singapore,Singapore,APAC,6220,4421,2.09,0.7108,0.2999
+2025-05-12,Monday,19,Jakarta,Indonesia,APAC,9337,6816,2.13,0.73,0.2935
+2025-05-12,Monday,20,Mumbai,India,APAC,12603,8833,2.12,0.7009,0.2915
+2025-05-13,Tuesday,1,New York,United States,US & Canada,16465,11700,2.09,0.7106,0.2819
+2025-05-13,Tuesday,2,Los Angeles,United States,US & Canada,12159,8790,2.08,0.7229,0.2955
+2025-05-13,Tuesday,3,Chicago,United States,US & Canada,7865,5627,2.24,0.7155,0.2947
+2025-05-13,Tuesday,4,Toronto,Canada,US & Canada,5797,4104,2.09,0.708,0.296
+2025-05-13,Tuesday,5,Miami,United States,US & Canada,4991,3649,2.05,0.7311,0.2887
+2025-05-13,Tuesday,6,London,United Kingdom,EMEA,12179,8814,2.18,0.7237,0.2804
+2025-05-13,Tuesday,7,Paris,France,EMEA,8566,6257,2.23,0.7304,0.2811
+2025-05-13,Tuesday,8,Amsterdam,Netherlands,EMEA,4262,3059,2.13,0.7178,0.29
+2025-05-13,Tuesday,9,Berlin,Germany,EMEA,5083,3588,2.21,0.7058,0.2788
+2025-05-13,Tuesday,10,Dubai,UAE,EMEA,5623,4119,2.24,0.7325,0.2873
+2025-05-13,Tuesday,11,São Paulo,Brazil,LatAm,13617,9678,2.21,0.7107,0.288
+2025-05-13,Tuesday,12,Mexico City,Mexico,LatAm,9697,6875,2.18,0.709,0.2874
+2025-05-13,Tuesday,13,Buenos Aires,Argentina,LatAm,5489,3884,2.17,0.7076,0.284
+2025-05-13,Tuesday,14,Bogotá,Colombia,LatAm,4280,3170,2.16,0.7407,0.2868
+2025-05-13,Tuesday,15,Lima,Peru,LatAm,3455,2426,2.07,0.7023,0.288
+2025-05-13,Tuesday,16,Tokyo,Japan,APAC,7792,5567,2.14,0.7145,0.2922
+2025-05-13,Tuesday,17,Sydney,Australia,APAC,4960,3564,2.21,0.7186,0.2878
+2025-05-13,Tuesday,18,Singapore,Singapore,APAC,6410,4649,2.17,0.7252,0.2869
+2025-05-13,Tuesday,19,Jakarta,Indonesia,APAC,9156,6447,2.07,0.7041,0.2786
+2025-05-13,Tuesday,20,Mumbai,India,APAC,12959,9104,2.11,0.7025,0.2969
+2025-05-14,Wednesday,1,New York,United States,US & Canada,16893,11864,2.14,0.7023,0.2927
+2025-05-14,Wednesday,2,Los Angeles,United States,US & Canada,12076,8603,2.07,0.7124,0.2843
+2025-05-14,Wednesday,3,Chicago,United States,US & Canada,8085,5759,2.06,0.7123,0.283
+2025-05-14,Wednesday,4,Toronto,Canada,US & Canada,6247,4535,2.11,0.7259,0.2866
+2025-05-14,Wednesday,5,Miami,United States,US & Canada,5081,3575,2.21,0.7037,0.2852
+2025-05-14,Wednesday,6,London,United Kingdom,EMEA,12582,9174,2.17,0.7291,0.2896
+2025-05-14,Wednesday,7,Paris,France,EMEA,9102,6462,2.22,0.71,0.2992
+2025-05-14,Wednesday,8,Amsterdam,Netherlands,EMEA,4247,3125,2.13,0.7359,0.2785
+2025-05-14,Wednesday,9,Berlin,Germany,EMEA,5617,3958,2.19,0.7046,0.2871
+2025-05-14,Wednesday,10,Dubai,UAE,EMEA,5813,4126,2.21,0.7098,0.2798
+2025-05-14,Wednesday,11,São Paulo,Brazil,LatAm,14173,10219,2.11,0.721,0.2911
+2025-05-14,Wednesday,12,Mexico City,Mexico,LatAm,9525,6741,2.04,0.7077,0.2801
+2025-05-14,Wednesday,13,Buenos Aires,Argentina,LatAm,5554,4107,2.1,0.7394,0.279
+2025-05-14,Wednesday,14,Bogotá,Colombia,LatAm,4421,3241,2.09,0.733,0.2918
+2025-05-14,Wednesday,15,Lima,Peru,LatAm,3376,2503,2.23,0.7414,0.281
+2025-05-14,Wednesday,16,Tokyo,Japan,APAC,7830,5770,2.19,0.7369,0.2851
+2025-05-14,Wednesday,17,Sydney,Australia,APAC,5163,3756,2.25,0.7274,0.2884
+2025-05-14,Wednesday,18,Singapore,Singapore,APAC,6519,4688,2.21,0.7191,0.3011
+2025-05-14,Wednesday,19,Jakarta,Indonesia,APAC,9274,6617,2.06,0.7135,0.2904
+2025-05-14,Wednesday,20,Mumbai,India,APAC,12766,9162,2.21,0.7177,0.2975
+2025-05-15,Thursday,1,New York,United States,US & Canada,16948,12164,2.18,0.7177,0.2996
+2025-05-15,Thursday,2,Los Angeles,United States,US & Canada,12712,9095,2.17,0.7155,0.3015
+2025-05-15,Thursday,3,Chicago,United States,US & Canada,8455,5908,2.2,0.6988,0.2878
+2025-05-15,Thursday,4,Toronto,Canada,US & Canada,6184,4436,2.05,0.7173,0.2827
+2025-05-15,Thursday,5,Miami,United States,US & Canada,5385,3805,2.1,0.7065,0.3011
+2025-05-15,Thursday,6,London,United Kingdom,EMEA,12592,8861,2.13,0.7037,0.2977
+2025-05-15,Thursday,7,Paris,France,EMEA,9084,6372,2.19,0.7014,0.2917
+2025-05-15,Thursday,8,Amsterdam,Netherlands,EMEA,4312,3050,2.23,0.7073,0.2908
+2025-05-15,Thursday,9,Berlin,Germany,EMEA,5812,4140,2.1,0.7123,0.2846
+2025-05-15,Thursday,10,Dubai,UAE,EMEA,6014,4352,2.09,0.7236,0.296
+2025-05-15,Thursday,11,São Paulo,Brazil,LatAm,13844,10005,2.06,0.7227,0.3009
+2025-05-15,Thursday,12,Mexico City,Mexico,LatAm,9726,6999,2.08,0.7196,0.2858
+2025-05-15,Thursday,13,Buenos Aires,Argentina,LatAm,5178,3664,2.05,0.7076,0.2943
+2025-05-15,Thursday,14,Bogotá,Colombia,LatAm,4715,3424,2.21,0.7261,0.3009
+2025-05-15,Thursday,15,Lima,Peru,LatAm,3639,2568,2.07,0.7057,0.2852
+2025-05-15,Thursday,16,Tokyo,Japan,APAC,8034,5653,2.15,0.7036,0.283
+2025-05-15,Thursday,17,Sydney,Australia,APAC,5232,3723,2.23,0.7116,0.2815
+2025-05-15,Thursday,18,Singapore,Singapore,APAC,6491,4575,2.14,0.7048,0.293
+2025-05-15,Thursday,19,Jakarta,Indonesia,APAC,9568,7015,2.17,0.7332,0.2903
+2025-05-15,Thursday,20,Mumbai,India,APAC,13639,9988,2.23,0.7323,0.2887
+2025-05-16,Friday,1,New York,United States,US & Canada,18176,12745,2.16,0.7012,0.2933
+2025-05-16,Friday,2,Los Angeles,United States,US & Canada,13401,9373,2.08,0.6994,0.2852
+2025-05-16,Friday,3,Chicago,United States,US & Canada,9530,7033,2.14,0.738,0.2842
+2025-05-16,Friday,4,Toronto,Canada,US & Canada,6879,4831,2.07,0.7023,0.2837
+2025-05-16,Friday,5,Miami,United States,US & Canada,5963,4203,2.22,0.7049,0.2979
+2025-05-16,Friday,6,London,United Kingdom,EMEA,13497,9912,2.1,0.7344,0.29
+2025-05-16,Friday,7,Paris,France,EMEA,10354,7611,2.19,0.7351,0.2888
+2025-05-16,Friday,8,Amsterdam,Netherlands,EMEA,4833,3568,2.12,0.7382,0.3001
+2025-05-16,Friday,9,Berlin,Germany,EMEA,5724,4184,2.17,0.7309,0.2807
+2025-05-16,Friday,10,Dubai,UAE,EMEA,6468,4732,2.15,0.7316,0.2917
+2025-05-16,Friday,11,São Paulo,Brazil,LatAm,15332,11180,2.19,0.7292,0.2887
+2025-05-16,Friday,12,Mexico City,Mexico,LatAm,10986,7823,2.18,0.7121,0.2798
+2025-05-16,Friday,13,Buenos Aires,Argentina,LatAm,5712,4182,2.23,0.7322,0.2922
+2025-05-16,Friday,14,Bogotá,Colombia,LatAm,5055,3710,2.22,0.734,0.2901
+2025-05-16,Friday,15,Lima,Peru,LatAm,3879,2767,2.06,0.7133,0.2923
+2025-05-16,Friday,16,Tokyo,Japan,APAC,9209,6619,2.16,0.7188,0.2802
+2025-05-16,Friday,17,Sydney,Australia,APAC,5840,4179,2.06,0.7156,0.2977
+2025-05-16,Friday,18,Singapore,Singapore,APAC,7346,5260,2.19,0.7161,0.2944
+2025-05-16,Friday,19,Jakarta,Indonesia,APAC,10397,7325,2.23,0.7045,0.2932
+2025-05-16,Friday,20,Mumbai,India,APAC,14592,10729,2.11,0.7353,0.2798
+2025-05-17,Saturday,1,New York,United States,US & Canada,20354,14950,2.24,0.7345,0.2857
+2025-05-17,Saturday,2,Los Angeles,United States,US & Canada,15397,10798,2.25,0.7013,0.2926
+2025-05-17,Saturday,3,Chicago,United States,US & Canada,10180,7346,2.19,0.7216,0.2981
+2025-05-17,Saturday,4,Toronto,Canada,US & Canada,7703,5668,2.07,0.7358,0.2997
+2025-05-17,Saturday,5,Miami,United States,US & Canada,6677,4796,2.23,0.7183,0.2973
+2025-05-17,Saturday,6,London,United Kingdom,EMEA,15264,10937,2.2,0.7165,0.2827
+2025-05-17,Saturday,7,Paris,France,EMEA,11340,8186,2.25,0.7219,0.284
+2025-05-17,Saturday,8,Amsterdam,Netherlands,EMEA,5403,3960,2.21,0.733,0.2923
+2025-05-17,Saturday,9,Berlin,Germany,EMEA,6391,4704,2.09,0.736,0.293
+2025-05-17,Saturday,10,Dubai,UAE,EMEA,7479,5411,2.24,0.7235,0.2804
+2025-05-17,Saturday,11,São Paulo,Brazil,LatAm,17596,12600,2.15,0.7161,0.2912
+2025-05-17,Saturday,12,Mexico City,Mexico,LatAm,12014,8627,2.13,0.7181,0.2859
+2025-05-17,Saturday,13,Buenos Aires,Argentina,LatAm,6920,4988,2.14,0.7208,0.2796
+2025-05-17,Saturday,14,Bogotá,Colombia,LatAm,5791,4109,2.24,0.7095,0.2961
+2025-05-17,Saturday,15,Lima,Peru,LatAm,4408,3261,2.12,0.7399,0.2881
+2025-05-17,Saturday,16,Tokyo,Japan,APAC,10271,7559,2.11,0.736,0.2941
+2025-05-17,Saturday,17,Sydney,Australia,APAC,6521,4563,2.08,0.6998,0.2788
+2025-05-17,Saturday,18,Singapore,Singapore,APAC,7781,5735,2.23,0.7371,0.2793
+2025-05-17,Saturday,19,Jakarta,Indonesia,APAC,12166,8996,2.2,0.7394,0.2918
+2025-05-17,Saturday,20,Mumbai,India,APAC,15968,11625,2.24,0.728,0.2938
+2025-05-18,Sunday,1,New York,United States,US & Canada,20228,14815,2.21,0.7324,0.2893
+2025-05-18,Sunday,2,Los Angeles,United States,US & Canada,14683,10303,2.06,0.7017,0.2969
+2025-05-18,Sunday,3,Chicago,United States,US & Canada,10155,7127,2.07,0.7018,0.2831
+2025-05-18,Sunday,4,Toronto,Canada,US & Canada,7341,5270,2.12,0.7179,0.2946
+2025-05-18,Sunday,5,Miami,United States,US & Canada,6202,4382,2.06,0.7066,0.2984
+2025-05-18,Sunday,6,London,United Kingdom,EMEA,14331,10132,2.05,0.707,0.2913
+2025-05-18,Sunday,7,Paris,France,EMEA,10513,7500,2.18,0.7134,0.2808
+2025-05-18,Sunday,8,Amsterdam,Netherlands,EMEA,5090,3710,2.12,0.7289,0.2867
+2025-05-18,Sunday,9,Berlin,Germany,EMEA,6213,4515,2.12,0.7267,0.2788
+2025-05-18,Sunday,10,Dubai,UAE,EMEA,7112,5177,2.16,0.7279,0.2802
+2025-05-18,Sunday,11,São Paulo,Brazil,LatAm,16889,11947,2.25,0.7074,0.2787
+2025-05-18,Sunday,12,Mexico City,Mexico,LatAm,11555,8569,2.26,0.7416,0.28
+2025-05-18,Sunday,13,Buenos Aires,Argentina,LatAm,6653,4928,2.1,0.7407,0.2823
+2025-05-18,Sunday,14,Bogotá,Colombia,LatAm,5433,3935,2.17,0.7243,0.2877
+2025-05-18,Sunday,15,Lima,Peru,LatAm,4195,3090,2.11,0.7367,0.2893
+2025-05-18,Sunday,16,Tokyo,Japan,APAC,9397,6597,2.16,0.702,0.2892
+2025-05-18,Sunday,17,Sydney,Australia,APAC,6187,4512,2.2,0.7292,0.2894
+2025-05-18,Sunday,18,Singapore,Singapore,APAC,7333,5247,2.16,0.7156,0.2874
+2025-05-18,Sunday,19,Jakarta,Indonesia,APAC,11041,8065,2.05,0.7305,0.2847
+2025-05-18,Sunday,20,Mumbai,India,APAC,15401,11366,2.25,0.738,0.2993
+2025-05-19,Monday,1,New York,United States,US & Canada,14800,10632,2.16,0.7184,0.2916
+2025-05-19,Monday,2,Los Angeles,United States,US & Canada,12159,8799,2.1,0.7237,0.293
+2025-05-19,Monday,3,Chicago,United States,US & Canada,8207,5967,2.24,0.7271,0.2865
+2025-05-19,Monday,4,Toronto,Canada,US & Canada,5825,4175,2.25,0.7168,0.2952
+2025-05-19,Monday,5,Miami,United States,US & Canada,4887,3535,2.16,0.7234,0.2967
+2025-05-19,Monday,6,London,United Kingdom,EMEA,11858,8366,2.22,0.7055,0.2913
+2025-05-19,Monday,7,Paris,France,EMEA,8764,6393,2.2,0.7295,0.2798
+2025-05-19,Monday,8,Amsterdam,Netherlands,EMEA,4201,3094,2.15,0.7366,0.3001
+2025-05-19,Monday,9,Berlin,Germany,EMEA,5058,3691,2.17,0.7298,0.288
+2025-05-19,Monday,10,Dubai,UAE,EMEA,5592,3938,2.2,0.7042,0.2914
+2025-05-19,Monday,11,São Paulo,Brazil,LatAm,13700,9594,2.1,0.7003,0.282
+2025-05-19,Monday,12,Mexico City,Mexico,LatAm,9849,7109,2.17,0.7218,0.2862
+2025-05-19,Monday,13,Buenos Aires,Argentina,LatAm,5384,3971,2.25,0.7376,0.2905
+2025-05-19,Monday,14,Bogotá,Colombia,LatAm,4274,3043,2.07,0.712,0.2991
+2025-05-19,Monday,15,Lima,Peru,LatAm,3448,2474,2.1,0.7174,0.2905
+2025-05-19,Monday,16,Tokyo,Japan,APAC,7630,5343,2.14,0.7003,0.2932
+2025-05-19,Monday,17,Sydney,Australia,APAC,5079,3723,2.15,0.7331,0.2911
+2025-05-19,Monday,18,Singapore,Singapore,APAC,5925,4287,2.13,0.7236,0.2913
+2025-05-19,Monday,19,Jakarta,Indonesia,APAC,8951,6378,2.1,0.7126,0.2854
+2025-05-19,Monday,20,Mumbai,India,APAC,12718,9374,2.12,0.7371,0.2817
+2025-05-20,Tuesday,1,New York,United States,US & Canada,16446,12116,2.26,0.7367,0.2879
+2025-05-20,Tuesday,2,Los Angeles,United States,US & Canada,12278,8884,2.24,0.7236,0.2955
+2025-05-20,Tuesday,3,Chicago,United States,US & Canada,8328,6082,2.22,0.7303,0.2803
+2025-05-20,Tuesday,4,Toronto,Canada,US & Canada,5952,4363,2.1,0.7331,0.289
+2025-05-20,Tuesday,5,Miami,United States,US & Canada,5183,3680,2.09,0.71,0.2943
+2025-05-20,Tuesday,6,London,United Kingdom,EMEA,12048,8720,2.05,0.7238,0.3013
+2025-05-20,Tuesday,7,Paris,France,EMEA,8808,6309,2.08,0.7163,0.2906
+2025-05-20,Tuesday,8,Amsterdam,Netherlands,EMEA,4175,3059,2.09,0.7328,0.2868
+2025-05-20,Tuesday,9,Berlin,Germany,EMEA,5019,3665,2.17,0.7303,0.2813
+2025-05-20,Tuesday,10,Dubai,UAE,EMEA,5616,4005,2.1,0.7131,0.2819
+2025-05-20,Tuesday,11,São Paulo,Brazil,LatAm,13665,9693,2.07,0.7093,0.2976
+2025-05-20,Tuesday,12,Mexico City,Mexico,LatAm,10438,7451,2.08,0.7138,0.2817
+2025-05-20,Tuesday,13,Buenos Aires,Argentina,LatAm,5539,4073,2.22,0.7354,0.3008
+2025-05-20,Tuesday,14,Bogotá,Colombia,LatAm,4395,3071,2.09,0.6987,0.2791
+2025-05-20,Tuesday,15,Lima,Peru,LatAm,3294,2431,2.21,0.7379,0.2931
+2025-05-20,Tuesday,16,Tokyo,Japan,APAC,8012,5815,2.08,0.7258,0.2927
+2025-05-20,Tuesday,17,Sydney,Australia,APAC,4964,3472,2.2,0.6994,0.2943
+2025-05-20,Tuesday,18,Singapore,Singapore,APAC,6040,4290,2.12,0.7102,0.2931
+2025-05-20,Tuesday,19,Jakarta,Indonesia,APAC,9388,6762,2.15,0.7203,0.298
+2025-05-20,Tuesday,20,Mumbai,India,APAC,12433,9166,2.26,0.7372,0.291
+2025-05-21,Wednesday,1,New York,United States,US & Canada,16318,11610,2.15,0.7115,0.2817
+2025-05-21,Wednesday,2,Los Angeles,United States,US & Canada,12520,8919,2.18,0.7124,0.29
+2025-05-21,Wednesday,3,Chicago,United States,US & Canada,8546,6055,2.12,0.7085,0.2842
+2025-05-21,Wednesday,4,Toronto,Canada,US & Canada,5957,4397,2.1,0.7382,0.2981
+2025-05-21,Wednesday,5,Miami,United States,US & Canada,5306,3807,2.23,0.7174,0.2871
+2025-05-21,Wednesday,6,London,United Kingdom,EMEA,12414,9072,2.09,0.7308,0.2959
+2025-05-21,Wednesday,7,Paris,France,EMEA,9152,6763,2.14,0.739,0.2813
+2025-05-21,Wednesday,8,Amsterdam,Netherlands,EMEA,4410,3164,2.16,0.7175,0.2931
+2025-05-21,Wednesday,9,Berlin,Germany,EMEA,5176,3633,2.07,0.7018,0.2992
+2025-05-21,Wednesday,10,Dubai,UAE,EMEA,5800,4287,2.1,0.7392,0.2797
+2025-05-21,Wednesday,11,São Paulo,Brazil,LatAm,14298,10076,2.21,0.7047,0.2942
+2025-05-21,Wednesday,12,Mexico City,Mexico,LatAm,10271,7435,2.23,0.7239,0.2827
+2025-05-21,Wednesday,13,Buenos Aires,Argentina,LatAm,5659,4071,2.05,0.7194,0.2927
+2025-05-21,Wednesday,14,Bogotá,Colombia,LatAm,4614,3260,2.15,0.7066,0.2792
+2025-05-21,Wednesday,15,Lima,Peru,LatAm,3477,2466,2.21,0.7091,0.2993
+2025-05-21,Wednesday,16,Tokyo,Japan,APAC,8197,6043,2.22,0.7372,0.2904
+2025-05-21,Wednesday,17,Sydney,Australia,APAC,5098,3671,2.24,0.7201,0.2901
+2025-05-21,Wednesday,18,Singapore,Singapore,APAC,6492,4640,2.23,0.7148,0.2941
+2025-05-21,Wednesday,19,Jakarta,Indonesia,APAC,9259,6470,2.25,0.6988,0.2787
+2025-05-21,Wednesday,20,Mumbai,India,APAC,12805,9083,2.18,0.7093,0.2841
+2025-05-22,Thursday,1,New York,United States,US & Canada,17471,12422,2.14,0.711,0.2961
+2025-05-22,Thursday,2,Los Angeles,United States,US & Canada,12464,9097,2.24,0.7299,0.2906
+2025-05-22,Thursday,3,Chicago,United States,US & Canada,7733,5698,2.21,0.7368,0.2994
+2025-05-22,Thursday,4,Toronto,Canada,US & Canada,6267,4445,2.22,0.7093,0.297
+2025-05-22,Thursday,5,Miami,United States,US & Canada,5244,3728,2.17,0.7109,0.2923
+2025-05-22,Thursday,6,London,United Kingdom,EMEA,12095,8636,2.14,0.714,0.2958
+2025-05-22,Thursday,7,Paris,France,EMEA,9571,7020,2.18,0.7335,0.2847
+2025-05-22,Thursday,8,Amsterdam,Netherlands,EMEA,4480,3169,2.06,0.7073,0.283
+2025-05-22,Thursday,9,Berlin,Germany,EMEA,5412,3963,2.09,0.7323,0.2959
+2025-05-22,Thursday,10,Dubai,UAE,EMEA,5915,4143,2.21,0.7004,0.2986
+2025-05-22,Thursday,11,São Paulo,Brazil,LatAm,14349,10436,2.25,0.7273,0.2907
+2025-05-22,Thursday,12,Mexico City,Mexico,LatAm,9996,7353,2.06,0.7356,0.2796
+2025-05-22,Thursday,13,Buenos Aires,Argentina,LatAm,5805,4298,2.2,0.7404,0.3013
+2025-05-22,Thursday,14,Bogotá,Colombia,LatAm,4718,3330,2.07,0.7058,0.3004
+2025-05-22,Thursday,15,Lima,Peru,LatAm,3569,2624,2.16,0.7353,0.2952
+2025-05-22,Thursday,16,Tokyo,Japan,APAC,8503,6217,2.16,0.7312,0.2841
+2025-05-22,Thursday,17,Sydney,Australia,APAC,5709,3997,2.09,0.7002,0.2948
+2025-05-22,Thursday,18,Singapore,Singapore,APAC,6839,4794,2.08,0.701,0.2864
+2025-05-22,Thursday,19,Jakarta,Indonesia,APAC,9668,6817,2.19,0.7051,0.2922
+2025-05-22,Thursday,20,Mumbai,India,APAC,13337,9485,2.15,0.7112,0.2941
+2025-05-23,Friday,1,New York,United States,US & Canada,18219,13442,2.1,0.7378,0.2786
+2025-05-23,Friday,2,Los Angeles,United States,US & Canada,13463,9549,2.08,0.7093,0.2922
+2025-05-23,Friday,3,Chicago,United States,US & Canada,8721,6199,2.24,0.7108,0.2964
+2025-05-23,Friday,4,Toronto,Canada,US & Canada,6981,5110,2.15,0.732,0.3005
+2025-05-23,Friday,5,Miami,United States,US & Canada,5770,4222,2.07,0.7318,0.2812
+2025-05-23,Friday,6,London,United Kingdom,EMEA,13919,10292,2.23,0.7394,0.2785
+2025-05-23,Friday,7,Paris,France,EMEA,10425,7484,2.06,0.7179,0.2995
+2025-05-23,Friday,8,Amsterdam,Netherlands,EMEA,4781,3434,2.18,0.7182,0.2967
+2025-05-23,Friday,9,Berlin,Germany,EMEA,5895,4172,2.05,0.7077,0.2812
+2025-05-23,Friday,10,Dubai,UAE,EMEA,6629,4699,2.09,0.7088,0.2862
+2025-05-23,Friday,11,São Paulo,Brazil,LatAm,16066,11449,2.13,0.7126,0.279
+2025-05-23,Friday,12,Mexico City,Mexico,LatAm,10903,7792,2.15,0.7147,0.2824
+2025-05-23,Friday,13,Buenos Aires,Argentina,LatAm,6356,4668,2.16,0.7345,0.2851
+2025-05-23,Friday,14,Bogotá,Colombia,LatAm,5572,3972,2.2,0.7129,0.2815
+2025-05-23,Friday,15,Lima,Peru,LatAm,3991,2925,2.17,0.7329,0.2848
+2025-05-23,Friday,16,Tokyo,Japan,APAC,9379,6672,2.23,0.7114,0.2885
+2025-05-23,Friday,17,Sydney,Australia,APAC,6381,4708,2.21,0.7378,0.296
+2025-05-23,Friday,18,Singapore,Singapore,APAC,7176,5245,2.24,0.7309,0.2933
+2025-05-23,Friday,19,Jakarta,Indonesia,APAC,10704,7760,2.17,0.725,0.2909
+2025-05-23,Friday,20,Mumbai,India,APAC,14346,10510,2.25,0.7326,0.2979
+2025-05-24,Saturday,1,New York,United States,US & Canada,22463,16178,2.05,0.7202,0.2935
+2025-05-24,Saturday,2,Los Angeles,United States,US & Canada,15905,11335,2.08,0.7127,0.2852
+2025-05-24,Saturday,3,Chicago,United States,US & Canada,9420,6728,2.22,0.7142,0.2975
+2025-05-24,Saturday,4,Toronto,Canada,US & Canada,7752,5668,2.1,0.7312,0.2821
+2025-05-24,Saturday,5,Miami,United States,US & Canada,6453,4676,2.14,0.7247,0.2826
+2025-05-24,Saturday,6,London,United Kingdom,EMEA,15981,11511,2.11,0.7203,0.2814
+2025-05-24,Saturday,7,Paris,France,EMEA,11808,8675,2.16,0.7347,0.2822
+2025-05-24,Saturday,8,Amsterdam,Netherlands,EMEA,5464,3951,2.18,0.7231,0.292
+2025-05-24,Saturday,9,Berlin,Germany,EMEA,6785,5013,2.1,0.7389,0.2979
+2025-05-24,Saturday,10,Dubai,UAE,EMEA,8374,5875,2.06,0.7016,0.2832
+2025-05-24,Saturday,11,São Paulo,Brazil,LatAm,17790,12718,2.16,0.7149,0.2996
+2025-05-24,Saturday,12,Mexico City,Mexico,LatAm,12207,8640,2.07,0.7078,0.3003
+2025-05-24,Saturday,13,Buenos Aires,Argentina,LatAm,7684,5529,2.11,0.7196,0.296
+2025-05-24,Saturday,14,Bogotá,Colombia,LatAm,6207,4439,2.24,0.7152,0.3001
+2025-05-24,Saturday,15,Lima,Peru,LatAm,4406,3221,2.22,0.7311,0.279
+2025-05-24,Saturday,16,Tokyo,Japan,APAC,10417,7604,2.14,0.73,0.2898
+2025-05-24,Saturday,17,Sydney,Australia,APAC,6428,4730,2.08,0.7358,0.2857
+2025-05-24,Saturday,18,Singapore,Singapore,APAC,8214,5753,2.11,0.7004,0.2903
+2025-05-24,Saturday,19,Jakarta,Indonesia,APAC,12276,8965,2.05,0.7303,0.2954
+2025-05-24,Saturday,20,Mumbai,India,APAC,16590,11847,2.26,0.7141,0.2959
+2025-05-25,Sunday,1,New York,United States,US & Canada,20871,14743,2.14,0.7064,0.2785
+2025-05-25,Sunday,2,Los Angeles,United States,US & Canada,14770,10431,2.19,0.7062,0.2852
+2025-05-25,Sunday,3,Chicago,United States,US & Canada,9711,7058,2.16,0.7268,0.2925
+2025-05-25,Sunday,4,Toronto,Canada,US & Canada,6875,4928,2.11,0.7168,0.2867
+2025-05-25,Sunday,5,Miami,United States,US & Canada,6201,4334,2.21,0.6989,0.293
+2025-05-25,Sunday,6,London,United Kingdom,EMEA,15119,10990,2.07,0.7269,0.2956
+2025-05-25,Sunday,7,Paris,France,EMEA,10999,7997,2.05,0.7271,0.2821
+2025-05-25,Sunday,8,Amsterdam,Netherlands,EMEA,5214,3810,2.1,0.7307,0.2791
+2025-05-25,Sunday,9,Berlin,Germany,EMEA,6138,4366,2.16,0.7113,0.284
+2025-05-25,Sunday,10,Dubai,UAE,EMEA,7808,5585,2.1,0.7153,0.2843
+2025-05-25,Sunday,11,São Paulo,Brazil,LatAm,16404,11688,2.19,0.7125,0.2929
+2025-05-25,Sunday,12,Mexico City,Mexico,LatAm,11793,8373,2.09,0.71,0.2873
+2025-05-25,Sunday,13,Buenos Aires,Argentina,LatAm,7240,5337,2.18,0.7372,0.2922
+2025-05-25,Sunday,14,Bogotá,Colombia,LatAm,5540,4005,2.15,0.723,0.2899
+2025-05-25,Sunday,15,Lima,Peru,LatAm,4210,3122,2.11,0.7415,0.2851
+2025-05-25,Sunday,16,Tokyo,Japan,APAC,9821,7043,2.05,0.7171,0.2791
+2025-05-25,Sunday,17,Sydney,Australia,APAC,6243,4431,2.15,0.7097,0.2954
+2025-05-25,Sunday,18,Singapore,Singapore,APAC,8000,5926,2.19,0.7408,0.2983
+2025-05-25,Sunday,19,Jakarta,Indonesia,APAC,11407,8291,2.13,0.7268,0.2879
+2025-05-25,Sunday,20,Mumbai,India,APAC,15926,11236,2.17,0.7055,0.2896
+2025-05-26,Monday,1,New York,United States,US & Canada,17582,12863,2.11,0.7316,0.2983
+2025-05-26,Monday,2,Los Angeles,United States,US & Canada,12238,8597,2.13,0.7025,0.2907
+2025-05-26,Monday,3,Chicago,United States,US & Canada,7932,5767,2.07,0.727,0.2962
+2025-05-26,Monday,4,Toronto,Canada,US & Canada,5574,4055,2.23,0.7274,0.2948
+2025-05-26,Monday,5,Miami,United States,US & Canada,5163,3822,2.15,0.7403,0.2885
+2025-05-26,Monday,6,London,United Kingdom,EMEA,12094,8720,2.13,0.721,0.2993
+2025-05-26,Monday,7,Paris,France,EMEA,8984,6406,2.24,0.713,0.28
+2025-05-26,Monday,8,Amsterdam,Netherlands,EMEA,4277,3038,2.12,0.7102,0.2881
+2025-05-26,Monday,9,Berlin,Germany,EMEA,5031,3715,2.15,0.7384,0.2859
+2025-05-26,Monday,10,Dubai,UAE,EMEA,6468,4627,2.23,0.7153,0.2798
+2025-05-26,Monday,11,São Paulo,Brazil,LatAm,13403,9855,2.08,0.7353,0.29
+2025-05-26,Monday,12,Mexico City,Mexico,LatAm,9351,6927,2.2,0.7408,0.28
+2025-05-26,Monday,13,Buenos Aires,Argentina,LatAm,5909,4264,2.05,0.7216,0.2925
+2025-05-26,Monday,14,Bogotá,Colombia,LatAm,4377,3123,2.21,0.7136,0.2897
+2025-05-26,Monday,15,Lima,Peru,LatAm,3312,2392,2.07,0.7221,0.2929
+2025-05-26,Monday,16,Tokyo,Japan,APAC,7862,5742,2.25,0.7304,0.2931
+2025-05-26,Monday,17,Sydney,Australia,APAC,5105,3707,2.06,0.7261,0.2929
+2025-05-26,Monday,18,Singapore,Singapore,APAC,6404,4510,2.15,0.7042,0.2935
+2025-05-26,Monday,19,Jakarta,Indonesia,APAC,9209,6707,2.1,0.7283,0.2977
+2025-05-26,Monday,20,Mumbai,India,APAC,13070,9426,2.24,0.7212,0.2847
+2025-05-27,Tuesday,1,New York,United States,US & Canada,16378,11859,2.18,0.7241,0.3002
+2025-05-27,Tuesday,2,Los Angeles,United States,US & Canada,11792,8269,2.09,0.7012,0.2898
+2025-05-27,Tuesday,3,Chicago,United States,US & Canada,8374,5982,2.12,0.7144,0.2806
+2025-05-27,Tuesday,4,Toronto,Canada,US & Canada,5794,4234,2.15,0.7307,0.296
+2025-05-27,Tuesday,5,Miami,United States,US & Canada,5110,3749,2.17,0.7336,0.2905
+2025-05-27,Tuesday,6,London,United Kingdom,EMEA,12140,8890,2.07,0.7323,0.2803
+2025-05-27,Tuesday,7,Paris,France,EMEA,9013,6378,2.09,0.7076,0.286
+2025-05-27,Tuesday,8,Amsterdam,Netherlands,EMEA,4175,3018,2.17,0.7229,0.2929
+2025-05-27,Tuesday,9,Berlin,Germany,EMEA,5255,3763,2.13,0.7161,0.2898
+2025-05-27,Tuesday,10,Dubai,UAE,EMEA,5833,4316,2.07,0.7399,0.2948
+2025-05-27,Tuesday,11,São Paulo,Brazil,LatAm,13719,9935,2.08,0.7242,0.2914
+2025-05-27,Tuesday,12,Mexico City,Mexico,LatAm,9675,7038,2.07,0.7274,0.289
+2025-05-27,Tuesday,13,Buenos Aires,Argentina,LatAm,5335,3950,2.21,0.7403,0.2831
+2025-05-27,Tuesday,14,Bogotá,Colombia,LatAm,4473,3259,2.14,0.7287,0.291
+2025-05-27,Tuesday,15,Lima,Peru,LatAm,3516,2513,2.05,0.7146,0.2795
+2025-05-27,Tuesday,16,Tokyo,Japan,APAC,7873,5745,2.13,0.7297,0.2913
+2025-05-27,Tuesday,17,Sydney,Australia,APAC,5130,3711,2.12,0.7234,0.2812
+2025-05-27,Tuesday,18,Singapore,Singapore,APAC,6405,4712,2.12,0.7357,0.2931
+2025-05-27,Tuesday,19,Jakarta,Indonesia,APAC,9280,6481,2.25,0.6984,0.2815
+2025-05-27,Tuesday,20,Mumbai,India,APAC,12580,9147,2.21,0.7271,0.2866
+2025-05-28,Wednesday,1,New York,United States,US & Canada,16273,11824,2.22,0.7266,0.2994
+2025-05-28,Wednesday,2,Los Angeles,United States,US & Canada,12552,9248,2.06,0.7368,0.2899
+2025-05-28,Wednesday,3,Chicago,United States,US & Canada,8441,5952,2.12,0.7051,0.3
+2025-05-28,Wednesday,4,Toronto,Canada,US & Canada,6198,4472,2.22,0.7215,0.2819
+2025-05-28,Wednesday,5,Miami,United States,US & Canada,5215,3719,2.24,0.7132,0.2965
+2025-05-28,Wednesday,6,London,United Kingdom,EMEA,12250,9037,2.13,0.7377,0.287
+2025-05-28,Wednesday,7,Paris,France,EMEA,9094,6632,2.22,0.7293,0.3012
+2025-05-28,Wednesday,8,Amsterdam,Netherlands,EMEA,4240,3008,2.25,0.7095,0.2967
+2025-05-28,Wednesday,9,Berlin,Germany,EMEA,5291,3885,2.21,0.7342,0.2841
+2025-05-28,Wednesday,10,Dubai,UAE,EMEA,5897,4159,2.22,0.7053,0.2905
+2025-05-28,Wednesday,11,São Paulo,Brazil,LatAm,13644,9892,2.11,0.725,0.2921
+2025-05-28,Wednesday,12,Mexico City,Mexico,LatAm,9873,7000,2.1,0.709,0.2805
+2025-05-28,Wednesday,13,Buenos Aires,Argentina,LatAm,5615,4130,2.15,0.7355,0.288
+2025-05-28,Wednesday,14,Bogotá,Colombia,LatAm,4524,3260,2.07,0.7206,0.2962
+2025-05-28,Wednesday,15,Lima,Peru,LatAm,3511,2582,2.18,0.7354,0.2909
+2025-05-28,Wednesday,16,Tokyo,Japan,APAC,8110,5818,2.05,0.7174,0.2811
+2025-05-28,Wednesday,17,Sydney,Australia,APAC,5205,3660,2.2,0.7031,0.2886
+2025-05-28,Wednesday,18,Singapore,Singapore,APAC,6432,4625,2.15,0.7191,0.2904
+2025-05-28,Wednesday,19,Jakarta,Indonesia,APAC,9459,6649,2.12,0.7029,0.2833
+2025-05-28,Wednesday,20,Mumbai,India,APAC,12801,9187,2.2,0.7177,0.2989
+2025-05-29,Thursday,1,New York,United States,US & Canada,16881,12276,2.13,0.7272,0.2979
+2025-05-29,Thursday,2,Los Angeles,United States,US & Canada,12845,9052,2.09,0.7047,0.2839
+2025-05-29,Thursday,3,Chicago,United States,US & Canada,8464,5934,2.09,0.7011,0.2985
+2025-05-29,Thursday,4,Toronto,Canada,US & Canada,6417,4580,2.19,0.7137,0.2863
+2025-05-29,Thursday,5,Miami,United States,US & Canada,5517,3891,2.13,0.7053,0.294
+2025-05-29,Thursday,6,London,United Kingdom,EMEA,12578,9213,2.13,0.7325,0.2964
+2025-05-29,Thursday,7,Paris,France,EMEA,9215,6728,2.22,0.7301,0.2939
+2025-05-29,Thursday,8,Amsterdam,Netherlands,EMEA,4581,3216,2.11,0.702,0.2883
+2025-05-29,Thursday,9,Berlin,Germany,EMEA,5546,3877,2.12,0.6991,0.279
+2025-05-29,Thursday,10,Dubai,UAE,EMEA,5976,4225,2.12,0.707,0.2844
+2025-05-29,Thursday,11,São Paulo,Brazil,LatAm,14831,10739,2.24,0.7241,0.2994
+2025-05-29,Thursday,12,Mexico City,Mexico,LatAm,10159,7210,2.21,0.7097,0.2896
+2025-05-29,Thursday,13,Buenos Aires,Argentina,LatAm,5766,4179,2.14,0.7248,0.2812
+2025-05-29,Thursday,14,Bogotá,Colombia,LatAm,4800,3432,2.11,0.7151,0.2967
+2025-05-29,Thursday,15,Lima,Peru,LatAm,3512,2522,2.14,0.7181,0.2917
+2025-05-29,Thursday,16,Tokyo,Japan,APAC,8412,6078,2.08,0.7225,0.2924
+2025-05-29,Thursday,17,Sydney,Australia,APAC,5112,3603,2.07,0.7049,0.2787
+2025-05-29,Thursday,18,Singapore,Singapore,APAC,6608,4825,2.25,0.7302,0.3011
+2025-05-29,Thursday,19,Jakarta,Indonesia,APAC,9615,6970,2.14,0.7249,0.2912
+2025-05-29,Thursday,20,Mumbai,India,APAC,13158,9337,2.07,0.7096,0.2935
+2025-05-30,Friday,1,New York,United States,US & Canada,19305,14060,2.16,0.7283,0.2825
+2025-05-30,Friday,2,Los Angeles,United States,US & Canada,13875,10177,2.18,0.7335,0.2851
+2025-05-30,Friday,3,Chicago,United States,US & Canada,9574,7038,2.19,0.7351,0.2987
+2025-05-30,Friday,4,Toronto,Canada,US & Canada,6881,4892,2.1,0.7109,0.2981
+2025-05-30,Friday,5,Miami,United States,US & Canada,5971,4306,2.22,0.7212,0.2866
+2025-05-30,Friday,6,London,United Kingdom,EMEA,14432,10466,2.21,0.7252,0.2906
+2025-05-30,Friday,7,Paris,France,EMEA,10512,7448,2.09,0.7085,0.2819
+2025-05-30,Friday,8,Amsterdam,Netherlands,EMEA,4789,3405,2.15,0.711,0.2966
+2025-05-30,Friday,9,Berlin,Germany,EMEA,6104,4491,2.14,0.7358,0.2976
+2025-05-30,Friday,10,Dubai,UAE,EMEA,6595,4800,2.13,0.7278,0.2913
+2025-05-30,Friday,11,São Paulo,Brazil,LatAm,15877,11457,2.21,0.7216,0.2845
+2025-05-30,Friday,12,Mexico City,Mexico,LatAm,10782,7807,2.13,0.7241,0.2988
+2025-05-30,Friday,13,Buenos Aires,Argentina,LatAm,6266,4394,2.25,0.7012,0.2961
+2025-05-30,Friday,14,Bogotá,Colombia,LatAm,5211,3689,2.22,0.7079,0.2851
+2025-05-30,Friday,15,Lima,Peru,LatAm,3998,2842,2.23,0.7109,0.2852
+2025-05-30,Friday,16,Tokyo,Japan,APAC,9244,6829,2.12,0.7387,0.2842
+2025-05-30,Friday,17,Sydney,Australia,APAC,5665,4121,2.19,0.7274,0.2846
+2025-05-30,Friday,18,Singapore,Singapore,APAC,7915,5708,2.16,0.7212,0.2827
+2025-05-30,Friday,19,Jakarta,Indonesia,APAC,11017,8037,2.15,0.7295,0.2839
+2025-05-30,Friday,20,Mumbai,India,APAC,14505,10219,2.1,0.7045,0.301
+2025-05-31,Saturday,1,New York,United States,US & Canada,21625,15659,2.23,0.7241,0.2989
+2025-05-31,Saturday,2,Los Angeles,United States,US & Canada,15527,11242,2.07,0.724,0.3015
+2025-05-31,Saturday,3,Chicago,United States,US & Canada,10714,7845,2.08,0.7322,0.2805
+2025-05-31,Saturday,4,Toronto,Canada,US & Canada,7980,5806,2.08,0.7276,0.2859
+2025-05-31,Saturday,5,Miami,United States,US & Canada,6469,4685,2.21,0.7242,0.2949
+2025-05-31,Saturday,6,London,United Kingdom,EMEA,15766,11301,2.21,0.7168,0.288
+2025-05-31,Saturday,7,Paris,France,EMEA,11273,7896,2.05,0.7004,0.2994
+2025-05-31,Saturday,8,Amsterdam,Netherlands,EMEA,5594,4047,2.16,0.7234,0.2976
+2025-05-31,Saturday,9,Berlin,Germany,EMEA,6587,4635,2.23,0.7037,0.2909
+2025-05-31,Saturday,10,Dubai,UAE,EMEA,7567,5329,2.16,0.7042,0.2972
+2025-05-31,Saturday,11,São Paulo,Brazil,LatAm,17214,12119,2.16,0.704,0.2839
+2025-05-31,Saturday,12,Mexico City,Mexico,LatAm,12374,9146,2.22,0.7391,0.2827
+2025-05-31,Saturday,13,Buenos Aires,Argentina,LatAm,7092,5257,2.05,0.7413,0.3008
+2025-05-31,Saturday,14,Bogotá,Colombia,LatAm,5572,3915,2.17,0.7027,0.2938
+2025-05-31,Saturday,15,Lima,Peru,LatAm,4388,3217,2.08,0.7332,0.2812
+2025-05-31,Saturday,16,Tokyo,Japan,APAC,10093,7236,2.13,0.7169,0.2798
+2025-05-31,Saturday,17,Sydney,Australia,APAC,6631,4796,2.09,0.7233,0.2863
+2025-05-31,Saturday,18,Singapore,Singapore,APAC,8661,6410,2.25,0.7401,0.2962
+2025-05-31,Saturday,19,Jakarta,Indonesia,APAC,12144,8515,2.08,0.7012,0.301
+2025-05-31,Saturday,20,Mumbai,India,APAC,16541,11799,2.12,0.7133,0.2857
+2025-06-01,Sunday,1,New York,United States,US & Canada,21018,15167,2.09,0.7216,0.2968
+2025-06-01,Sunday,2,Los Angeles,United States,US & Canada,15342,11283,2.12,0.7354,0.2889
+2025-06-01,Sunday,3,Chicago,United States,US & Canada,10270,7286,2.04,0.7094,0.2945
+2025-06-01,Sunday,4,Toronto,Canada,US & Canada,7679,5366,2.11,0.6988,0.2827
+2025-06-01,Sunday,5,Miami,United States,US & Canada,6491,4566,2.11,0.7035,0.2843
+2025-06-01,Sunday,6,London,United Kingdom,EMEA,14955,10554,2.05,0.7057,0.2895
+2025-06-01,Sunday,7,Paris,France,EMEA,11081,8002,2.16,0.7221,0.2968
+2025-06-01,Sunday,8,Amsterdam,Netherlands,EMEA,5246,3724,2.15,0.7098,0.2786
+2025-06-01,Sunday,9,Berlin,Germany,EMEA,6672,4758,2.18,0.7132,0.2794
+2025-06-01,Sunday,10,Dubai,UAE,EMEA,7246,5218,2.05,0.7201,0.2932
+2025-06-01,Sunday,11,São Paulo,Brazil,LatAm,17477,12211,2.22,0.6987,0.2866
+2025-06-01,Sunday,12,Mexico City,Mexico,LatAm,12036,8607,2.07,0.7151,0.2967
+2025-06-01,Sunday,13,Buenos Aires,Argentina,LatAm,7046,5172,2.05,0.7341,0.2928
+2025-06-01,Sunday,14,Bogotá,Colombia,LatAm,5494,3944,2.16,0.7178,0.2812
+2025-06-01,Sunday,15,Lima,Peru,LatAm,4409,3208,2.1,0.7277,0.2916
+2025-06-01,Sunday,16,Tokyo,Japan,APAC,9897,7247,2.15,0.7322,0.2978
+2025-06-01,Sunday,17,Sydney,Australia,APAC,6553,4665,2.25,0.7119,0.2983
+2025-06-01,Sunday,18,Singapore,Singapore,APAC,8362,6139,2.05,0.7342,0.2877
+2025-06-01,Sunday,19,Jakarta,Indonesia,APAC,11597,8245,2.23,0.711,0.2905
+2025-06-01,Sunday,20,Mumbai,India,APAC,16171,11693,2.22,0.7231,0.296
+2025-06-02,Monday,1,New York,United States,US & Canada,17131,12367,2.12,0.7219,0.2888
+2025-06-02,Monday,2,Los Angeles,United States,US & Canada,12201,8869,2.12,0.7269,0.2796
+2025-06-02,Monday,3,Chicago,United States,US & Canada,8200,5974,2.23,0.7285,0.2854
+2025-06-02,Monday,4,Toronto,Canada,US & Canada,6067,4284,2.23,0.7061,0.3015
+2025-06-02,Monday,5,Miami,United States,US & Canada,5337,3887,2.14,0.7284,0.2808
+2025-06-02,Monday,6,London,United Kingdom,EMEA,12169,8607,2.12,0.7073,0.2836
+2025-06-02,Monday,7,Paris,France,EMEA,9301,6560,2.05,0.7053,0.2969
+2025-06-02,Monday,8,Amsterdam,Netherlands,EMEA,4439,3240,2.24,0.73,0.2841
+2025-06-02,Monday,9,Berlin,Germany,EMEA,5148,3695,2.15,0.7177,0.3
+2025-06-02,Monday,10,Dubai,UAE,EMEA,5750,4151,2.2,0.7219,0.2882
+2025-06-02,Monday,11,São Paulo,Brazil,LatAm,13760,9614,2.2,0.6987,0.2897
+2025-06-02,Monday,12,Mexico City,Mexico,LatAm,9888,6966,2.19,0.7045,0.2924
+2025-06-02,Monday,13,Buenos Aires,Argentina,LatAm,5531,3899,2.09,0.705,0.2949
+2025-06-02,Monday,14,Bogotá,Colombia,LatAm,4524,3266,2.08,0.722,0.2864
+2025-06-02,Monday,15,Lima,Peru,LatAm,3540,2535,2.07,0.7161,0.2785
+2025-06-02,Monday,16,Tokyo,Japan,APAC,7974,5622,2.18,0.7051,0.2843
+2025-06-02,Monday,17,Sydney,Australia,APAC,5094,3564,2.21,0.6996,0.3016
+2025-06-02,Monday,18,Singapore,Singapore,APAC,6722,4852,2.08,0.7218,0.2909
+2025-06-02,Monday,19,Jakarta,Indonesia,APAC,9356,6683,2.14,0.7143,0.2943
+2025-06-02,Monday,20,Mumbai,India,APAC,12808,9365,2.23,0.7312,0.298
+2025-06-03,Tuesday,1,New York,United States,US & Canada,16723,12221,2.13,0.7308,0.2888
+2025-06-03,Tuesday,2,Los Angeles,United States,US & Canada,12448,8875,2.12,0.713,0.2892
+2025-06-03,Tuesday,3,Chicago,United States,US & Canada,8632,6386,2.17,0.7398,0.2794
+2025-06-03,Tuesday,4,Toronto,Canada,US & Canada,6263,4498,2.06,0.7182,0.2844
+2025-06-03,Tuesday,5,Miami,United States,US & Canada,5302,3840,2.07,0.7242,0.2956
+2025-06-03,Tuesday,6,London,United Kingdom,EMEA,12781,9150,2.1,0.7159,0.2891
+2025-06-03,Tuesday,7,Paris,France,EMEA,9089,6621,2.05,0.7285,0.2839
+2025-06-03,Tuesday,8,Amsterdam,Netherlands,EMEA,4375,3126,2.25,0.7145,0.2952
+2025-06-03,Tuesday,9,Berlin,Germany,EMEA,5298,3921,2.12,0.74,0.2898
+2025-06-03,Tuesday,10,Dubai,UAE,EMEA,5859,4102,2.18,0.7002,0.2965
+2025-06-03,Tuesday,11,São Paulo,Brazil,LatAm,14470,10549,2.07,0.729,0.2969
+2025-06-03,Tuesday,12,Mexico City,Mexico,LatAm,10281,7188,2.14,0.6992,0.2997
+2025-06-03,Tuesday,13,Buenos Aires,Argentina,LatAm,5637,4087,2.18,0.725,0.2878
+2025-06-03,Tuesday,14,Bogotá,Colombia,LatAm,4593,3369,2.11,0.7336,0.2787
+2025-06-03,Tuesday,15,Lima,Peru,LatAm,3480,2566,2.13,0.7375,0.2915
+2025-06-03,Tuesday,16,Tokyo,Japan,APAC,8249,6102,2.19,0.7397,0.2882
+2025-06-03,Tuesday,17,Sydney,Australia,APAC,5275,3758,2.09,0.7124,0.2938
+2025-06-03,Tuesday,18,Singapore,Singapore,APAC,6590,4844,2.09,0.735,0.3014
+2025-06-03,Tuesday,19,Jakarta,Indonesia,APAC,9913,6994,2.1,0.7055,0.2806
+2025-06-03,Tuesday,20,Mumbai,India,APAC,13624,9629,2.15,0.7068,0.2864
+2025-06-04,Wednesday,1,New York,United States,US & Canada,17245,12192,2.17,0.707,0.2966
+2025-06-04,Wednesday,2,Los Angeles,United States,US & Canada,13167,9410,2.15,0.7147,0.3014
+2025-06-04,Wednesday,3,Chicago,United States,US & Canada,8480,6056,2.16,0.7142,0.2995
+2025-06-04,Wednesday,4,Toronto,Canada,US & Canada,6392,4497,2.14,0.7036,0.2855
+2025-06-04,Wednesday,5,Miami,United States,US & Canada,5359,3756,2.17,0.7008,0.2894
+2025-06-04,Wednesday,6,London,United Kingdom,EMEA,12876,9156,2.05,0.7111,0.2908
+2025-06-04,Wednesday,7,Paris,France,EMEA,9248,6596,2.05,0.7132,0.3011
+2025-06-04,Wednesday,8,Amsterdam,Netherlands,EMEA,4612,3340,2.15,0.7241,0.2822
+2025-06-04,Wednesday,9,Berlin,Germany,EMEA,5497,3903,2.22,0.71,0.2817
+2025-06-04,Wednesday,10,Dubai,UAE,EMEA,5931,4391,2.22,0.7404,0.287
+2025-06-04,Wednesday,11,São Paulo,Brazil,LatAm,14735,10852,2.09,0.7365,0.2784
+2025-06-04,Wednesday,12,Mexico City,Mexico,LatAm,10183,7124,2.05,0.6996,0.2799
+2025-06-04,Wednesday,13,Buenos Aires,Argentina,LatAm,5874,4245,2.07,0.7226,0.2973
+2025-06-04,Wednesday,14,Bogotá,Colombia,LatAm,4766,3446,2.11,0.7231,0.2876
+2025-06-04,Wednesday,15,Lima,Peru,LatAm,3660,2652,2.15,0.7245,0.287
+2025-06-04,Wednesday,16,Tokyo,Japan,APAC,8291,6068,2.06,0.7319,0.2814
+2025-06-04,Wednesday,17,Sydney,Australia,APAC,5296,3821,2.1,0.7214,0.2836
+2025-06-04,Wednesday,18,Singapore,Singapore,APAC,6609,4860,2.25,0.7353,0.291
+2025-06-04,Wednesday,19,Jakarta,Indonesia,APAC,9839,6919,2.18,0.7032,0.2969
+2025-06-04,Wednesday,20,Mumbai,India,APAC,13259,9409,2.23,0.7096,0.2924
+2025-06-05,Thursday,1,New York,United States,US & Canada,17580,12429,2.25,0.707,0.2845
+2025-06-05,Thursday,2,Los Angeles,United States,US & Canada,13389,9824,2.23,0.7337,0.2814
+2025-06-05,Thursday,3,Chicago,United States,US & Canada,8713,6401,2.04,0.7347,0.2992
+2025-06-05,Thursday,4,Toronto,Canada,US & Canada,6647,4874,2.23,0.7332,0.2805
+2025-06-05,Thursday,5,Miami,United States,US & Canada,5493,3889,2.07,0.708,0.2942
+2025-06-05,Thursday,6,London,United Kingdom,EMEA,13211,9332,2.05,0.7064,0.2931
+2025-06-05,Thursday,7,Paris,France,EMEA,9532,6729,2.25,0.7059,0.2822
+2025-06-05,Thursday,8,Amsterdam,Netherlands,EMEA,4659,3353,2.08,0.7196,0.2998
+2025-06-05,Thursday,9,Berlin,Germany,EMEA,5675,4061,2.14,0.7156,0.2872
+2025-06-05,Thursday,10,Dubai,UAE,EMEA,6354,4512,2.1,0.7101,0.2945
+2025-06-05,Thursday,11,São Paulo,Brazil,LatAm,15220,10809,2.18,0.7102,0.2883
+2025-06-05,Thursday,12,Mexico City,Mexico,LatAm,10389,7448,2.05,0.7169,0.284
+2025-06-05,Thursday,13,Buenos Aires,Argentina,LatAm,5982,4234,2.25,0.7078,0.3001
+2025-06-05,Thursday,14,Bogotá,Colombia,LatAm,4772,3492,2.08,0.7317,0.2998
+2025-06-05,Thursday,15,Lima,Peru,LatAm,4125,2981,2.19,0.7226,0.2819
+2025-06-05,Thursday,16,Tokyo,Japan,APAC,8763,6319,2.21,0.7211,0.2896
+2025-06-05,Thursday,17,Sydney,Australia,APAC,5499,3978,2.26,0.7234,0.284
+2025-06-05,Thursday,18,Singapore,Singapore,APAC,6950,4868,2.18,0.7004,0.2807
+2025-06-05,Thursday,19,Jakarta,Indonesia,APAC,10109,7160,2.14,0.7083,0.2805
+2025-06-05,Thursday,20,Mumbai,India,APAC,13859,9765,2.09,0.7046,0.2826
+2025-06-06,Friday,1,New York,United States,US & Canada,19580,14125,2.06,0.7214,0.2854
+2025-06-06,Friday,2,Los Angeles,United States,US & Canada,14743,10681,2.07,0.7245,0.286
+2025-06-06,Friday,3,Chicago,United States,US & Canada,9677,6851,2.24,0.708,0.2912
+2025-06-06,Friday,4,Toronto,Canada,US & Canada,7191,5292,2.14,0.7359,0.2986
+2025-06-06,Friday,5,Miami,United States,US & Canada,6253,4528,2.24,0.7242,0.295
+2025-06-06,Friday,6,London,United Kingdom,EMEA,14909,10833,2.24,0.7266,0.2976
+2025-06-06,Friday,7,Paris,France,EMEA,10682,7540,2.05,0.7059,0.2989
+2025-06-06,Friday,8,Amsterdam,Netherlands,EMEA,5113,3607,2.19,0.7054,0.2995
+2025-06-06,Friday,9,Berlin,Germany,EMEA,6337,4637,2.19,0.7317,0.2806
+2025-06-06,Friday,10,Dubai,UAE,EMEA,6737,4908,2.04,0.7285,0.2946
+2025-06-06,Friday,11,São Paulo,Brazil,LatAm,16546,12011,2.06,0.7259,0.2828
+2025-06-06,Friday,12,Mexico City,Mexico,LatAm,11652,8400,2.24,0.7209,0.2893
+2025-06-06,Friday,13,Buenos Aires,Argentina,LatAm,6708,4893,2.16,0.7295,0.2889
+2025-06-06,Friday,14,Bogotá,Colombia,LatAm,5114,3674,2.24,0.7185,0.2908
+2025-06-06,Friday,15,Lima,Peru,LatAm,4372,3212,2.04,0.7346,0.3003
+2025-06-06,Friday,16,Tokyo,Japan,APAC,9658,7154,2.21,0.7407,0.2807
+2025-06-06,Friday,17,Sydney,Australia,APAC,5891,4276,2.1,0.7258,0.2802
+2025-06-06,Friday,18,Singapore,Singapore,APAC,7551,5376,2.23,0.7119,0.2898
+2025-06-06,Friday,19,Jakarta,Indonesia,APAC,10296,7617,2.07,0.7398,0.2816
+2025-06-06,Friday,20,Mumbai,India,APAC,15656,11479,2.24,0.7332,0.2844
+2025-06-07,Saturday,1,New York,United States,US & Canada,22466,16225,2.17,0.7222,0.2987
+2025-06-07,Saturday,2,Los Angeles,United States,US & Canada,15979,11561,2.11,0.7235,0.297
+2025-06-07,Saturday,3,Chicago,United States,US & Canada,11290,8128,2.15,0.7199,0.2891
+2025-06-07,Saturday,4,Toronto,Canada,US & Canada,7966,5881,2.23,0.7383,0.2989
+2025-06-07,Saturday,5,Miami,United States,US & Canada,6753,4744,2.25,0.7025,0.2859
+2025-06-07,Saturday,6,London,United Kingdom,EMEA,16653,12245,2.17,0.7353,0.2904
+2025-06-07,Saturday,7,Paris,France,EMEA,12038,8625,2.17,0.7165,0.2899
+2025-06-07,Saturday,8,Amsterdam,Netherlands,EMEA,5718,4075,2.15,0.7127,0.2797
+2025-06-07,Saturday,9,Berlin,Germany,EMEA,6717,4762,2.15,0.709,0.2948
+2025-06-07,Saturday,10,Dubai,UAE,EMEA,7521,5298,2.2,0.7044,0.2838
+2025-06-07,Saturday,11,São Paulo,Brazil,LatAm,18627,13290,2.15,0.7135,0.2971
+2025-06-07,Saturday,12,Mexico City,Mexico,LatAm,12770,9437,2.14,0.739,0.2933
+2025-06-07,Saturday,13,Buenos Aires,Argentina,LatAm,7527,5560,2.14,0.7387,0.2856
+2025-06-07,Saturday,14,Bogotá,Colombia,LatAm,5942,4347,2.13,0.7315,0.2796
+2025-06-07,Saturday,15,Lima,Peru,LatAm,4615,3391,2.18,0.7348,0.2872
+2025-06-07,Saturday,16,Tokyo,Japan,APAC,10783,7987,2.16,0.7407,0.2948
+2025-06-07,Saturday,17,Sydney,Australia,APAC,6693,4941,2.24,0.7382,0.2887
+2025-06-07,Saturday,18,Singapore,Singapore,APAC,8672,6165,2.1,0.7109,0.2983
+2025-06-07,Saturday,19,Jakarta,Indonesia,APAC,11071,7997,2.19,0.7223,0.28
+2025-06-07,Saturday,20,Mumbai,India,APAC,17594,12652,2.1,0.7191,0.3005
+2025-06-08,Sunday,1,New York,United States,US & Canada,21001,15201,2.1,0.7238,0.2938
+2025-06-08,Sunday,2,Los Angeles,United States,US & Canada,15570,11168,2.1,0.7173,0.2922
+2025-06-08,Sunday,3,Chicago,United States,US & Canada,10313,7414,2.06,0.7189,0.2973
+2025-06-08,Sunday,4,Toronto,Canada,US & Canada,7585,5523,2.12,0.7282,0.2964
+2025-06-08,Sunday,5,Miami,United States,US & Canada,6376,4552,2.25,0.7139,0.2882
+2025-06-08,Sunday,6,London,United Kingdom,EMEA,15562,11131,2.11,0.7153,0.2941
+2025-06-08,Sunday,7,Paris,France,EMEA,11466,8464,2.19,0.7382,0.2815
+2025-06-08,Sunday,8,Amsterdam,Netherlands,EMEA,5280,3815,2.15,0.7226,0.2843
+2025-06-08,Sunday,9,Berlin,Germany,EMEA,6575,4660,2.15,0.7087,0.2831
+2025-06-08,Sunday,10,Dubai,UAE,EMEA,7400,5204,2.11,0.7032,0.3
+2025-06-08,Sunday,11,São Paulo,Brazil,LatAm,17920,12807,2.2,0.7147,0.3014
+2025-06-08,Sunday,12,Mexico City,Mexico,LatAm,12277,8849,2.17,0.7208,0.2968
+2025-06-08,Sunday,13,Buenos Aires,Argentina,LatAm,7084,5108,2.19,0.7211,0.2908
+2025-06-08,Sunday,14,Bogotá,Colombia,LatAm,5655,4192,2.07,0.7413,0.2977
+2025-06-08,Sunday,15,Lima,Peru,LatAm,4247,2980,2.08,0.7016,0.2876
+2025-06-08,Sunday,16,Tokyo,Japan,APAC,10229,7356,2.22,0.7191,0.2949
+2025-06-08,Sunday,17,Sydney,Australia,APAC,6401,4554,2.17,0.7114,0.2895
+2025-06-08,Sunday,18,Singapore,Singapore,APAC,8009,5604,2.05,0.6997,0.2814
+2025-06-08,Sunday,19,Jakarta,Indonesia,APAC,11617,8145,2.11,0.7011,0.2818
+2025-06-08,Sunday,20,Mumbai,India,APAC,16722,11776,2.07,0.7042,0.2907
+2025-06-09,Monday,1,New York,United States,US & Canada,17005,12327,2.22,0.7249,0.2864
+2025-06-09,Monday,2,Los Angeles,United States,US & Canada,12386,9095,2.19,0.7343,0.2949
+2025-06-09,Monday,3,Chicago,United States,US & Canada,8427,6169,2.24,0.7321,0.2827
+2025-06-09,Monday,4,Toronto,Canada,US & Canada,6083,4422,2.12,0.727,0.2992
+2025-06-09,Monday,5,Miami,United States,US & Canada,5237,3699,2.23,0.7063,0.3001
+2025-06-09,Monday,6,London,United Kingdom,EMEA,12749,9179,2.05,0.72,0.2916
+2025-06-09,Monday,7,Paris,France,EMEA,9424,6826,2.15,0.7243,0.287
+2025-06-09,Monday,8,Amsterdam,Netherlands,EMEA,4393,3243,2.11,0.7382,0.2888
+2025-06-09,Monday,9,Berlin,Germany,EMEA,5243,3685,2.24,0.7028,0.2974
+2025-06-09,Monday,10,Dubai,UAE,EMEA,5803,4261,2.09,0.7343,0.2804
+2025-06-09,Monday,11,São Paulo,Brazil,LatAm,14234,10435,2.2,0.7331,0.281
+2025-06-09,Monday,12,Mexico City,Mexico,LatAm,9976,7324,2.09,0.7342,0.2823
+2025-06-09,Monday,13,Buenos Aires,Argentina,LatAm,5796,4124,2.06,0.7115,0.2988
+2025-06-09,Monday,14,Bogotá,Colombia,LatAm,4694,3314,2.1,0.706,0.282
+2025-06-09,Monday,15,Lima,Peru,LatAm,3440,2514,2.1,0.7308,0.3007
+2025-06-09,Monday,16,Tokyo,Japan,APAC,8429,6125,2.2,0.7267,0.2936
+2025-06-09,Monday,17,Sydney,Australia,APAC,5390,3827,2.15,0.71,0.2935
+2025-06-09,Monday,18,Singapore,Singapore,APAC,6595,4763,2.05,0.7222,0.2835
+2025-06-09,Monday,19,Jakarta,Indonesia,APAC,9827,7230,2.23,0.7357,0.283
+2025-06-09,Monday,20,Mumbai,India,APAC,13435,9536,2.17,0.7098,0.2933
+2025-06-10,Tuesday,1,New York,United States,US & Canada,16534,11943,2.09,0.7223,0.2881
+2025-06-10,Tuesday,2,Los Angeles,United States,US & Canada,12956,9203,2.06,0.7103,0.2858
+2025-06-10,Tuesday,3,Chicago,United States,US & Canada,8776,6349,2.2,0.7234,0.2993
+2025-06-10,Tuesday,4,Toronto,Canada,US & Canada,6331,4479,2.18,0.7075,0.2786
+2025-06-10,Tuesday,5,Miami,United States,US & Canada,5169,3825,2.14,0.74,0.2821
+2025-06-10,Tuesday,6,London,United Kingdom,EMEA,12469,9141,2.08,0.7331,0.28
+2025-06-10,Tuesday,7,Paris,France,EMEA,9482,6856,2.12,0.7231,0.2865
+2025-06-10,Tuesday,8,Amsterdam,Netherlands,EMEA,4351,3188,2.06,0.7326,0.2936
+2025-06-10,Tuesday,9,Berlin,Germany,EMEA,5336,3902,2.17,0.7313,0.2955
+2025-06-10,Tuesday,10,Dubai,UAE,EMEA,6171,4367,2.13,0.7076,0.2907
+2025-06-10,Tuesday,11,São Paulo,Brazil,LatAm,14256,9962,2.13,0.6988,0.298
+2025-06-10,Tuesday,12,Mexico City,Mexico,LatAm,10296,7487,2.15,0.7272,0.2947
+2025-06-10,Tuesday,13,Buenos Aires,Argentina,LatAm,5789,4046,2.25,0.6989,0.2817
+2025-06-10,Tuesday,14,Bogotá,Colombia,LatAm,4654,3395,2.07,0.7295,0.2934
+2025-06-10,Tuesday,15,Lima,Peru,LatAm,3603,2568,2.1,0.7128,0.2832
+2025-06-10,Tuesday,16,Tokyo,Japan,APAC,8165,5942,2.25,0.7278,0.2786
+2025-06-10,Tuesday,17,Sydney,Australia,APAC,5362,3846,2.08,0.7173,0.2798
+2025-06-10,Tuesday,18,Singapore,Singapore,APAC,6853,4862,2.08,0.7095,0.2998
+2025-06-10,Tuesday,19,Jakarta,Indonesia,APAC,9843,7192,2.06,0.7307,0.2825
+2025-06-10,Tuesday,20,Mumbai,India,APAC,13259,9391,2.11,0.7083,0.3002
+2025-06-11,Wednesday,1,New York,United States,US & Canada,16976,12430,2.17,0.7322,0.2997
+2025-06-11,Wednesday,2,Los Angeles,United States,US & Canada,13077,9478,2.24,0.7248,0.3011
+2025-06-11,Wednesday,3,Chicago,United States,US & Canada,8831,6212,2.08,0.7034,0.2987
+2025-06-11,Wednesday,4,Toronto,Canada,US & Canada,6551,4759,2.15,0.7264,0.2821
+2025-06-11,Wednesday,5,Miami,United States,US & Canada,5326,3740,2.09,0.7023,0.2836
+2025-06-11,Wednesday,6,London,United Kingdom,EMEA,12788,9234,2.2,0.7221,0.279
+2025-06-11,Wednesday,7,Paris,France,EMEA,9749,7119,2.17,0.7302,0.294
+2025-06-11,Wednesday,8,Amsterdam,Netherlands,EMEA,4445,3210,2.22,0.7221,0.2862
+2025-06-11,Wednesday,9,Berlin,Germany,EMEA,5346,3743,2.19,0.7002,0.2937
+2025-06-11,Wednesday,10,Dubai,UAE,EMEA,6233,4588,2.09,0.7361,0.288
+2025-06-11,Wednesday,11,São Paulo,Brazil,LatAm,14533,10647,2.07,0.7326,0.2822
+2025-06-11,Wednesday,12,Mexico City,Mexico,LatAm,10232,7277,2.12,0.7112,0.2841
+2025-06-11,Wednesday,13,Buenos Aires,Argentina,LatAm,5822,4160,2.05,0.7146,0.2994
+2025-06-11,Wednesday,14,Bogotá,Colombia,LatAm,4627,3316,2.19,0.7167,0.2832
+2025-06-11,Wednesday,15,Lima,Peru,LatAm,3751,2775,2.13,0.7397,0.3007
+2025-06-11,Wednesday,16,Tokyo,Japan,APAC,8633,6325,2.12,0.7327,0.2927
+2025-06-11,Wednesday,17,Sydney,Australia,APAC,5381,3951,2.08,0.7342,0.2924
+2025-06-11,Wednesday,18,Singapore,Singapore,APAC,6785,4895,2.25,0.7214,0.2869
+2025-06-11,Wednesday,19,Jakarta,Indonesia,APAC,9907,6931,2.22,0.6996,0.2819
+2025-06-11,Wednesday,20,Mumbai,India,APAC,13721,10055,2.18,0.7328,0.2788
+2025-06-12,Thursday,1,New York,United States,US & Canada,17871,13169,2.17,0.7369,0.2944
+2025-06-12,Thursday,2,Los Angeles,United States,US & Canada,12941,9479,2.25,0.7325,0.2878
+2025-06-12,Thursday,3,Chicago,United States,US & Canada,8929,6256,2.26,0.7006,0.3005
+2025-06-12,Thursday,4,Toronto,Canada,US & Canada,6633,4771,2.08,0.7193,0.2785
+2025-06-12,Thursday,5,Miami,United States,US & Canada,5481,3932,2.17,0.7174,0.2943
+2025-06-12,Thursday,6,London,United Kingdom,EMEA,13430,9866,2.1,0.7346,0.2814
+2025-06-12,Thursday,7,Paris,France,EMEA,9878,7147,2.19,0.7235,0.3006
+2025-06-12,Thursday,8,Amsterdam,Netherlands,EMEA,4667,3390,2.14,0.7264,0.2852
+2025-06-12,Thursday,9,Berlin,Germany,EMEA,5610,4095,2.16,0.7299,0.2958
+2025-06-12,Thursday,10,Dubai,UAE,EMEA,6442,4752,2.06,0.7377,0.2907
+2025-06-12,Thursday,11,São Paulo,Brazil,LatAm,15111,11134,2.2,0.7368,0.3013
+2025-06-12,Thursday,12,Mexico City,Mexico,LatAm,10717,7523,2.11,0.702,0.2968
+2025-06-12,Thursday,13,Buenos Aires,Argentina,LatAm,5950,4183,2.1,0.703,0.2838
+2025-06-12,Thursday,14,Bogotá,Colombia,LatAm,4850,3551,2.17,0.7321,0.2983
+2025-06-12,Thursday,15,Lima,Peru,LatAm,3934,2828,2.06,0.7188,0.2891
+2025-06-12,Thursday,16,Tokyo,Japan,APAC,8979,6484,2.06,0.7221,0.2837
+2025-06-12,Thursday,17,Sydney,Australia,APAC,5504,4037,2.14,0.7334,0.2794
+2025-06-12,Thursday,18,Singapore,Singapore,APAC,7058,4950,2.22,0.7013,0.286
+2025-06-12,Thursday,19,Jakarta,Indonesia,APAC,10133,7159,2.07,0.7065,0.2961
+2025-06-12,Thursday,20,Mumbai,India,APAC,13958,10280,2.06,0.7365,0.2876
+2025-06-13,Friday,1,New York,United States,US & Canada,19236,13765,2.2,0.7156,0.2843
+2025-06-13,Friday,2,Los Angeles,United States,US & Canada,14510,10663,2.19,0.7349,0.286
+2025-06-13,Friday,3,Chicago,United States,US & Canada,9936,7124,2.07,0.717,0.2792
+2025-06-13,Friday,4,Toronto,Canada,US & Canada,7428,5243,2.22,0.7058,0.2875
+2025-06-13,Friday,5,Miami,United States,US & Canada,6042,4448,2.12,0.7362,0.2988
+2025-06-13,Friday,6,London,United Kingdom,EMEA,14907,10448,2.09,0.7009,0.2812
+2025-06-13,Friday,7,Paris,France,EMEA,10931,7957,2.13,0.7279,0.2934
+2025-06-13,Friday,8,Amsterdam,Netherlands,EMEA,5120,3765,2.08,0.7353,0.2833
+2025-06-13,Friday,9,Berlin,Germany,EMEA,6122,4324,2.16,0.7063,0.2788
+2025-06-13,Friday,10,Dubai,UAE,EMEA,6761,4966,2.05,0.7345,0.2958
+2025-06-13,Friday,11,São Paulo,Brazil,LatAm,16957,12390,2.17,0.7307,0.3
+2025-06-13,Friday,12,Mexico City,Mexico,LatAm,11363,8325,2.23,0.7326,0.2877
+2025-06-13,Friday,13,Buenos Aires,Argentina,LatAm,6534,4631,2.12,0.7087,0.2985
+2025-06-13,Friday,14,Bogotá,Colombia,LatAm,5206,3837,2.08,0.737,0.2832
+2025-06-13,Friday,15,Lima,Peru,LatAm,4209,2968,2.08,0.7051,0.279
+2025-06-13,Friday,16,Tokyo,Japan,APAC,9678,7014,2.21,0.7247,0.3014
+2025-06-13,Friday,17,Sydney,Australia,APAC,6000,4334,2.16,0.7223,0.2898
+2025-06-13,Friday,18,Singapore,Singapore,APAC,8684,6147,2.09,0.7078,0.28
+2025-06-13,Friday,19,Jakarta,Indonesia,APAC,11521,8393,2.14,0.7285,0.2925
+2025-06-13,Friday,20,Mumbai,India,APAC,15447,10844,2.21,0.702,0.2807
+2025-06-14,Saturday,1,New York,United States,US & Canada,22484,15793,2.18,0.7024,0.2871
+2025-06-14,Saturday,2,Los Angeles,United States,US & Canada,16217,11827,2.08,0.7293,0.2895
+2025-06-14,Saturday,3,Chicago,United States,US & Canada,11341,8308,2.11,0.7326,0.2859
+2025-06-14,Saturday,4,Toronto,Canada,US & Canada,7974,5877,2.09,0.737,0.2929
+2025-06-14,Saturday,5,Miami,United States,US & Canada,6704,4701,2.22,0.7012,0.301
+2025-06-14,Saturday,6,London,United Kingdom,EMEA,16798,12258,2.22,0.7297,0.2979
+2025-06-14,Saturday,7,Paris,France,EMEA,12156,8867,2.05,0.7294,0.2884
+2025-06-14,Saturday,8,Amsterdam,Netherlands,EMEA,5731,4156,2.15,0.7252,0.2916
+2025-06-14,Saturday,9,Berlin,Germany,EMEA,6746,4780,2.07,0.7085,0.2902
+2025-06-14,Saturday,10,Dubai,UAE,EMEA,7688,5539,2.25,0.7205,0.2861
+2025-06-14,Saturday,11,São Paulo,Brazil,LatAm,18818,13856,2.09,0.7363,0.2935
+2025-06-14,Saturday,12,Mexico City,Mexico,LatAm,13264,9370,2.19,0.7064,0.2864
+2025-06-14,Saturday,13,Buenos Aires,Argentina,LatAm,7582,5614,2.19,0.7405,0.2855
+2025-06-14,Saturday,14,Bogotá,Colombia,LatAm,5870,4333,2.09,0.7381,0.3004
+2025-06-14,Saturday,15,Lima,Peru,LatAm,4561,3364,2.05,0.7376,0.2789
+2025-06-14,Saturday,16,Tokyo,Japan,APAC,10517,7549,2.09,0.7178,0.2877
+2025-06-14,Saturday,17,Sydney,Australia,APAC,6727,4928,2.13,0.7325,0.294
+2025-06-14,Saturday,18,Singapore,Singapore,APAC,9725,7055,2.23,0.7254,0.2933
+2025-06-14,Saturday,19,Jakarta,Indonesia,APAC,12373,8878,2.11,0.7175,0.2982
+2025-06-14,Saturday,20,Mumbai,India,APAC,17805,13055,2.25,0.7332,0.3012
+2025-06-15,Sunday,1,New York,United States,US & Canada,20870,15022,2.12,0.7198,0.2972
+2025-06-15,Sunday,2,Los Angeles,United States,US & Canada,15672,11248,2.08,0.7177,0.2925
+2025-06-15,Sunday,3,Chicago,United States,US & Canada,10266,7224,2.08,0.7037,0.2923
+2025-06-15,Sunday,4,Toronto,Canada,US & Canada,7491,5447,2.05,0.7272,0.2936
+2025-06-15,Sunday,5,Miami,United States,US & Canada,6642,4687,2.06,0.7056,0.2793
+2025-06-15,Sunday,6,London,United Kingdom,EMEA,15907,11138,2.04,0.7002,0.2857
+2025-06-15,Sunday,7,Paris,France,EMEA,11147,8134,2.26,0.7297,0.2985
+2025-06-15,Sunday,8,Amsterdam,Netherlands,EMEA,5401,3802,2.14,0.7039,0.2984
+2025-06-15,Sunday,9,Berlin,Germany,EMEA,6703,4966,2.09,0.7408,0.279
+2025-06-15,Sunday,10,Dubai,UAE,EMEA,7337,5335,2.19,0.7272,0.2789
+2025-06-15,Sunday,11,São Paulo,Brazil,LatAm,17570,12942,2.12,0.7366,0.2832
+2025-06-15,Sunday,12,Mexico City,Mexico,LatAm,12408,8872,2.07,0.715,0.2924
+2025-06-15,Sunday,13,Buenos Aires,Argentina,LatAm,7089,5227,2.15,0.7373,0.2919
+2025-06-15,Sunday,14,Bogotá,Colombia,LatAm,5679,4031,2.14,0.7098,0.2917
+2025-06-15,Sunday,15,Lima,Peru,LatAm,4492,3142,2.15,0.6994,0.2866
+2025-06-15,Sunday,16,Tokyo,Japan,APAC,10170,7169,2.16,0.7049,0.2973
+2025-06-15,Sunday,17,Sydney,Australia,APAC,6301,4516,2.15,0.7167,0.28
+2025-06-15,Sunday,18,Singapore,Singapore,APAC,8167,5783,2.12,0.7081,0.2796
+2025-06-15,Sunday,19,Jakarta,Indonesia,APAC,12238,8989,2.24,0.7345,0.2944
+2025-06-15,Sunday,20,Mumbai,India,APAC,18949,13575,2.22,0.7164,0.297
+2025-06-16,Monday,1,New York,United States,US & Canada,17263,12229,2.08,0.7084,0.2796
+2025-06-16,Monday,2,Los Angeles,United States,US & Canada,12670,9278,2.21,0.7323,0.2985
+2025-06-16,Monday,3,Chicago,United States,US & Canada,8607,6116,2.22,0.7106,0.2934
+2025-06-16,Monday,4,Toronto,Canada,US & Canada,6109,4459,2.09,0.7299,0.3014
+2025-06-16,Monday,5,Miami,United States,US & Canada,5919,4284,2.09,0.7238,0.2923
+2025-06-16,Monday,6,London,United Kingdom,EMEA,12888,9031,2.22,0.7007,0.2784
+2025-06-16,Monday,7,Paris,France,EMEA,10401,7592,2.08,0.7299,0.2875
+2025-06-16,Monday,8,Amsterdam,Netherlands,EMEA,4531,3168,2.12,0.6992,0.2852
+2025-06-16,Monday,9,Berlin,Germany,EMEA,5435,3802,2.09,0.6995,0.2927
+2025-06-16,Monday,10,Dubai,UAE,EMEA,5852,4230,2.18,0.7229,0.2953
+2025-06-16,Monday,11,São Paulo,Brazil,LatAm,14256,9962,2.19,0.6988,0.2846
+2025-06-16,Monday,12,Mexico City,Mexico,LatAm,9780,7179,2.22,0.734,0.2797
+2025-06-16,Monday,13,Buenos Aires,Argentina,LatAm,5721,4062,2.24,0.7101,0.2857
+2025-06-16,Monday,14,Bogotá,Colombia,LatAm,4655,3265,2.24,0.7013,0.2895
+2025-06-16,Monday,15,Lima,Peru,LatAm,3525,2541,2.06,0.7209,0.2941
+2025-06-16,Monday,16,Tokyo,Japan,APAC,8354,6011,2.08,0.7195,0.2921
+2025-06-16,Monday,17,Sydney,Australia,APAC,5354,3802,2.11,0.7102,0.2859
+2025-06-16,Monday,18,Singapore,Singapore,APAC,6464,4536,2.11,0.7018,0.2903
+2025-06-16,Monday,19,Jakarta,Indonesia,APAC,9907,6980,2.13,0.7046,0.2961
+2025-06-16,Monday,20,Mumbai,India,APAC,15012,11038,2.19,0.7353,0.2869
+2025-06-17,Tuesday,1,New York,United States,US & Canada,16603,11670,2.21,0.7029,0.2805
+2025-06-17,Tuesday,2,Los Angeles,United States,US & Canada,12995,9137,2.26,0.7031,0.2808
+2025-06-17,Tuesday,3,Chicago,United States,US & Canada,8852,6189,2.05,0.6992,0.288
+2025-06-17,Tuesday,4,Toronto,Canada,US & Canada,6471,4559,2.12,0.7046,0.3005
+2025-06-17,Tuesday,5,Miami,United States,US & Canada,5486,4029,2.1,0.7344,0.2902
+2025-06-17,Tuesday,6,London,United Kingdom,EMEA,13065,9434,2.14,0.7221,0.2825
+2025-06-17,Tuesday,7,Paris,France,EMEA,10971,8110,2.24,0.7392,0.2887
+2025-06-17,Tuesday,8,Amsterdam,Netherlands,EMEA,4570,3261,2.23,0.7136,0.2829
+2025-06-17,Tuesday,9,Berlin,Germany,EMEA,5328,3751,2.2,0.704,0.2927
+2025-06-17,Tuesday,10,Dubai,UAE,EMEA,5951,4385,2.26,0.7369,0.2934
+2025-06-17,Tuesday,11,São Paulo,Brazil,LatAm,14032,9909,2.06,0.7062,0.2954
+2025-06-17,Tuesday,12,Mexico City,Mexico,LatAm,10403,7615,2.09,0.732,0.2821
+2025-06-17,Tuesday,13,Buenos Aires,Argentina,LatAm,5861,4246,2.12,0.7245,0.2976
+2025-06-17,Tuesday,14,Bogotá,Colombia,LatAm,4685,3428,2.18,0.7317,0.2922
+2025-06-17,Tuesday,15,Lima,Peru,LatAm,3672,2672,2.07,0.7277,0.2993
+2025-06-17,Tuesday,16,Tokyo,Japan,APAC,8285,5911,2.22,0.7135,0.3014
+2025-06-17,Tuesday,17,Sydney,Australia,APAC,5421,3905,2.21,0.7203,0.2886
+2025-06-17,Tuesday,18,Singapore,Singapore,APAC,6798,4938,2.06,0.7264,0.2995
+2025-06-17,Tuesday,19,Jakarta,Indonesia,APAC,9522,6837,2.09,0.718,0.2805
+2025-06-17,Tuesday,20,Mumbai,India,APAC,13602,9573,2.21,0.7038,0.2924
+2025-06-18,Wednesday,1,New York,United States,US & Canada,17302,12381,2.24,0.7156,0.2831
+2025-06-18,Wednesday,2,Los Angeles,United States,US & Canada,13250,9316,2.2,0.7031,0.2949
+2025-06-18,Wednesday,3,Chicago,United States,US & Canada,8925,6463,2.05,0.7241,0.299
+2025-06-18,Wednesday,4,Toronto,Canada,US & Canada,6290,4518,2.17,0.7183,0.2884
+2025-06-18,Wednesday,5,Miami,United States,US & Canada,5397,3833,2.2,0.7102,0.2892
+2025-06-18,Wednesday,6,London,United Kingdom,EMEA,13425,9642,2.14,0.7182,0.2832
+2025-06-18,Wednesday,7,Paris,France,EMEA,9631,6907,2.12,0.7172,0.2972
+2025-06-18,Wednesday,8,Amsterdam,Netherlands,EMEA,4422,3207,2.08,0.7253,0.2897
+2025-06-18,Wednesday,9,Berlin,Germany,EMEA,5493,3868,2.05,0.7042,0.2843
+2025-06-18,Wednesday,10,Dubai,UAE,EMEA,6257,4391,2.13,0.7018,0.2894
+2025-06-18,Wednesday,11,São Paulo,Brazil,LatAm,15106,10603,2.08,0.7019,0.2841
+2025-06-18,Wednesday,12,Mexico City,Mexico,LatAm,10551,7642,2.1,0.7243,0.299
+2025-06-18,Wednesday,13,Buenos Aires,Argentina,LatAm,5738,4022,2.25,0.701,0.2853
+2025-06-18,Wednesday,14,Bogotá,Colombia,LatAm,4887,3622,2.08,0.7412,0.2968
+2025-06-18,Wednesday,15,Lima,Peru,LatAm,3763,2667,2.13,0.7088,0.298
+2025-06-18,Wednesday,16,Tokyo,Japan,APAC,8529,6134,2.22,0.7192,0.2993
+2025-06-18,Wednesday,17,Sydney,Australia,APAC,5417,3911,2.17,0.722,0.2937
+2025-06-18,Wednesday,18,Singapore,Singapore,APAC,6711,4700,2.17,0.7003,0.2797
+2025-06-18,Wednesday,19,Jakarta,Indonesia,APAC,9949,7092,2.17,0.7128,0.2881
+2025-06-18,Wednesday,20,Mumbai,India,APAC,13592,9991,2.14,0.7351,0.2962
+2025-06-19,Thursday,1,New York,United States,US & Canada,17462,12786,2.17,0.7322,0.2968
+2025-06-19,Thursday,2,Los Angeles,United States,US & Canada,13686,10130,2.25,0.7402,0.2992
+2025-06-19,Thursday,3,Chicago,United States,US & Canada,9135,6704,2.1,0.7339,0.2959
+2025-06-19,Thursday,4,Toronto,Canada,US & Canada,6714,4882,2.04,0.7271,0.2891
+2025-06-19,Thursday,5,Miami,United States,US & Canada,5782,4280,2.16,0.7402,0.2958
+2025-06-19,Thursday,6,London,United Kingdom,EMEA,13100,9482,2.21,0.7238,0.2883
+2025-06-19,Thursday,7,Paris,France,EMEA,9881,7009,2.24,0.7093,0.2792
+2025-06-19,Thursday,8,Amsterdam,Netherlands,EMEA,4803,3390,2.12,0.7058,0.28
+2025-06-19,Thursday,9,Berlin,Germany,EMEA,5640,4096,2.13,0.7262,0.2931
+2025-06-19,Thursday,10,Dubai,UAE,EMEA,6470,4737,2.17,0.7322,0.2889
+2025-06-19,Thursday,11,São Paulo,Brazil,LatAm,15578,11260,2.04,0.7228,0.3005
+2025-06-19,Thursday,12,Mexico City,Mexico,LatAm,10587,7486,2.07,0.7071,0.2817
+2025-06-19,Thursday,13,Buenos Aires,Argentina,LatAm,5989,4228,2.21,0.706,0.2967
+2025-06-19,Thursday,14,Bogotá,Colombia,LatAm,4892,3422,2.17,0.6995,0.2873
+2025-06-19,Thursday,15,Lima,Peru,LatAm,3670,2696,2.19,0.7347,0.2957
+2025-06-19,Thursday,16,Tokyo,Japan,APAC,8664,6227,2.11,0.7187,0.2952
+2025-06-19,Thursday,17,Sydney,Australia,APAC,5668,4017,2.09,0.7088,0.2804
+2025-06-19,Thursday,18,Singapore,Singapore,APAC,6918,4935,2.12,0.7133,0.2818
+2025-06-19,Thursday,19,Jakarta,Indonesia,APAC,10531,7755,2.07,0.7364,0.2931
+2025-06-19,Thursday,20,Mumbai,India,APAC,13842,10171,2.05,0.7348,0.2834
+2025-06-20,Friday,1,New York,United States,US & Canada,19547,14471,2.05,0.7403,0.2873
+2025-06-20,Friday,2,Los Angeles,United States,US & Canada,14253,10168,2.05,0.7134,0.2856
+2025-06-20,Friday,3,Chicago,United States,US & Canada,9787,6998,2.17,0.715,0.287
+2025-06-20,Friday,4,Toronto,Canada,US & Canada,7512,5301,2.16,0.7057,0.2942
+2025-06-20,Friday,5,Miami,United States,US & Canada,6241,4382,2.2,0.7022,0.2806
+2025-06-20,Friday,6,London,United Kingdom,EMEA,14681,10456,2.23,0.7122,0.2797
+2025-06-20,Friday,7,Paris,France,EMEA,10506,7469,2.19,0.7109,0.28
+2025-06-20,Friday,8,Amsterdam,Netherlands,EMEA,5206,3839,2.06,0.7375,0.2965
+2025-06-20,Friday,9,Berlin,Germany,EMEA,6281,4655,2.21,0.7411,0.2804
+2025-06-20,Friday,10,Dubai,UAE,EMEA,7169,5165,2.16,0.7204,0.2821
+2025-06-20,Friday,11,São Paulo,Brazil,LatAm,16130,11552,2.21,0.7162,0.299
+2025-06-20,Friday,12,Mexico City,Mexico,LatAm,11480,8159,2.04,0.7107,0.3005
+2025-06-20,Friday,13,Buenos Aires,Argentina,LatAm,6680,4713,2.18,0.7056,0.2963
+2025-06-20,Friday,14,Bogotá,Colombia,LatAm,5377,3925,2.13,0.7299,0.293
+2025-06-20,Friday,15,Lima,Peru,LatAm,4218,2961,2.18,0.7019,0.3001
+2025-06-20,Friday,16,Tokyo,Japan,APAC,11273,8050,2.18,0.7141,0.3001
+2025-06-20,Friday,17,Sydney,Australia,APAC,6078,4270,2.14,0.7025,0.2866
+2025-06-20,Friday,18,Singapore,Singapore,APAC,7952,5786,2.17,0.7276,0.2961
+2025-06-20,Friday,19,Jakarta,Indonesia,APAC,11058,7746,2.11,0.7005,0.2784
+2025-06-20,Friday,20,Mumbai,India,APAC,15353,11326,2.14,0.7377,0.2921
+2025-06-21,Saturday,1,New York,United States,US & Canada,21979,15394,2.18,0.7004,0.3005
+2025-06-21,Saturday,2,Los Angeles,United States,US & Canada,16451,11591,2.1,0.7046,0.2955
+2025-06-21,Saturday,3,Chicago,United States,US & Canada,11126,7777,2.25,0.699,0.2944
+2025-06-21,Saturday,4,Toronto,Canada,US & Canada,8201,5971,2.18,0.7281,0.2895
+2025-06-21,Saturday,5,Miami,United States,US & Canada,7107,5157,2.18,0.7256,0.2842
+2025-06-21,Saturday,6,London,United Kingdom,EMEA,15980,11429,2.25,0.7152,0.2997
+2025-06-21,Saturday,7,Paris,France,EMEA,12208,8630,2.18,0.7069,0.2984
+2025-06-21,Saturday,8,Amsterdam,Netherlands,EMEA,5771,4229,2.12,0.7328,0.2957
+2025-06-21,Saturday,9,Berlin,Germany,EMEA,6798,4806,2.05,0.707,0.2918
+2025-06-21,Saturday,10,Dubai,UAE,EMEA,7808,5767,2.08,0.7386,0.2925
+2025-06-21,Saturday,11,São Paulo,Brazil,LatAm,18330,13060,2.06,0.7125,0.299
+2025-06-21,Saturday,12,Mexico City,Mexico,LatAm,12890,9076,2.22,0.7041,0.284
+2025-06-21,Saturday,13,Buenos Aires,Argentina,LatAm,7325,5264,2.06,0.7186,0.2817
+2025-06-21,Saturday,14,Bogotá,Colombia,LatAm,5857,4172,2.19,0.7123,0.2838
+2025-06-21,Saturday,15,Lima,Peru,LatAm,4674,3427,2.16,0.7332,0.2795
+2025-06-21,Saturday,16,Tokyo,Japan,APAC,11989,8443,2.04,0.7042,0.2831
+2025-06-21,Saturday,17,Sydney,Australia,APAC,7042,5184,2.16,0.7361,0.2931
+2025-06-21,Saturday,18,Singapore,Singapore,APAC,8639,6352,2.23,0.7353,0.2832
+2025-06-21,Saturday,19,Jakarta,Indonesia,APAC,12467,9131,2.05,0.7324,0.2795
+2025-06-21,Saturday,20,Mumbai,India,APAC,15346,10730,2.2,0.6992,0.285
+2025-06-22,Sunday,1,New York,United States,US & Canada,21370,15726,2.16,0.7359,0.2866
+2025-06-22,Sunday,2,Los Angeles,United States,US & Canada,15797,11458,2.25,0.7253,0.2969
+2025-06-22,Sunday,3,Chicago,United States,US & Canada,10536,7371,2.23,0.6996,0.2828
+2025-06-22,Sunday,4,Toronto,Canada,US & Canada,7736,5552,2.22,0.7177,0.2853
+2025-06-22,Sunday,5,Miami,United States,US & Canada,6625,4836,2.14,0.73,0.2792
+2025-06-22,Sunday,6,London,United Kingdom,EMEA,15323,10812,2.17,0.7056,0.2844
+2025-06-22,Sunday,7,Paris,France,EMEA,11135,7802,2.09,0.7007,0.3002
+2025-06-22,Sunday,8,Amsterdam,Netherlands,EMEA,5613,3989,2.21,0.7106,0.2982
+2025-06-22,Sunday,9,Berlin,Germany,EMEA,6681,4735,2.15,0.7088,0.2952
+2025-06-22,Sunday,10,Dubai,UAE,EMEA,7435,5249,2.24,0.706,0.2994
+2025-06-22,Sunday,11,São Paulo,Brazil,LatAm,17266,12359,2.05,0.7158,0.3004
+2025-06-22,Sunday,12,Mexico City,Mexico,LatAm,12596,9332,2.14,0.7409,0.2992
+2025-06-22,Sunday,13,Buenos Aires,Argentina,LatAm,6993,5105,2.14,0.73,0.2874
+2025-06-22,Sunday,14,Bogotá,Colombia,LatAm,5674,4197,2.19,0.7397,0.2849
+2025-06-22,Sunday,15,Lima,Peru,LatAm,4453,3134,2.09,0.7039,0.282
+2025-06-22,Sunday,16,Tokyo,Japan,APAC,11927,8598,2.06,0.7209,0.2935
+2025-06-22,Sunday,17,Sydney,Australia,APAC,6621,4792,2.15,0.7237,0.3008
+2025-06-22,Sunday,18,Singapore,Singapore,APAC,8454,6006,2.05,0.7104,0.2943
+2025-06-22,Sunday,19,Jakarta,Indonesia,APAC,12120,8689,2.21,0.7169,0.2864
+2025-06-22,Sunday,20,Mumbai,India,APAC,14564,10457,2.14,0.718,0.2906
+2025-06-23,Monday,1,New York,United States,US & Canada,17506,12254,2.18,0.7,0.2927
+2025-06-23,Monday,2,Los Angeles,United States,US & Canada,12292,9030,2.21,0.7346,0.2852
+2025-06-23,Monday,3,Chicago,United States,US & Canada,8538,6082,2.24,0.7124,0.2834
+2025-06-23,Monday,4,Toronto,Canada,US & Canada,6356,4509,2.1,0.7094,0.2927
+2025-06-23,Monday,5,Miami,United States,US & Canada,5182,3689,2.24,0.7118,0.2793
+2025-06-23,Monday,6,London,United Kingdom,EMEA,12491,9020,2.22,0.7221,0.2911
+2025-06-23,Monday,7,Paris,France,EMEA,9437,6831,2.22,0.7239,0.2861
+2025-06-23,Monday,8,Amsterdam,Netherlands,EMEA,4464,3148,2.06,0.7053,0.2927
+2025-06-23,Monday,9,Berlin,Germany,EMEA,5465,3940,2.25,0.721,0.2862
+2025-06-23,Monday,10,Dubai,UAE,EMEA,5974,4254,2.14,0.7121,0.2976
+2025-06-23,Monday,11,São Paulo,Brazil,LatAm,14126,10346,2.2,0.7324,0.2793
+2025-06-23,Monday,12,Mexico City,Mexico,LatAm,10122,7184,2.16,0.7097,0.2962
+2025-06-23,Monday,13,Buenos Aires,Argentina,LatAm,5581,3973,2.11,0.7118,0.2899
+2025-06-23,Monday,14,Bogotá,Colombia,LatAm,4754,3334,2.16,0.7012,0.3001
+2025-06-23,Monday,15,Lima,Peru,LatAm,3537,2583,2.12,0.7303,0.2897
+2025-06-23,Monday,16,Tokyo,Japan,APAC,8209,5761,2.18,0.7018,0.2849
+2025-06-23,Monday,17,Sydney,Australia,APAC,5392,3926,2.24,0.7281,0.2865
+2025-06-23,Monday,18,Singapore,Singapore,APAC,6874,4939,2.22,0.7185,0.2808
+2025-06-23,Monday,19,Jakarta,Indonesia,APAC,10464,7686,2.16,0.7345,0.2799
+2025-06-23,Monday,20,Mumbai,India,APAC,13405,9394,2.05,0.7008,0.2872
+2025-06-24,Tuesday,1,New York,United States,US & Canada,17141,12671,2.25,0.7392,0.2948
+2025-06-24,Tuesday,2,Los Angeles,United States,US & Canada,13135,9230,2.16,0.7027,0.2844
+2025-06-24,Tuesday,3,Chicago,United States,US & Canada,8567,6303,2.26,0.7357,0.2893
+2025-06-24,Tuesday,4,Toronto,Canada,US & Canada,6538,4660,2.25,0.7127,0.2981
+2025-06-24,Tuesday,5,Miami,United States,US & Canada,5537,3895,2.15,0.7034,0.2795
+2025-06-24,Tuesday,6,London,United Kingdom,EMEA,12895,9190,2.09,0.7127,0.2933
+2025-06-24,Tuesday,7,Paris,France,EMEA,9407,6972,2.04,0.7411,0.2821
+2025-06-24,Tuesday,8,Amsterdam,Netherlands,EMEA,4365,3165,2.14,0.7251,0.2946
+2025-06-24,Tuesday,9,Berlin,Germany,EMEA,5291,3839,2.09,0.7255,0.2802
+2025-06-24,Tuesday,10,Dubai,UAE,EMEA,6211,4582,2.2,0.7377,0.2786
+2025-06-24,Tuesday,11,São Paulo,Brazil,LatAm,14707,10389,2.25,0.7064,0.2838
+2025-06-24,Tuesday,12,Mexico City,Mexico,LatAm,10274,7209,2.13,0.7017,0.2842
+2025-06-24,Tuesday,13,Buenos Aires,Argentina,LatAm,5871,4174,2.1,0.7109,0.3011
+2025-06-24,Tuesday,14,Bogotá,Colombia,LatAm,4644,3290,2.11,0.7084,0.2796
+2025-06-24,Tuesday,15,Lima,Peru,LatAm,3701,2742,2.05,0.741,0.3008
+2025-06-24,Tuesday,16,Tokyo,Japan,APAC,8649,6234,2.14,0.7208,0.2933
+2025-06-24,Tuesday,17,Sydney,Australia,APAC,5215,3713,2.07,0.7119,0.2948
+2025-06-24,Tuesday,18,Singapore,Singapore,APAC,6636,4852,2.1,0.7311,0.2881
+2025-06-24,Tuesday,19,Jakarta,Indonesia,APAC,10611,7711,2.19,0.7267,0.3005
+2025-06-24,Tuesday,20,Mumbai,India,APAC,13499,9875,2.08,0.7315,0.2914
+2025-06-25,Wednesday,1,New York,United States,US & Canada,17791,12495,2.13,0.7023,0.2883
+2025-06-25,Wednesday,2,Los Angeles,United States,US & Canada,13156,9409,2.19,0.7152,0.2963
+2025-06-25,Wednesday,3,Chicago,United States,US & Canada,9050,6599,2.12,0.7292,0.2881
+2025-06-25,Wednesday,4,Toronto,Canada,US & Canada,6500,4781,2.24,0.7356,0.2879
+2025-06-25,Wednesday,5,Miami,United States,US & Canada,5374,3824,2.06,0.7116,0.2949
+2025-06-25,Wednesday,6,London,United Kingdom,EMEA,13080,9459,2.05,0.7232,0.2951
+2025-06-25,Wednesday,7,Paris,France,EMEA,9621,6719,2.08,0.6984,0.292
+2025-06-25,Wednesday,8,Amsterdam,Netherlands,EMEA,4526,3295,2.07,0.7281,0.2961
+2025-06-25,Wednesday,9,Berlin,Germany,EMEA,5557,3996,2.11,0.7191,0.3003
+2025-06-25,Wednesday,10,Dubai,UAE,EMEA,6095,4490,2.14,0.7366,0.2982
+2025-06-25,Wednesday,11,São Paulo,Brazil,LatAm,14349,10436,2.11,0.7273,0.2863
+2025-06-25,Wednesday,12,Mexico City,Mexico,LatAm,10681,7808,2.23,0.731,0.2863
+2025-06-25,Wednesday,13,Buenos Aires,Argentina,LatAm,5856,4210,2.17,0.7189,0.2918
+2025-06-25,Wednesday,14,Bogotá,Colombia,LatAm,4912,3468,2.11,0.7061,0.295
+2025-06-25,Wednesday,15,Lima,Peru,LatAm,3717,2667,2.18,0.7175,0.284
+2025-06-25,Wednesday,16,Tokyo,Japan,APAC,8833,6381,2.16,0.7224,0.2967
+2025-06-25,Wednesday,17,Sydney,Australia,APAC,5491,4029,2.17,0.7338,0.2937
+2025-06-25,Wednesday,18,Singapore,Singapore,APAC,7037,5130,2.08,0.729,0.2934
+2025-06-25,Wednesday,19,Jakarta,Indonesia,APAC,10816,7677,2.07,0.7098,0.2795
+2025-06-25,Wednesday,20,Mumbai,India,APAC,13902,9788,2.05,0.7041,0.2788
+2025-06-26,Thursday,1,New York,United States,US & Canada,18136,13013,2.09,0.7175,0.2793
+2025-06-26,Thursday,2,Los Angeles,United States,US & Canada,13289,9774,2.12,0.7355,0.2866
+2025-06-26,Thursday,3,Chicago,United States,US & Canada,9228,6841,2.12,0.7413,0.2867
+2025-06-26,Thursday,4,Toronto,Canada,US & Canada,6860,4989,2.08,0.7273,0.2927
+2025-06-26,Thursday,5,Miami,United States,US & Canada,5833,4252,2.11,0.7289,0.2985
+2025-06-26,Thursday,6,London,United Kingdom,EMEA,13532,9633,2.13,0.7119,0.2882
+2025-06-26,Thursday,7,Paris,France,EMEA,9632,7015,2.1,0.7283,0.2883
+2025-06-26,Thursday,8,Amsterdam,Netherlands,EMEA,4770,3338,2.18,0.6998,0.2914
+2025-06-26,Thursday,9,Berlin,Germany,EMEA,5183,3743,2.11,0.7221,0.2891
+2025-06-26,Thursday,10,Dubai,UAE,EMEA,6393,4570,2.05,0.7148,0.2816
+2025-06-26,Thursday,11,São Paulo,Brazil,LatAm,16166,11300,2.19,0.699,0.2812
+2025-06-26,Thursday,12,Mexico City,Mexico,LatAm,11027,7745,2.16,0.7024,0.2993
+2025-06-26,Thursday,13,Buenos Aires,Argentina,LatAm,6090,4499,2.17,0.7387,0.2826
+2025-06-26,Thursday,14,Bogotá,Colombia,LatAm,4884,3479,2.14,0.7123,0.2838
+2025-06-26,Thursday,15,Lima,Peru,LatAm,3811,2734,2.24,0.7175,0.295
+2025-06-26,Thursday,16,Tokyo,Japan,APAC,8833,6327,2.15,0.7163,0.3014
+2025-06-26,Thursday,17,Sydney,Australia,APAC,5776,4152,2.19,0.7188,0.2923
+2025-06-26,Thursday,18,Singapore,Singapore,APAC,7010,5085,2.11,0.7254,0.2939
+2025-06-26,Thursday,19,Jakarta,Indonesia,APAC,10647,7448,2.26,0.6995,0.2884
+2025-06-26,Thursday,20,Mumbai,India,APAC,13925,9877,2.07,0.7093,0.2936
+2025-06-27,Friday,1,New York,United States,US & Canada,21638,15644,2.1,0.723,0.2907
+2025-06-27,Friday,2,Los Angeles,United States,US & Canada,14481,10154,2.06,0.7012,0.2949
+2025-06-27,Friday,3,Chicago,United States,US & Canada,10173,7400,2.21,0.7274,0.2955
+2025-06-27,Friday,4,Toronto,Canada,US & Canada,7193,5288,2.23,0.7352,0.2885
+2025-06-27,Friday,5,Miami,United States,US & Canada,6060,4446,2.21,0.7336,0.2975
+2025-06-27,Friday,6,London,United Kingdom,EMEA,15981,11426,2.14,0.715,0.2904
+2025-06-27,Friday,7,Paris,France,EMEA,11020,7745,2.05,0.7028,0.2867
+2025-06-27,Friday,8,Amsterdam,Netherlands,EMEA,5010,3507,2.26,0.7,0.2829
+2025-06-27,Friday,9,Berlin,Germany,EMEA,5834,4283,2.14,0.7341,0.2929
+2025-06-27,Friday,10,Dubai,UAE,EMEA,6986,5161,2.17,0.7388,0.2868
+2025-06-27,Friday,11,São Paulo,Brazil,LatAm,17923,13091,2.1,0.7304,0.2905
+2025-06-27,Friday,12,Mexico City,Mexico,LatAm,11469,8063,2.22,0.703,0.3011
+2025-06-27,Friday,13,Buenos Aires,Argentina,LatAm,6499,4632,2.08,0.7127,0.285
+2025-06-27,Friday,14,Bogotá,Colombia,LatAm,5394,3906,2.22,0.7242,0.2941
+2025-06-27,Friday,15,Lima,Peru,LatAm,4219,2994,2.14,0.7097,0.2844
+2025-06-27,Friday,16,Tokyo,Japan,APAC,9446,6992,2.13,0.7402,0.2851
+2025-06-27,Friday,17,Sydney,Australia,APAC,6327,4589,2.21,0.7253,0.2979
+2025-06-27,Friday,18,Singapore,Singapore,APAC,7775,5643,2.09,0.7258,0.2971
+2025-06-27,Friday,19,Jakarta,Indonesia,APAC,11584,8234,2.11,0.7108,0.29
+2025-06-27,Friday,20,Mumbai,India,APAC,15994,11417,2.22,0.7138,0.2848
+2025-06-28,Saturday,1,New York,United States,US & Canada,21712,15196,2.24,0.6999,0.2937
+2025-06-28,Saturday,2,Los Angeles,United States,US & Canada,16555,11786,2.18,0.7119,0.3012
+2025-06-28,Saturday,3,Chicago,United States,US & Canada,10933,7971,2.13,0.7291,0.2925
+2025-06-28,Saturday,4,Toronto,Canada,US & Canada,8472,5956,2.06,0.703,0.2956
+2025-06-28,Saturday,5,Miami,United States,US & Canada,6856,4901,2.12,0.7148,0.2851
+2025-06-28,Saturday,6,London,United Kingdom,EMEA,17053,12010,2.18,0.7043,0.2996
+2025-06-28,Saturday,7,Paris,France,EMEA,12511,9266,2.19,0.7406,0.2845
+2025-06-28,Saturday,8,Amsterdam,Netherlands,EMEA,5810,4232,2.16,0.7284,0.295
+2025-06-28,Saturday,9,Berlin,Germany,EMEA,7076,5175,2.14,0.7314,0.2888
+2025-06-28,Saturday,10,Dubai,UAE,EMEA,7921,5653,2.11,0.7137,0.2946
+2025-06-28,Saturday,11,São Paulo,Brazil,LatAm,18880,13799,2.18,0.7309,0.2868
+2025-06-28,Saturday,12,Mexico City,Mexico,LatAm,13410,9930,2.14,0.7405,0.301
+2025-06-28,Saturday,13,Buenos Aires,Argentina,LatAm,7128,5132,2.1,0.72,0.2927
+2025-06-28,Saturday,14,Bogotá,Colombia,LatAm,6149,4323,2.11,0.7031,0.2808
+2025-06-28,Saturday,15,Lima,Peru,LatAm,4615,3307,2.22,0.7165,0.2788
+2025-06-28,Saturday,16,Tokyo,Japan,APAC,11084,7822,2.24,0.7057,0.2788
+2025-06-28,Saturday,17,Sydney,Australia,APAC,6891,4940,2.18,0.7169,0.281
+2025-06-28,Saturday,18,Singapore,Singapore,APAC,8523,6108,2.21,0.7167,0.2802
+2025-06-28,Saturday,19,Jakarta,Indonesia,APAC,12595,8799,2.17,0.6986,0.29
+2025-06-28,Saturday,20,Mumbai,India,APAC,17702,12437,2.16,0.7026,0.2796
+2025-06-29,Sunday,1,New York,United States,US & Canada,21027,15278,2.1,0.7266,0.2852
+2025-06-29,Sunday,2,Los Angeles,United States,US & Canada,15573,11524,2.09,0.74,0.2958
+2025-06-29,Sunday,3,Chicago,United States,US & Canada,10438,7335,2.25,0.7027,0.3009
+2025-06-29,Sunday,4,Toronto,Canada,US & Canada,7871,5796,2.17,0.7364,0.2857
+2025-06-29,Sunday,5,Miami,United States,US & Canada,6744,4934,2.24,0.7316,0.2831
+2025-06-29,Sunday,6,London,United Kingdom,EMEA,16084,11637,2.13,0.7235,0.2785
+2025-06-29,Sunday,7,Paris,France,EMEA,11282,7882,2.11,0.6986,0.2988
+2025-06-29,Sunday,8,Amsterdam,Netherlands,EMEA,5504,3976,2.18,0.7223,0.2984
+2025-06-29,Sunday,9,Berlin,Germany,EMEA,6687,4873,2.06,0.7287,0.3015
+2025-06-29,Sunday,10,Dubai,UAE,EMEA,7419,5322,2.14,0.7173,0.2949
+2025-06-29,Sunday,11,São Paulo,Brazil,LatAm,17988,12620,2.05,0.7016,0.2935
+2025-06-29,Sunday,12,Mexico City,Mexico,LatAm,12117,8482,2.22,0.7,0.3003
+2025-06-29,Sunday,13,Buenos Aires,Argentina,LatAm,7171,5272,2.07,0.7352,0.299
+2025-06-29,Sunday,14,Bogotá,Colombia,LatAm,5606,4142,2.13,0.7388,0.2798
+2025-06-29,Sunday,15,Lima,Peru,LatAm,4382,3150,2.11,0.7189,0.2851
+2025-06-29,Sunday,16,Tokyo,Japan,APAC,10145,7348,2.24,0.7243,0.2975
+2025-06-29,Sunday,17,Sydney,Australia,APAC,6419,4568,2.07,0.7116,0.2922
+2025-06-29,Sunday,18,Singapore,Singapore,APAC,8104,5972,2.05,0.7369,0.2852
+2025-06-29,Sunday,19,Jakarta,Indonesia,APAC,12148,8895,2.24,0.7322,0.2886
+2025-06-29,Sunday,20,Mumbai,India,APAC,16626,11956,2.06,0.7191,0.2895
+2025-06-30,Monday,1,New York,United States,US & Canada,17027,12311,2.17,0.723,0.2955
+2025-06-30,Monday,2,Los Angeles,United States,US & Canada,12591,8816,2.15,0.7002,0.2996
+2025-06-30,Monday,3,Chicago,United States,US & Canada,8475,6220,2.1,0.7339,0.2912
+2025-06-30,Monday,4,Toronto,Canada,US & Canada,6226,4367,2.13,0.7014,0.2861
+2025-06-30,Monday,5,Miami,United States,US & Canada,5371,3757,2.17,0.6995,0.2948
+2025-06-30,Monday,6,London,United Kingdom,EMEA,12628,9063,2.19,0.7177,0.2829
+2025-06-30,Monday,7,Paris,France,EMEA,9608,7006,2.21,0.7292,0.2852
+2025-06-30,Monday,8,Amsterdam,Netherlands,EMEA,4467,3190,2.08,0.7141,0.2834
+2025-06-30,Monday,9,Berlin,Germany,EMEA,5550,3957,2.13,0.713,0.2908
+2025-06-30,Monday,10,Dubai,UAE,EMEA,6113,4516,2.04,0.7387,0.292
+2025-06-30,Monday,11,São Paulo,Brazil,LatAm,14017,9851,2.09,0.7028,0.2887
+2025-06-30,Monday,12,Mexico City,Mexico,LatAm,10338,7222,2.15,0.6986,0.295
+2025-06-30,Monday,13,Buenos Aires,Argentina,LatAm,5700,4227,2.05,0.7415,0.295
+2025-06-30,Monday,14,Bogotá,Colombia,LatAm,4636,3320,2.15,0.7161,0.2847
+2025-06-30,Monday,15,Lima,Peru,LatAm,3569,2555,2.17,0.716,0.2855
+2025-06-30,Monday,16,Tokyo,Japan,APAC,8232,5888,2.09,0.7153,0.2961
+2025-06-30,Monday,17,Sydney,Australia,APAC,5195,3714,2.16,0.7149,0.2968
+2025-06-30,Monday,18,Singapore,Singapore,APAC,6544,4846,2.08,0.7406,0.2946
+2025-06-30,Monday,19,Jakarta,Indonesia,APAC,9976,7200,2.17,0.7217,0.2785
+2025-06-30,Monday,20,Mumbai,India,APAC,13721,9946,2.21,0.7249,0.2945
+2025-07-01,Tuesday,1,New York,United States,US & Canada,17508,12252,2.08,0.6998,0.2914
+2025-07-01,Tuesday,2,Los Angeles,United States,US & Canada,12946,9096,2.07,0.7026,0.2873
+2025-07-01,Tuesday,3,Chicago,United States,US & Canada,8748,6249,2.14,0.7143,0.3008
+2025-07-01,Tuesday,4,Toronto,Canada,US & Canada,6746,4819,2.24,0.7144,0.2893
+2025-07-01,Tuesday,5,Miami,United States,US & Canada,5668,4101,2.21,0.7235,0.2911
+2025-07-01,Tuesday,6,London,United Kingdom,EMEA,13188,9299,2.2,0.7051,0.2813
+2025-07-01,Tuesday,7,Paris,France,EMEA,9883,7197,2.05,0.7282,0.2825
+2025-07-01,Tuesday,8,Amsterdam,Netherlands,EMEA,4575,3289,2.11,0.719,0.2904
+2025-07-01,Tuesday,9,Berlin,Germany,EMEA,5796,4284,2.12,0.7392,0.2868
+2025-07-01,Tuesday,10,Dubai,UAE,EMEA,6464,4654,2.06,0.72,0.298
+2025-07-01,Tuesday,11,São Paulo,Brazil,LatAm,14927,10606,2.07,0.7105,0.2935
+2025-07-01,Tuesday,12,Mexico City,Mexico,LatAm,10846,7676,2.17,0.7077,0.2904
+2025-07-01,Tuesday,13,Buenos Aires,Argentina,LatAm,6031,4246,2.22,0.7041,0.2806
+2025-07-01,Tuesday,14,Bogotá,Colombia,LatAm,4915,3469,2.16,0.7057,0.2878
+2025-07-01,Tuesday,15,Lima,Peru,LatAm,3846,2816,2.18,0.7322,0.2855
+2025-07-01,Tuesday,16,Tokyo,Japan,APAC,8871,6466,2.09,0.7289,0.2978
+2025-07-01,Tuesday,17,Sydney,Australia,APAC,5497,3939,2.16,0.7166,0.2978
+2025-07-01,Tuesday,18,Singapore,Singapore,APAC,7041,5158,2.16,0.7326,0.2919
+2025-07-01,Tuesday,19,Jakarta,Indonesia,APAC,10271,7231,2.2,0.704,0.2834
+2025-07-01,Tuesday,20,Mumbai,India,APAC,14137,10418,2.06,0.7369,0.2826
+2025-07-02,Wednesday,1,New York,United States,US & Canada,18372,13035,2.21,0.7095,0.2813
+2025-07-02,Wednesday,2,Los Angeles,United States,US & Canada,13412,9649,2.25,0.7194,0.3008
+2025-07-02,Wednesday,3,Chicago,United States,US & Canada,9419,6881,2.18,0.7305,0.292
+2025-07-02,Wednesday,4,Toronto,Canada,US & Canada,6546,4699,2.23,0.7179,0.2879
+2025-07-02,Wednesday,5,Miami,United States,US & Canada,5824,4151,2.25,0.7127,0.2788
+2025-07-02,Wednesday,6,London,United Kingdom,EMEA,13988,9871,2.09,0.7057,0.2983
+2025-07-02,Wednesday,7,Paris,France,EMEA,10095,7073,2.18,0.7006,0.2907
+2025-07-02,Wednesday,8,Amsterdam,Netherlands,EMEA,4755,3523,2.22,0.741,0.2965
+2025-07-02,Wednesday,9,Berlin,Germany,EMEA,5666,4159,2.12,0.7341,0.2995
+2025-07-02,Wednesday,10,Dubai,UAE,EMEA,6180,4440,2.15,0.7185,0.2816
+2025-07-02,Wednesday,11,São Paulo,Brazil,LatAm,15723,11097,2.06,0.7058,0.2936
+2025-07-02,Wednesday,12,Mexico City,Mexico,LatAm,10825,7652,2.25,0.7069,0.2824
+2025-07-02,Wednesday,13,Buenos Aires,Argentina,LatAm,6188,4328,2.08,0.6994,0.2863
+2025-07-02,Wednesday,14,Bogotá,Colombia,LatAm,5031,3711,2.14,0.7376,0.2896
+2025-07-02,Wednesday,15,Lima,Peru,LatAm,3858,2699,2.17,0.6996,0.2972
+2025-07-02,Wednesday,16,Tokyo,Japan,APAC,8883,6552,2.12,0.7376,0.2798
+2025-07-02,Wednesday,17,Sydney,Australia,APAC,5664,4143,2.25,0.7314,0.2806
+2025-07-02,Wednesday,18,Singapore,Singapore,APAC,7302,5114,2.08,0.7003,0.2936
+2025-07-02,Wednesday,19,Jakarta,Indonesia,APAC,10682,7906,2.17,0.7401,0.2934
+2025-07-02,Wednesday,20,Mumbai,India,APAC,14219,10194,2.07,0.7169,0.2991
+2025-07-03,Thursday,1,New York,United States,US & Canada,18404,13556,2.14,0.7366,0.2899
+2025-07-03,Thursday,2,Los Angeles,United States,US & Canada,14264,10557,2.18,0.7401,0.2914
+2025-07-03,Thursday,3,Chicago,United States,US & Canada,9325,6884,2.14,0.7382,0.2856
+2025-07-03,Thursday,4,Toronto,Canada,US & Canada,6901,5069,2.24,0.7346,0.2876
+2025-07-03,Thursday,5,Miami,United States,US & Canada,5946,4323,2.2,0.7271,0.2891
+2025-07-03,Thursday,6,London,United Kingdom,EMEA,14044,10397,2.07,0.7403,0.2787
+2025-07-03,Thursday,7,Paris,France,EMEA,10257,7367,2.17,0.7182,0.2914
+2025-07-03,Thursday,8,Amsterdam,Netherlands,EMEA,4779,3519,2.06,0.7363,0.2994
+2025-07-03,Thursday,9,Berlin,Germany,EMEA,5757,4123,2.15,0.7162,0.2879
+2025-07-03,Thursday,10,Dubai,UAE,EMEA,6373,4676,2.22,0.7337,0.295
+2025-07-03,Thursday,11,São Paulo,Brazil,LatAm,15582,10898,2.24,0.6994,0.2817
+2025-07-03,Thursday,12,Mexico City,Mexico,LatAm,10988,7974,2.25,0.7257,0.2838
+2025-07-03,Thursday,13,Buenos Aires,Argentina,LatAm,6480,4638,2.16,0.7158,0.2993
+2025-07-03,Thursday,14,Bogotá,Colombia,LatAm,5225,3680,2.23,0.7044,0.2883
+2025-07-03,Thursday,15,Lima,Peru,LatAm,3997,2863,2.08,0.7164,0.2789
+2025-07-03,Thursday,16,Tokyo,Japan,APAC,9217,6749,2.24,0.7322,0.2801
+2025-07-03,Thursday,17,Sydney,Australia,APAC,5799,4102,2.12,0.7073,0.2889
+2025-07-03,Thursday,18,Singapore,Singapore,APAC,7285,5197,2.18,0.7134,0.293
+2025-07-03,Thursday,19,Jakarta,Indonesia,APAC,10780,7798,2.23,0.7234,0.2897
+2025-07-03,Thursday,20,Mumbai,India,APAC,14586,10592,2.13,0.7262,0.2999
+2025-07-04,Friday,1,New York,United States,US & Canada,21093,14793,2.1,0.7013,0.2786
+2025-07-04,Friday,2,Los Angeles,United States,US & Canada,15413,10832,2.25,0.7028,0.2957
+2025-07-04,Friday,3,Chicago,United States,US & Canada,10082,7416,2.11,0.7356,0.2971
+2025-07-04,Friday,4,Toronto,Canada,US & Canada,7667,5638,2.24,0.7354,0.2884
+2025-07-04,Friday,5,Miami,United States,US & Canada,6277,4527,2.09,0.7212,0.2854
+2025-07-04,Friday,6,London,United Kingdom,EMEA,15047,11109,2.19,0.7383,0.2969
+2025-07-04,Friday,7,Paris,France,EMEA,11223,8122,2.21,0.7237,0.2823
+2025-07-04,Friday,8,Amsterdam,Netherlands,EMEA,5442,3967,2.18,0.7289,0.2803
+2025-07-04,Friday,9,Berlin,Germany,EMEA,6505,4577,2.17,0.7036,0.296
+2025-07-04,Friday,10,Dubai,UAE,EMEA,7050,4974,2.22,0.7056,0.2971
+2025-07-04,Friday,11,São Paulo,Brazil,LatAm,17482,12533,2.16,0.7169,0.2785
+2025-07-04,Friday,12,Mexico City,Mexico,LatAm,11855,8622,2.05,0.7273,0.2883
+2025-07-04,Friday,13,Buenos Aires,Argentina,LatAm,7010,5168,2.11,0.7373,0.2968
+2025-07-04,Friday,14,Bogotá,Colombia,LatAm,5644,4056,2.13,0.7187,0.2807
+2025-07-04,Friday,15,Lima,Peru,LatAm,4302,3045,2.13,0.7077,0.2985
+2025-07-04,Friday,16,Tokyo,Japan,APAC,10044,7370,2.07,0.7338,0.2948
+2025-07-04,Friday,17,Sydney,Australia,APAC,6227,4565,2.18,0.7331,0.2864
+2025-07-04,Friday,18,Singapore,Singapore,APAC,7899,5720,2.14,0.7242,0.2792
+2025-07-04,Friday,19,Jakarta,Indonesia,APAC,12044,8791,2.22,0.7299,0.2932
+2025-07-04,Friday,20,Mumbai,India,APAC,15769,11210,2.2,0.7109,0.2929
+2025-07-05,Saturday,1,New York,United States,US & Canada,22660,16716,2.12,0.7377,0.2835
+2025-07-05,Saturday,2,Los Angeles,United States,US & Canada,16811,11949,2.19,0.7108,0.2913
+2025-07-05,Saturday,3,Chicago,United States,US & Canada,11684,8306,2.21,0.7109,0.285
+2025-07-05,Saturday,4,Toronto,Canada,US & Canada,8548,6012,2.14,0.7033,0.297
+2025-07-05,Saturday,5,Miami,United States,US & Canada,7358,5445,2.17,0.74,0.2857
+2025-07-05,Saturday,6,London,United Kingdom,EMEA,17430,12523,2.18,0.7185,0.291
+2025-07-05,Saturday,7,Paris,France,EMEA,12327,9021,2.21,0.7318,0.2847
+2025-07-05,Saturday,8,Amsterdam,Netherlands,EMEA,6022,4388,2.09,0.7287,0.2803
+2025-07-05,Saturday,9,Berlin,Germany,EMEA,7340,5264,2.08,0.7172,0.2888
+2025-07-05,Saturday,10,Dubai,UAE,EMEA,8332,6137,2.19,0.7366,0.2957
+2025-07-05,Saturday,11,São Paulo,Brazil,LatAm,19226,14081,2.13,0.7324,0.2817
+2025-07-05,Saturday,12,Mexico City,Mexico,LatAm,13605,10023,2.13,0.7367,0.2953
+2025-07-05,Saturday,13,Buenos Aires,Argentina,LatAm,7758,5700,2.2,0.7347,0.2945
+2025-07-05,Saturday,14,Bogotá,Colombia,LatAm,6287,4595,2.2,0.7308,0.2905
+2025-07-05,Saturday,15,Lima,Peru,LatAm,4918,3640,2.19,0.7401,0.2952
+2025-07-05,Saturday,16,Tokyo,Japan,APAC,11579,8572,2.14,0.7403,0.2841
+2025-07-05,Saturday,17,Sydney,Australia,APAC,7180,5172,2.15,0.7204,0.2818
+2025-07-05,Saturday,18,Singapore,Singapore,APAC,9333,6732,2.08,0.7213,0.2793
+2025-07-05,Saturday,19,Jakarta,Indonesia,APAC,13166,9444,2.05,0.7173,0.2814
+2025-07-05,Saturday,20,Mumbai,India,APAC,17731,12977,2.09,0.7319,0.2945
+2025-07-06,Sunday,1,New York,United States,US & Canada,21878,15792,2.18,0.7218,0.2908
+2025-07-06,Sunday,2,Los Angeles,United States,US & Canada,15980,11411,2.25,0.7141,0.2971
+2025-07-06,Sunday,3,Chicago,United States,US & Canada,10741,7539,2.16,0.7019,0.3001
+2025-07-06,Sunday,4,Toronto,Canada,US & Canada,8159,5703,2.12,0.699,0.2865
+2025-07-06,Sunday,5,Miami,United States,US & Canada,6933,4888,2.1,0.705,0.2872
+2025-07-06,Sunday,6,London,United Kingdom,EMEA,16086,11317,2.08,0.7035,0.2871
+2025-07-06,Sunday,7,Paris,France,EMEA,11864,8400,2.06,0.708,0.2786
+2025-07-06,Sunday,8,Amsterdam,Netherlands,EMEA,5637,4172,2.12,0.7401,0.2919
+2025-07-06,Sunday,9,Berlin,Germany,EMEA,6943,5031,2.13,0.7246,0.295
+2025-07-06,Sunday,10,Dubai,UAE,EMEA,7734,5527,2.05,0.7146,0.2964
+2025-07-06,Sunday,11,São Paulo,Brazil,LatAm,18210,13193,2.21,0.7245,0.2799
+2025-07-06,Sunday,12,Mexico City,Mexico,LatAm,13044,9486,2.18,0.7272,0.2822
+2025-07-06,Sunday,13,Buenos Aires,Argentina,LatAm,7460,5232,2.04,0.7014,0.2791
+2025-07-06,Sunday,14,Bogotá,Colombia,LatAm,6058,4331,2.09,0.715,0.2931
+2025-07-06,Sunday,15,Lima,Peru,LatAm,4643,3270,2.09,0.7042,0.2809
+2025-07-06,Sunday,16,Tokyo,Japan,APAC,10927,7906,2.18,0.7235,0.2977
+2025-07-06,Sunday,17,Sydney,Australia,APAC,6913,4858,2.14,0.7028,0.2866
+2025-07-06,Sunday,18,Singapore,Singapore,APAC,8581,6304,2.05,0.7346,0.2818
+2025-07-06,Sunday,19,Jakarta,Indonesia,APAC,12340,9055,2.07,0.7338,0.2891
+2025-07-06,Sunday,20,Mumbai,India,APAC,17688,13094,2.05,0.7403,0.2809
+2025-07-07,Monday,1,New York,United States,US & Canada,17455,12224,2.04,0.7003,0.2877
+2025-07-07,Monday,2,Los Angeles,United States,US & Canada,12948,9552,2.05,0.7377,0.2951
+2025-07-07,Monday,3,Chicago,United States,US & Canada,8945,6602,2.16,0.7381,0.3001
+2025-07-07,Monday,4,Toronto,Canada,US & Canada,6601,4690,2.1,0.7105,0.3002
+2025-07-07,Monday,5,Miami,United States,US & Canada,5519,3996,2.2,0.7241,0.3012
+2025-07-07,Monday,6,London,United Kingdom,EMEA,13423,9412,2.17,0.7012,0.2889
+2025-07-07,Monday,7,Paris,France,EMEA,9958,7171,2.08,0.7201,0.288
+2025-07-07,Monday,8,Amsterdam,Netherlands,EMEA,4666,3427,2.16,0.7345,0.2791
+2025-07-07,Monday,9,Berlin,Germany,EMEA,5582,4131,2.14,0.74,0.2787
+2025-07-07,Monday,10,Dubai,UAE,EMEA,6463,4581,2.16,0.7088,0.2809
+2025-07-07,Monday,11,São Paulo,Brazil,LatAm,15110,10730,2.2,0.7101,0.2928
+2025-07-07,Monday,12,Mexico City,Mexico,LatAm,10324,7535,2.08,0.7299,0.2953
+2025-07-07,Monday,13,Buenos Aires,Argentina,LatAm,6107,4392,2.17,0.7192,0.2874
+2025-07-07,Monday,14,Bogotá,Colombia,LatAm,4811,3542,2.17,0.7363,0.2797
+2025-07-07,Monday,15,Lima,Peru,LatAm,3723,2693,2.18,0.7234,0.2859
+2025-07-07,Monday,16,Tokyo,Japan,APAC,8509,6277,2.19,0.7377,0.2916
+2025-07-07,Monday,17,Sydney,Australia,APAC,5626,3958,2.17,0.7036,0.2989
+2025-07-07,Monday,18,Singapore,Singapore,APAC,6798,4808,2.18,0.7073,0.2896
+2025-07-07,Monday,19,Jakarta,Indonesia,APAC,10198,7410,2.24,0.7266,0.2908
+2025-07-07,Monday,20,Mumbai,India,APAC,13940,10153,2.24,0.7283,0.2891
+2025-07-08,Tuesday,1,New York,United States,US & Canada,18061,13331,2.06,0.7381,0.2933
+2025-07-08,Tuesday,2,Los Angeles,United States,US & Canada,13674,10128,2.05,0.7407,0.287
+2025-07-08,Tuesday,3,Chicago,United States,US & Canada,9169,6617,2.22,0.7217,0.2912
+2025-07-08,Tuesday,4,Toronto,Canada,US & Canada,6490,4795,2.06,0.7388,0.2993
+2025-07-08,Tuesday,5,Miami,United States,US & Canada,5684,3981,2.23,0.7004,0.2897
+2025-07-08,Tuesday,6,London,United Kingdom,EMEA,13694,9765,2.08,0.7131,0.2905
+2025-07-08,Tuesday,7,Paris,France,EMEA,9845,7009,2.12,0.7119,0.289
+2025-07-08,Tuesday,8,Amsterdam,Netherlands,EMEA,4658,3446,2.24,0.7397,0.2914
+2025-07-08,Tuesday,9,Berlin,Germany,EMEA,5794,4203,2.1,0.7254,0.2787
+2025-07-08,Tuesday,10,Dubai,UAE,EMEA,6589,4690,2.26,0.7118,0.2831
+2025-07-08,Tuesday,11,São Paulo,Brazil,LatAm,15446,11044,2.17,0.715,0.2791
+2025-07-08,Tuesday,12,Mexico City,Mexico,LatAm,10947,7695,2.05,0.7029,0.2834
+2025-07-08,Tuesday,13,Buenos Aires,Argentina,LatAm,6096,4466,2.06,0.7326,0.2812
+2025-07-08,Tuesday,14,Bogotá,Colombia,LatAm,4888,3518,2.22,0.7198,0.2883
+2025-07-08,Tuesday,15,Lima,Peru,LatAm,3765,2688,2.17,0.7139,0.2958
+2025-07-08,Tuesday,16,Tokyo,Japan,APAC,8807,6468,2.1,0.7344,0.2971
+2025-07-08,Tuesday,17,Sydney,Australia,APAC,5628,4072,2.06,0.7236,0.2844
+2025-07-08,Tuesday,18,Singapore,Singapore,APAC,6932,4983,2.17,0.7188,0.2962
+2025-07-08,Tuesday,19,Jakarta,Indonesia,APAC,10228,7194,2.15,0.7034,0.2991
+2025-07-08,Tuesday,20,Mumbai,India,APAC,14321,10181,2.1,0.7109,0.287
+2025-07-09,Wednesday,1,New York,United States,US & Canada,18223,12838,2.08,0.7045,0.2952
+2025-07-09,Wednesday,2,Los Angeles,United States,US & Canada,13981,9833,2.19,0.7033,0.2918
+2025-07-09,Wednesday,3,Chicago,United States,US & Canada,8548,6311,2.24,0.7383,0.3008
+2025-07-09,Wednesday,4,Toronto,Canada,US & Canada,6820,4882,2.22,0.7158,0.2934
+2025-07-09,Wednesday,5,Miami,United States,US & Canada,5906,4220,2.14,0.7145,0.2811
+2025-07-09,Wednesday,6,London,United Kingdom,EMEA,13329,9649,2.11,0.7239,0.2971
+2025-07-09,Wednesday,7,Paris,France,EMEA,10306,7637,2.12,0.741,0.2887
+2025-07-09,Wednesday,8,Amsterdam,Netherlands,EMEA,4897,3601,2.1,0.7353,0.2862
+2025-07-09,Wednesday,9,Berlin,Germany,EMEA,5767,4128,2.12,0.7158,0.2868
+2025-07-09,Wednesday,10,Dubai,UAE,EMEA,6576,4808,2.22,0.7311,0.2841
+2025-07-09,Wednesday,11,São Paulo,Brazil,LatAm,15743,11137,2.24,0.7074,0.2908
+2025-07-09,Wednesday,12,Mexico City,Mexico,LatAm,11057,7723,2.1,0.6985,0.2924
+2025-07-09,Wednesday,13,Buenos Aires,Argentina,LatAm,6183,4431,2.05,0.7166,0.2802
+2025-07-09,Wednesday,14,Bogotá,Colombia,LatAm,5077,3589,2.05,0.7069,0.2833
+2025-07-09,Wednesday,15,Lima,Peru,LatAm,3911,2871,2.08,0.7341,0.2862
+2025-07-09,Wednesday,16,Tokyo,Japan,APAC,8737,6361,2.08,0.728,0.2872
+2025-07-09,Wednesday,17,Sydney,Australia,APAC,5655,3958,2.13,0.7,0.2908
+2025-07-09,Wednesday,18,Singapore,Singapore,APAC,7206,5141,2.05,0.7134,0.2866
+2025-07-09,Wednesday,19,Jakarta,Indonesia,APAC,10432,7650,2.1,0.7333,0.2801
+2025-07-09,Wednesday,20,Mumbai,India,APAC,14720,10843,2.14,0.7366,0.2868
+2025-07-10,Thursday,1,New York,United States,US & Canada,19129,13698,2.19,0.7161,0.2906
+2025-07-10,Thursday,2,Los Angeles,United States,US & Canada,13722,9946,2.2,0.7248,0.2853
+2025-07-10,Thursday,3,Chicago,United States,US & Canada,8978,6409,2.1,0.7139,0.2978
+2025-07-10,Thursday,4,Toronto,Canada,US & Canada,7071,5076,2.04,0.7179,0.2898
+2025-07-10,Thursday,5,Miami,United States,US & Canada,6052,4277,2.05,0.7067,0.2831
+2025-07-10,Thursday,6,London,United Kingdom,EMEA,14342,10425,2.07,0.7269,0.2836
+2025-07-10,Thursday,7,Paris,France,EMEA,10481,7733,2.12,0.7378,0.2919
+2025-07-10,Thursday,8,Amsterdam,Netherlands,EMEA,5017,3717,2.16,0.7409,0.289
+2025-07-10,Thursday,9,Berlin,Germany,EMEA,6145,4507,2.23,0.7335,0.2791
+2025-07-10,Thursday,10,Dubai,UAE,EMEA,6604,4857,2.19,0.7354,0.2939
+2025-07-10,Thursday,11,São Paulo,Brazil,LatAm,16083,11819,2.05,0.7349,0.2932
+2025-07-10,Thursday,12,Mexico City,Mexico,LatAm,11640,8373,2.17,0.7193,0.2788
+2025-07-10,Thursday,13,Buenos Aires,Argentina,LatAm,6216,4579,2.18,0.7366,0.2888
+2025-07-10,Thursday,14,Bogotá,Colombia,LatAm,5103,3679,2.18,0.7209,0.2814
+2025-07-10,Thursday,15,Lima,Peru,LatAm,4056,2900,2.17,0.7151,0.2954
+2025-07-10,Thursday,16,Tokyo,Japan,APAC,9341,6759,2.14,0.7236,0.2864
+2025-07-10,Thursday,17,Sydney,Australia,APAC,5939,4256,2.09,0.7166,0.2888
+2025-07-10,Thursday,18,Singapore,Singapore,APAC,7262,5224,2.15,0.7194,0.2829
+2025-07-10,Thursday,19,Jakarta,Indonesia,APAC,11027,7815,2.23,0.7087,0.2975
+2025-07-10,Thursday,20,Mumbai,India,APAC,15178,10691,2.16,0.7044,0.2949
+2025-07-11,Friday,1,New York,United States,US & Canada,20431,14347,2.22,0.7022,0.297
+2025-07-11,Friday,2,Los Angeles,United States,US & Canada,17778,13005,2.11,0.7315,0.2847
+2025-07-11,Friday,3,Chicago,United States,US & Canada,10278,7390,2.19,0.719,0.2984
+2025-07-11,Friday,4,Toronto,Canada,US & Canada,7864,5612,2.19,0.7136,0.281
+2025-07-11,Friday,5,Miami,United States,US & Canada,6406,4611,2.08,0.7198,0.2949
+2025-07-11,Friday,6,London,United Kingdom,EMEA,15929,11561,2.06,0.7258,0.2868
+2025-07-11,Friday,7,Paris,France,EMEA,11221,8275,2.05,0.7375,0.2937
+2025-07-11,Friday,8,Amsterdam,Netherlands,EMEA,5334,3742,2.17,0.7016,0.2993
+2025-07-11,Friday,9,Berlin,Germany,EMEA,6377,4699,2.22,0.7369,0.2815
+2025-07-11,Friday,10,Dubai,UAE,EMEA,7377,5320,2.11,0.7212,0.2975
+2025-07-11,Friday,11,São Paulo,Brazil,LatAm,17392,12681,2.11,0.7291,0.2997
+2025-07-11,Friday,12,Mexico City,Mexico,LatAm,12476,8878,2.17,0.7116,0.2818
+2025-07-11,Friday,13,Buenos Aires,Argentina,LatAm,7150,5240,2.25,0.7329,0.2895
+2025-07-11,Friday,14,Bogotá,Colombia,LatAm,5521,4035,2.14,0.7309,0.2794
+2025-07-11,Friday,15,Lima,Peru,LatAm,4316,3048,2.15,0.7063,0.281
+2025-07-11,Friday,16,Tokyo,Japan,APAC,10423,7620,2.25,0.7311,0.2996
+2025-07-11,Friday,17,Sydney,Australia,APAC,6493,4540,2.22,0.6992,0.3015
+2025-07-11,Friday,18,Singapore,Singapore,APAC,7955,5827,2.19,0.7325,0.2843
+2025-07-11,Friday,19,Jakarta,Indonesia,APAC,12105,8733,2.09,0.7214,0.2929
+2025-07-11,Friday,20,Mumbai,India,APAC,16477,11682,2.24,0.709,0.2799
+2025-07-12,Saturday,1,New York,United States,US & Canada,23356,16942,2.18,0.7254,0.3008
+2025-07-12,Saturday,2,Los Angeles,United States,US & Canada,19814,14189,2.08,0.7161,0.2995
+2025-07-12,Saturday,3,Chicago,United States,US & Canada,11543,8392,2.11,0.727,0.2939
+2025-07-12,Saturday,4,Toronto,Canada,US & Canada,8617,6275,2.15,0.7282,0.2827
+2025-07-12,Saturday,5,Miami,United States,US & Canada,7282,5207,2.17,0.7151,0.2989
+2025-07-12,Saturday,6,London,United Kingdom,EMEA,17116,12180,2.22,0.7116,0.2899
+2025-07-12,Saturday,7,Paris,France,EMEA,12427,8915,2.14,0.7174,0.2839
+2025-07-12,Saturday,8,Amsterdam,Netherlands,EMEA,5886,4216,2.16,0.7162,0.3
+2025-07-12,Saturday,9,Berlin,Germany,EMEA,7314,5157,2.13,0.7051,0.2942
+2025-07-12,Saturday,10,Dubai,UAE,EMEA,8136,5738,2.06,0.7052,0.3009
+2025-07-12,Saturday,11,São Paulo,Brazil,LatAm,19450,13666,2.13,0.7026,0.2968
+2025-07-12,Saturday,12,Mexico City,Mexico,LatAm,13629,9742,2.15,0.7148,0.282
+2025-07-12,Saturday,13,Buenos Aires,Argentina,LatAm,8439,6175,2.24,0.7317,0.2928
+2025-07-12,Saturday,14,Bogotá,Colombia,LatAm,6457,4772,2.09,0.739,0.2957
+2025-07-12,Saturday,15,Lima,Peru,LatAm,4721,3383,2.15,0.7166,0.2917
+2025-07-12,Saturday,16,Tokyo,Japan,APAC,11297,8047,2.23,0.7123,0.2963
+2025-07-12,Saturday,17,Sydney,Australia,APAC,7367,5366,2.23,0.7284,0.2822
+2025-07-12,Saturday,18,Singapore,Singapore,APAC,8970,6621,2.19,0.7381,0.286
+2025-07-12,Saturday,19,Jakarta,Indonesia,APAC,13780,9945,2.12,0.7217,0.2974
+2025-07-12,Saturday,20,Mumbai,India,APAC,17948,13021,2.14,0.7255,0.2952
+2025-07-13,Sunday,1,New York,United States,US & Canada,21517,15600,2.15,0.725,0.2945
+2025-07-13,Sunday,2,Los Angeles,United States,US & Canada,16204,11393,2.2,0.7031,0.2949
+2025-07-13,Sunday,3,Chicago,United States,US & Canada,10829,7584,2.24,0.7003,0.291
+2025-07-13,Sunday,4,Toronto,Canada,US & Canada,8339,6002,2.19,0.7197,0.2979
+2025-07-13,Sunday,5,Miami,United States,US & Canada,7083,5215,2.11,0.7363,0.2932
+2025-07-13,Sunday,6,London,United Kingdom,EMEA,16874,12461,2.15,0.7385,0.2922
+2025-07-13,Sunday,7,Paris,France,EMEA,12326,8822,2.2,0.7157,0.2824
+2025-07-13,Sunday,8,Amsterdam,Netherlands,EMEA,5354,3969,2.18,0.7414,0.2823
+2025-07-13,Sunday,9,Berlin,Germany,EMEA,6825,5023,2.11,0.7359,0.2842
+2025-07-13,Sunday,10,Dubai,UAE,EMEA,8008,5879,2.26,0.7341,0.2844
+2025-07-13,Sunday,11,São Paulo,Brazil,LatAm,18597,13622,2.08,0.7325,0.2796
+2025-07-13,Sunday,12,Mexico City,Mexico,LatAm,13018,9297,2.16,0.7142,0.2884
+2025-07-13,Sunday,13,Buenos Aires,Argentina,LatAm,8057,5737,2.19,0.7121,0.2861
+2025-07-13,Sunday,14,Bogotá,Colombia,LatAm,5838,4164,2.12,0.7133,0.2784
+2025-07-13,Sunday,15,Lima,Peru,LatAm,4722,3487,2.1,0.7385,0.2877
+2025-07-13,Sunday,16,Tokyo,Japan,APAC,10506,7763,2.19,0.7389,0.2879
+2025-07-13,Sunday,17,Sydney,Australia,APAC,6687,4819,2.09,0.7207,0.281
+2025-07-13,Sunday,18,Singapore,Singapore,APAC,8838,6262,2.08,0.7085,0.2907
+2025-07-13,Sunday,19,Jakarta,Indonesia,APAC,12824,9383,2.2,0.7317,0.2967
+2025-07-13,Sunday,20,Mumbai,India,APAC,17480,12614,2.17,0.7216,0.2956
+2025-07-14,Monday,1,New York,United States,US & Canada,17426,12249,2.08,0.7029,0.294
+2025-07-14,Monday,2,Los Angeles,United States,US & Canada,13551,10018,2.26,0.7393,0.2801
+2025-07-14,Monday,3,Chicago,United States,US & Canada,9057,6479,2.1,0.7154,0.2973
+2025-07-14,Monday,4,Toronto,Canada,US & Canada,6684,4957,2.11,0.7416,0.2963
+2025-07-14,Monday,5,Miami,United States,US & Canada,5487,3976,2.09,0.7246,0.301
+2025-07-14,Monday,6,London,United Kingdom,EMEA,13134,9312,2.11,0.709,0.2804
+2025-07-14,Monday,7,Paris,France,EMEA,10024,7003,2.23,0.6986,0.285
+2025-07-14,Monday,8,Amsterdam,Netherlands,EMEA,4698,3352,2.05,0.7135,0.2971
+2025-07-14,Monday,9,Berlin,Germany,EMEA,5690,4078,2.08,0.7167,0.2788
+2025-07-14,Monday,10,Dubai,UAE,EMEA,6241,4457,2.14,0.7142,0.2854
+2025-07-14,Monday,11,São Paulo,Brazil,LatAm,15332,11195,2.23,0.7302,0.2997
+2025-07-14,Monday,12,Mexico City,Mexico,LatAm,10562,7426,2.06,0.7031,0.2895
+2025-07-14,Monday,13,Buenos Aires,Argentina,LatAm,5947,4161,2.2,0.6996,0.2821
+2025-07-14,Monday,14,Bogotá,Colombia,LatAm,4900,3558,2.07,0.7261,0.293
+2025-07-14,Monday,15,Lima,Peru,LatAm,3657,2562,2.2,0.7006,0.2926
+2025-07-14,Monday,16,Tokyo,Japan,APAC,8773,6446,2.13,0.7348,0.2835
+2025-07-14,Monday,17,Sydney,Australia,APAC,5498,4062,2.22,0.7388,0.2786
+2025-07-14,Monday,18,Singapore,Singapore,APAC,7036,5129,2.07,0.729,0.2925
+2025-07-14,Monday,19,Jakarta,Indonesia,APAC,10164,7181,2.25,0.7065,0.2909
+2025-07-14,Monday,20,Mumbai,India,APAC,13909,10184,2.04,0.7322,0.293
+2025-07-15,Tuesday,1,New York,United States,US & Canada,18007,12938,2.24,0.7185,0.2973
+2025-07-15,Tuesday,2,Los Angeles,United States,US & Canada,13004,9217,2.22,0.7088,0.2821
+2025-07-15,Tuesday,3,Chicago,United States,US & Canada,9226,6715,2.25,0.7278,0.2971
+2025-07-15,Tuesday,4,Toronto,Canada,US & Canada,6580,4694,2.17,0.7134,0.284
+2025-07-15,Tuesday,5,Miami,United States,US & Canada,5653,4088,2.25,0.7232,0.2854
+2025-07-15,Tuesday,6,London,United Kingdom,EMEA,13819,10002,2.24,0.7238,0.2912
+2025-07-15,Tuesday,7,Paris,France,EMEA,11084,7999,2.22,0.7217,0.2923
+2025-07-15,Tuesday,8,Amsterdam,Netherlands,EMEA,4715,3432,2.21,0.7279,0.2811
+2025-07-15,Tuesday,9,Berlin,Germany,EMEA,5638,3961,2.25,0.7025,0.2894
+2025-07-15,Tuesday,10,Dubai,UAE,EMEA,6563,4618,2.14,0.7036,0.2824
+2025-07-15,Tuesday,11,São Paulo,Brazil,LatAm,14865,10750,2.09,0.7232,0.2853
+2025-07-15,Tuesday,12,Mexico City,Mexico,LatAm,10941,7816,2.15,0.7144,0.299
+2025-07-15,Tuesday,13,Buenos Aires,Argentina,LatAm,6235,4483,2.08,0.719,0.2847
+2025-07-15,Tuesday,14,Bogotá,Colombia,LatAm,4837,3395,2.25,0.7019,0.298
+2025-07-15,Tuesday,15,Lima,Peru,LatAm,3786,2753,2.09,0.7272,0.2988
+2025-07-15,Tuesday,16,Tokyo,Japan,APAC,8805,6357,2.15,0.722,0.2975
+2025-07-15,Tuesday,17,Sydney,Australia,APAC,5665,4060,2.1,0.7167,0.2816
+2025-07-15,Tuesday,18,Singapore,Singapore,APAC,7176,5108,2.16,0.7118,0.2985
+2025-07-15,Tuesday,19,Jakarta,Indonesia,APAC,10467,7433,2.05,0.7101,0.2904
+2025-07-15,Tuesday,20,Mumbai,India,APAC,14247,10551,2.21,0.7406,0.289
+2025-07-16,Wednesday,1,New York,United States,US & Canada,18750,13562,2.17,0.7233,0.2803
+2025-07-16,Wednesday,2,Los Angeles,United States,US & Canada,13854,9782,2.05,0.7061,0.2789
+2025-07-16,Wednesday,3,Chicago,United States,US & Canada,9112,6589,2.2,0.7231,0.281
+2025-07-16,Wednesday,4,Toronto,Canada,US & Canada,6886,4895,2.05,0.7109,0.2889
+2025-07-16,Wednesday,5,Miami,United States,US & Canada,5778,4139,2.17,0.7163,0.2919
+2025-07-16,Wednesday,6,London,United Kingdom,EMEA,13464,9507,2.24,0.7061,0.2815
+2025-07-16,Wednesday,7,Paris,France,EMEA,10818,7989,2.09,0.7385,0.2976
+2025-07-16,Wednesday,8,Amsterdam,Netherlands,EMEA,4846,3556,2.12,0.7339,0.2846
+2025-07-16,Wednesday,9,Berlin,Germany,EMEA,5852,4200,2.22,0.7177,0.2995
+2025-07-16,Wednesday,10,Dubai,UAE,EMEA,6579,4632,2.16,0.7041,0.3001
+2025-07-16,Wednesday,11,São Paulo,Brazil,LatAm,15696,11320,2.14,0.7212,0.2799
+2025-07-16,Wednesday,12,Mexico City,Mexico,LatAm,11203,8267,2.2,0.7379,0.2918
+2025-07-16,Wednesday,13,Buenos Aires,Argentina,LatAm,6251,4548,2.12,0.7275,0.2997
+2025-07-16,Wednesday,14,Bogotá,Colombia,LatAm,5146,3699,2.18,0.7188,0.2979
+2025-07-16,Wednesday,15,Lima,Peru,LatAm,3820,2770,2.2,0.725,0.2785
+2025-07-16,Wednesday,16,Tokyo,Japan,APAC,9282,6681,2.25,0.7198,0.2917
+2025-07-16,Wednesday,17,Sydney,Australia,APAC,5764,4108,2.17,0.7127,0.2949
+2025-07-16,Wednesday,18,Singapore,Singapore,APAC,7097,5048,2.11,0.7113,0.2821
+2025-07-16,Wednesday,19,Jakarta,Indonesia,APAC,10744,7510,2.16,0.699,0.2987
+2025-07-16,Wednesday,20,Mumbai,India,APAC,14488,10698,2.18,0.7384,0.2992
+2025-07-17,Thursday,1,New York,United States,US & Canada,19024,13574,2.12,0.7135,0.2925
+2025-07-17,Thursday,2,Los Angeles,United States,US & Canada,14169,10396,2.07,0.7337,0.2878
+2025-07-17,Thursday,3,Chicago,United States,US & Canada,9481,6763,2.05,0.7133,0.2945
+2025-07-17,Thursday,4,Toronto,Canada,US & Canada,6931,5108,2.18,0.737,0.2869
+2025-07-17,Thursday,5,Miami,United States,US & Canada,5968,4422,2.2,0.7409,0.2961
+2025-07-17,Thursday,6,London,United Kingdom,EMEA,14430,10610,2.15,0.7353,0.2808
+2025-07-17,Thursday,7,Paris,France,EMEA,10153,7423,2.24,0.7311,0.2865
+2025-07-17,Thursday,8,Amsterdam,Netherlands,EMEA,5007,3659,2.23,0.7307,0.2872
+2025-07-17,Thursday,9,Berlin,Germany,EMEA,5966,4355,2.17,0.7299,0.2884
+2025-07-17,Thursday,10,Dubai,UAE,EMEA,6555,4790,2.07,0.7308,0.2797
+2025-07-17,Thursday,11,São Paulo,Brazil,LatAm,15752,11304,2.11,0.7176,0.2842
+2025-07-17,Thursday,12,Mexico City,Mexico,LatAm,11551,8104,2.12,0.7016,0.2993
+2025-07-17,Thursday,13,Buenos Aires,Argentina,LatAm,6471,4756,2.11,0.7349,0.2799
+2025-07-17,Thursday,14,Bogotá,Colombia,LatAm,5216,3649,2.11,0.6996,0.2919
+2025-07-17,Thursday,15,Lima,Peru,LatAm,4098,2929,2.2,0.7147,0.2892
+2025-07-17,Thursday,16,Tokyo,Japan,APAC,9449,6880,2.14,0.7281,0.3015
+2025-07-17,Thursday,17,Sydney,Australia,APAC,6079,4312,2.12,0.7093,0.2915
+2025-07-17,Thursday,18,Singapore,Singapore,APAC,7568,5335,2.06,0.705,0.2845
+2025-07-17,Thursday,19,Jakarta,Indonesia,APAC,10751,7840,2.05,0.7292,0.2851
+2025-07-17,Thursday,20,Mumbai,India,APAC,15015,10530,2.08,0.7013,0.2891
+2025-07-18,Friday,1,New York,United States,US & Canada,20604,14744,2.22,0.7156,0.2903
+2025-07-18,Friday,2,Los Angeles,United States,US & Canada,15617,11336,2.24,0.7259,0.2826
+2025-07-18,Friday,3,Chicago,United States,US & Canada,10288,7423,2.17,0.7215,0.2993
+2025-07-18,Friday,4,Toronto,Canada,US & Canada,7806,5540,2.12,0.7097,0.2903
+2025-07-18,Friday,5,Miami,United States,US & Canada,6490,4735,2.08,0.7296,0.2983
+2025-07-18,Friday,6,London,United Kingdom,EMEA,15770,11048,2.16,0.7006,0.2901
+2025-07-18,Friday,7,Paris,France,EMEA,11343,8073,2.12,0.7117,0.2823
+2025-07-18,Friday,8,Amsterdam,Netherlands,EMEA,5582,4100,2.19,0.7345,0.2816
+2025-07-18,Friday,9,Berlin,Germany,EMEA,6748,4890,2.22,0.7247,0.2859
+2025-07-18,Friday,10,Dubai,UAE,EMEA,7530,5297,2.22,0.7035,0.2821
+2025-07-18,Friday,11,São Paulo,Brazil,LatAm,17660,12844,2.22,0.7273,0.2787
+2025-07-18,Friday,12,Mexico City,Mexico,LatAm,12537,9143,2.22,0.7293,0.3007
+2025-07-18,Friday,13,Buenos Aires,Argentina,LatAm,7150,5230,2.2,0.7315,0.2852
+2025-07-18,Friday,14,Bogotá,Colombia,LatAm,5637,4028,2.08,0.7145,0.2792
+2025-07-18,Friday,15,Lima,Peru,LatAm,4630,3363,2.21,0.7264,0.2972
+2025-07-18,Friday,16,Tokyo,Japan,APAC,10244,7322,2.2,0.7148,0.2789
+2025-07-18,Friday,17,Sydney,Australia,APAC,6527,4577,2.05,0.7012,0.2787
+2025-07-18,Friday,18,Singapore,Singapore,APAC,8344,5994,2.21,0.7184,0.2797
+2025-07-18,Friday,19,Jakarta,Indonesia,APAC,11700,8651,2.13,0.7394,0.2838
+2025-07-18,Friday,20,Mumbai,India,APAC,16088,11686,2.24,0.7264,0.294
+2025-07-19,Saturday,1,New York,United States,US & Canada,23451,16507,2.19,0.7039,0.2802
+2025-07-19,Saturday,2,Los Angeles,United States,US & Canada,17425,12851,2.2,0.7375,0.3006
+2025-07-19,Saturday,3,Chicago,United States,US & Canada,12048,8525,2.23,0.7076,0.2981
+2025-07-19,Saturday,4,Toronto,Canada,US & Canada,8826,6221,2.11,0.7049,0.2825
+2025-07-19,Saturday,5,Miami,United States,US & Canada,7230,5254,2.17,0.7267,0.2896
+2025-07-19,Saturday,6,London,United Kingdom,EMEA,17396,12889,2.21,0.7409,0.2922
+2025-07-19,Saturday,7,Paris,France,EMEA,12571,8992,2.23,0.7153,0.279
+2025-07-19,Saturday,8,Amsterdam,Netherlands,EMEA,5991,4291,2.18,0.7162,0.2856
+2025-07-19,Saturday,9,Berlin,Germany,EMEA,7444,5242,2.05,0.7042,0.2807
+2025-07-19,Saturday,10,Dubai,UAE,EMEA,8779,6324,2.15,0.7204,0.2817
+2025-07-19,Saturday,11,São Paulo,Brazil,LatAm,19260,13509,2.19,0.7014,0.2986
+2025-07-19,Saturday,12,Mexico City,Mexico,LatAm,13896,9865,2.09,0.7099,0.2827
+2025-07-19,Saturday,13,Buenos Aires,Argentina,LatAm,7931,5820,2.23,0.7338,0.296
+2025-07-19,Saturday,14,Bogotá,Colombia,LatAm,6317,4611,2.06,0.7299,0.2835
+2025-07-19,Saturday,15,Lima,Peru,LatAm,5414,3876,2.21,0.7159,0.2916
+2025-07-19,Saturday,16,Tokyo,Japan,APAC,11725,8383,2.21,0.715,0.2793
+2025-07-19,Saturday,17,Sydney,Australia,APAC,7393,5341,2.15,0.7225,0.2965
+2025-07-19,Saturday,18,Singapore,Singapore,APAC,9179,6614,2.21,0.7206,0.2805
+2025-07-19,Saturday,19,Jakarta,Indonesia,APAC,13077,9248,2.25,0.7072,0.2898
+2025-07-19,Saturday,20,Mumbai,India,APAC,18458,13172,2.09,0.7136,0.2996
+2025-07-20,Sunday,1,New York,United States,US & Canada,22281,15721,2.09,0.7056,0.2973
+2025-07-20,Sunday,2,Los Angeles,United States,US & Canada,16531,11785,2.12,0.7129,0.2932
+2025-07-20,Sunday,3,Chicago,United States,US & Canada,11192,8001,2.14,0.7149,0.2794
+2025-07-20,Sunday,4,Toronto,Canada,US & Canada,8347,5866,2.06,0.7028,0.2848
+2025-07-20,Sunday,5,Miami,United States,US & Canada,6731,4827,2.07,0.7171,0.2831
+2025-07-20,Sunday,6,London,United Kingdom,EMEA,16302,11618,2.06,0.7127,0.2928
+2025-07-20,Sunday,7,Paris,France,EMEA,11801,8378,2.09,0.7099,0.2788
+2025-07-20,Sunday,8,Amsterdam,Netherlands,EMEA,5677,4161,2.06,0.7329,0.2822
+2025-07-20,Sunday,9,Berlin,Germany,EMEA,6799,4869,2.11,0.7161,0.2863
+2025-07-20,Sunday,10,Dubai,UAE,EMEA,8315,6069,2.11,0.7299,0.2869
+2025-07-20,Sunday,11,São Paulo,Brazil,LatAm,18830,13891,2.19,0.7377,0.2883
+2025-07-20,Sunday,12,Mexico City,Mexico,LatAm,12813,9247,2.16,0.7217,0.2826
+2025-07-20,Sunday,13,Buenos Aires,Argentina,LatAm,7240,5266,2.1,0.7273,0.2929
+2025-07-20,Sunday,14,Bogotá,Colombia,LatAm,6202,4589,2.22,0.7399,0.3015
+2025-07-20,Sunday,15,Lima,Peru,LatAm,4550,3335,2.16,0.7329,0.3006
+2025-07-20,Sunday,16,Tokyo,Japan,APAC,10927,7826,2.09,0.7162,0.2997
+2025-07-20,Sunday,17,Sydney,Australia,APAC,7041,5037,2.19,0.7154,0.2973
+2025-07-20,Sunday,18,Singapore,Singapore,APAC,8768,6204,2.2,0.7076,0.2996
+2025-07-20,Sunday,19,Jakarta,Indonesia,APAC,12315,8765,2.05,0.7117,0.2785
+2025-07-20,Sunday,20,Mumbai,India,APAC,17641,13024,2.15,0.7383,0.2907
+2025-07-21,Monday,1,New York,United States,US & Canada,17956,12641,2.23,0.704,0.2926
+2025-07-21,Monday,2,Los Angeles,United States,US & Canada,13624,9687,2.06,0.711,0.2934
+2025-07-21,Monday,3,Chicago,United States,US & Canada,9088,6723,2.24,0.7398,0.2952
+2025-07-21,Monday,4,Toronto,Canada,US & Canada,6661,4708,2.09,0.7068,0.2937
+2025-07-21,Monday,5,Miami,United States,US & Canada,5487,3934,2.23,0.717,0.2985
+2025-07-21,Monday,6,London,United Kingdom,EMEA,13058,9382,2.18,0.7185,0.285
+2025-07-21,Monday,7,Paris,France,EMEA,10034,7259,2.06,0.7234,0.29
+2025-07-21,Monday,8,Amsterdam,Netherlands,EMEA,4722,3389,2.14,0.7176,0.2867
+2025-07-21,Monday,9,Berlin,Germany,EMEA,5823,4210,2.18,0.723,0.2846
+2025-07-21,Monday,10,Dubai,UAE,EMEA,6718,4714,2.23,0.7017,0.2931
+2025-07-21,Monday,11,São Paulo,Brazil,LatAm,14972,10980,2.15,0.7334,0.2965
+2025-07-21,Monday,12,Mexico City,Mexico,LatAm,10774,7658,2.14,0.7108,0.2865
+2025-07-21,Monday,13,Buenos Aires,Argentina,LatAm,6025,4337,2.25,0.7199,0.2889
+2025-07-21,Monday,14,Bogotá,Colombia,LatAm,4847,3465,2.12,0.7148,0.2946
+2025-07-21,Monday,15,Lima,Peru,LatAm,3873,2723,2.05,0.7032,0.2939
+2025-07-21,Monday,16,Tokyo,Japan,APAC,8618,6104,2.04,0.7083,0.2846
+2025-07-21,Monday,17,Sydney,Australia,APAC,5547,4049,2.17,0.7299,0.2873
+2025-07-21,Monday,18,Singapore,Singapore,APAC,7234,5205,2.21,0.7195,0.3001
+2025-07-21,Monday,19,Jakarta,Indonesia,APAC,10246,7539,2.18,0.7358,0.282
+2025-07-21,Monday,20,Mumbai,India,APAC,14007,9794,2.13,0.6992,0.2958
+2025-07-22,Tuesday,1,New York,United States,US & Canada,18144,13378,2.08,0.7373,0.2995
+2025-07-22,Tuesday,2,Los Angeles,United States,US & Canada,13903,10052,2.13,0.723,0.2826
+2025-07-22,Tuesday,3,Chicago,United States,US & Canada,9009,6595,2.22,0.7321,0.3
+2025-07-22,Tuesday,4,Toronto,Canada,US & Canada,6793,4825,2.05,0.7103,0.2923
+2025-07-22,Tuesday,5,Miami,United States,US & Canada,5764,4251,2.18,0.7375,0.2993
+2025-07-22,Tuesday,6,London,United Kingdom,EMEA,13521,9861,2.19,0.7293,0.2998
+2025-07-22,Tuesday,7,Paris,France,EMEA,9972,7187,2.22,0.7207,0.2997
+2025-07-22,Tuesday,8,Amsterdam,Netherlands,EMEA,4862,3436,2.25,0.7068,0.2833
+2025-07-22,Tuesday,9,Berlin,Germany,EMEA,5646,4124,2.08,0.7304,0.2915
+2025-07-22,Tuesday,10,Dubai,UAE,EMEA,6330,4597,2.11,0.7263,0.2927
+2025-07-22,Tuesday,11,São Paulo,Brazil,LatAm,15767,11573,2.19,0.734,0.2841
+2025-07-22,Tuesday,12,Mexico City,Mexico,LatAm,10632,7758,2.2,0.7297,0.284
+2025-07-22,Tuesday,13,Buenos Aires,Argentina,LatAm,6018,4398,2.18,0.7308,0.2966
+2025-07-22,Tuesday,14,Bogotá,Colombia,LatAm,4907,3492,2.16,0.7117,0.3007
+2025-07-22,Tuesday,15,Lima,Peru,LatAm,3741,2658,2.25,0.7106,0.2995
+2025-07-22,Tuesday,16,Tokyo,Japan,APAC,8912,6337,2.07,0.7111,0.2969
+2025-07-22,Tuesday,17,Sydney,Australia,APAC,5748,4220,2.15,0.7341,0.2831
+2025-07-22,Tuesday,18,Singapore,Singapore,APAC,7236,5257,2.08,0.7265,0.3016
+2025-07-22,Tuesday,19,Jakarta,Indonesia,APAC,10154,7460,2.11,0.7347,0.2901
+2025-07-22,Tuesday,20,Mumbai,India,APAC,13924,9953,2.07,0.7148,0.2955
+2025-07-23,Wednesday,1,New York,United States,US & Canada,18832,13480,2.22,0.7158,0.2873
+2025-07-23,Wednesday,2,Los Angeles,United States,US & Canada,13945,10098,2.14,0.7241,0.2904
+2025-07-23,Wednesday,3,Chicago,United States,US & Canada,9235,6515,2.07,0.7055,0.3003
+2025-07-23,Wednesday,4,Toronto,Canada,US & Canada,7068,5182,2.08,0.7332,0.2862
+2025-07-23,Wednesday,5,Miami,United States,US & Canada,5951,4408,2.18,0.7407,0.28
+2025-07-23,Wednesday,6,London,United Kingdom,EMEA,13498,9644,2.09,0.7145,0.2898
+2025-07-23,Wednesday,7,Paris,France,EMEA,10067,7180,2.22,0.7132,0.2967
+2025-07-23,Wednesday,8,Amsterdam,Netherlands,EMEA,5097,3762,2.13,0.7381,0.2992
+2025-07-23,Wednesday,9,Berlin,Germany,EMEA,5969,4269,2.12,0.7152,0.294
+2025-07-23,Wednesday,10,Dubai,UAE,EMEA,6705,4889,2.13,0.7291,0.299
+2025-07-23,Wednesday,11,São Paulo,Brazil,LatAm,15636,11283,2.06,0.7216,0.2795
+2025-07-23,Wednesday,12,Mexico City,Mexico,LatAm,10419,7336,2.12,0.7041,0.2868
+2025-07-23,Wednesday,13,Buenos Aires,Argentina,LatAm,6362,4526,2.25,0.7114,0.2913
+2025-07-23,Wednesday,14,Bogotá,Colombia,LatAm,5170,3654,2.19,0.7067,0.2806
+2025-07-23,Wednesday,15,Lima,Peru,LatAm,3816,2765,2.23,0.7245,0.2796
+2025-07-23,Wednesday,16,Tokyo,Japan,APAC,8979,6653,2.13,0.741,0.2921
+2025-07-23,Wednesday,17,Sydney,Australia,APAC,5665,4092,2.08,0.7223,0.2943
+2025-07-23,Wednesday,18,Singapore,Singapore,APAC,7295,5203,2.06,0.7132,0.2906
+2025-07-23,Wednesday,19,Jakarta,Indonesia,APAC,10883,7983,2.23,0.7335,0.2889
+2025-07-23,Wednesday,20,Mumbai,India,APAC,14812,10871,2.17,0.7339,0.2848
+2025-07-24,Thursday,1,New York,United States,US & Canada,18824,13630,2.11,0.7241,0.2891
+2025-07-24,Thursday,2,Los Angeles,United States,US & Canada,14506,10620,2.16,0.7321,0.3003
+2025-07-24,Thursday,3,Chicago,United States,US & Canada,9530,6774,2.2,0.7108,0.2975
+2025-07-24,Thursday,4,Toronto,Canada,US & Canada,7097,5123,2.15,0.7218,0.2893
+2025-07-24,Thursday,5,Miami,United States,US & Canada,6146,4303,2.1,0.7002,0.2963
+2025-07-24,Thursday,6,London,United Kingdom,EMEA,14220,10085,2.08,0.7092,0.2902
+2025-07-24,Thursday,7,Paris,France,EMEA,10392,7377,2.08,0.7099,0.2836
+2025-07-24,Thursday,8,Amsterdam,Netherlands,EMEA,5093,3580,2.18,0.703,0.2883
+2025-07-24,Thursday,9,Berlin,Germany,EMEA,5932,4208,2.12,0.7093,0.2988
+2025-07-24,Thursday,10,Dubai,UAE,EMEA,6758,4913,2.16,0.727,0.2899
+2025-07-24,Thursday,11,São Paulo,Brazil,LatAm,15639,11582,2.11,0.7406,0.2955
+2025-07-24,Thursday,12,Mexico City,Mexico,LatAm,11242,8335,2.11,0.7414,0.2966
+2025-07-24,Thursday,13,Buenos Aires,Argentina,LatAm,6893,4945,2.13,0.7174,0.2959
+2025-07-24,Thursday,14,Bogotá,Colombia,LatAm,5053,3612,2.08,0.7149,0.2799
+2025-07-24,Thursday,15,Lima,Peru,LatAm,3982,2848,2.09,0.7151,0.2965
+2025-07-24,Thursday,16,Tokyo,Japan,APAC,9163,6522,2.11,0.7118,0.2858
+2025-07-24,Thursday,17,Sydney,Australia,APAC,6098,4389,2.2,0.7197,0.2846
+2025-07-24,Thursday,18,Singapore,Singapore,APAC,7486,5324,2.22,0.7112,0.3002
+2025-07-24,Thursday,19,Jakarta,Indonesia,APAC,10811,7767,2.22,0.7184,0.2871
+2025-07-24,Thursday,20,Mumbai,India,APAC,14684,10799,2.22,0.7354,0.2998
+2025-07-25,Friday,1,New York,United States,US & Canada,20489,14705,2.12,0.7177,0.2877
+2025-07-25,Friday,2,Los Angeles,United States,US & Canada,15890,11574,2.22,0.7284,0.2881
+2025-07-25,Friday,3,Chicago,United States,US & Canada,10842,7774,2.05,0.717,0.2947
+2025-07-25,Friday,4,Toronto,Canada,US & Canada,7884,5699,2.17,0.7228,0.2921
+2025-07-25,Friday,5,Miami,United States,US & Canada,6571,4842,2.2,0.7369,0.2985
+2025-07-25,Friday,6,London,United Kingdom,EMEA,15899,11722,2.18,0.7373,0.2873
+2025-07-25,Friday,7,Paris,France,EMEA,11394,8069,2.15,0.7082,0.2827
+2025-07-25,Friday,8,Amsterdam,Netherlands,EMEA,5530,3888,2.06,0.703,0.2905
+2025-07-25,Friday,9,Berlin,Germany,EMEA,6652,4766,2.22,0.7165,0.2903
+2025-07-25,Friday,10,Dubai,UAE,EMEA,7458,5215,2.05,0.6992,0.2864
+2025-07-25,Friday,11,São Paulo,Brazil,LatAm,17646,12742,2.12,0.7221,0.2917
+2025-07-25,Friday,12,Mexico City,Mexico,LatAm,12430,9171,2.05,0.7378,0.2884
+2025-07-25,Friday,13,Buenos Aires,Argentina,LatAm,6837,4810,2.06,0.7035,0.289
+2025-07-25,Friday,14,Bogotá,Colombia,LatAm,5565,4105,2.2,0.7377,0.2898
+2025-07-25,Friday,15,Lima,Peru,LatAm,4336,3112,2.13,0.7178,0.2857
+2025-07-25,Friday,16,Tokyo,Japan,APAC,10058,7206,2.1,0.7164,0.2909
+2025-07-25,Friday,17,Sydney,Australia,APAC,6480,4620,2.2,0.7129,0.2919
+2025-07-25,Friday,18,Singapore,Singapore,APAC,8441,6221,2.06,0.737,0.2789
+2025-07-25,Friday,19,Jakarta,Indonesia,APAC,11980,8572,2.14,0.7155,0.2974
+2025-07-25,Friday,20,Mumbai,India,APAC,16878,12076,2.25,0.7155,0.2997
+2025-07-26,Saturday,1,New York,United States,US & Canada,23648,17190,2.11,0.7269,0.29
+2025-07-26,Saturday,2,Los Angeles,United States,US & Canada,17480,12907,2.19,0.7384,0.2864
+2025-07-26,Saturday,3,Chicago,United States,US & Canada,11878,8532,2.1,0.7183,0.2885
+2025-07-26,Saturday,4,Toronto,Canada,US & Canada,8463,6126,2.21,0.7239,0.2947
+2025-07-26,Saturday,5,Miami,United States,US & Canada,7173,5055,2.21,0.7047,0.2965
+2025-07-26,Saturday,6,London,United Kingdom,EMEA,17058,11935,2.15,0.6997,0.2854
+2025-07-26,Saturday,7,Paris,France,EMEA,12560,9129,2.24,0.7268,0.2982
+2025-07-26,Saturday,8,Amsterdam,Netherlands,EMEA,6224,4379,2.11,0.7036,0.2828
+2025-07-26,Saturday,9,Berlin,Germany,EMEA,7566,5512,2.14,0.7285,0.2853
+2025-07-26,Saturday,10,Dubai,UAE,EMEA,8154,5734,2.07,0.7032,0.2831
+2025-07-26,Saturday,11,São Paulo,Brazil,LatAm,19422,14034,2.16,0.7226,0.279
+2025-07-26,Saturday,12,Mexico City,Mexico,LatAm,13939,10068,2.22,0.7223,0.2844
+2025-07-26,Saturday,13,Buenos Aires,Argentina,LatAm,8121,5970,2.05,0.7351,0.2854
+2025-07-26,Saturday,14,Bogotá,Colombia,LatAm,6469,4579,2.25,0.7079,0.2969
+2025-07-26,Saturday,15,Lima,Peru,LatAm,5031,3586,2.24,0.7128,0.2915
+2025-07-26,Saturday,16,Tokyo,Japan,APAC,11719,8657,2.15,0.7387,0.2922
+2025-07-26,Saturday,17,Sydney,Australia,APAC,7455,5342,2.16,0.7166,0.2966
+2025-07-26,Saturday,18,Singapore,Singapore,APAC,9343,6709,2.13,0.7181,0.2848
+2025-07-26,Saturday,19,Jakarta,Indonesia,APAC,13163,9209,2.25,0.6996,0.292
+2025-07-26,Saturday,20,Mumbai,India,APAC,18084,12800,2.06,0.7078,0.2897
+2025-07-27,Sunday,1,New York,United States,US & Canada,21784,15438,2.25,0.7087,0.2939
+2025-07-27,Sunday,2,Los Angeles,United States,US & Canada,16677,12259,2.24,0.7351,0.291
+2025-07-27,Sunday,3,Chicago,United States,US & Canada,11502,8086,2.08,0.703,0.2947
+2025-07-27,Sunday,4,Toronto,Canada,US & Canada,8303,6030,2.1,0.7262,0.2862
+2025-07-27,Sunday,5,Miami,United States,US & Canada,6824,5059,2.16,0.7414,0.2865
+2025-07-27,Sunday,6,London,United Kingdom,EMEA,16301,12064,2.09,0.7401,0.2812
+2025-07-27,Sunday,7,Paris,France,EMEA,11909,8711,2.25,0.7315,0.2878
+2025-07-27,Sunday,8,Amsterdam,Netherlands,EMEA,5925,4266,2.26,0.72,0.283
+2025-07-27,Sunday,9,Berlin,Germany,EMEA,7146,5147,2.15,0.7202,0.2875
+2025-07-27,Sunday,10,Dubai,UAE,EMEA,7870,5502,2.14,0.6991,0.2832
+2025-07-27,Sunday,11,São Paulo,Brazil,LatAm,18216,13496,2.09,0.7409,0.2938
+2025-07-27,Sunday,12,Mexico City,Mexico,LatAm,12935,9183,2.21,0.7099,0.2935
+2025-07-27,Sunday,13,Buenos Aires,Argentina,LatAm,7579,5387,2.09,0.7108,0.3009
+2025-07-27,Sunday,14,Bogotá,Colombia,LatAm,5921,4226,2.13,0.7137,0.2988
+2025-07-27,Sunday,15,Lima,Peru,LatAm,4552,3340,2.06,0.7338,0.2987
+2025-07-27,Sunday,16,Tokyo,Japan,APAC,11087,7976,2.12,0.7194,0.2861
+2025-07-27,Sunday,17,Sydney,Australia,APAC,7001,5002,2.1,0.7144,0.2964
+2025-07-27,Sunday,18,Singapore,Singapore,APAC,8506,6294,2.19,0.74,0.2885
+2025-07-27,Sunday,19,Jakarta,Indonesia,APAC,12984,9095,2.19,0.7005,0.301
+2025-07-27,Sunday,20,Mumbai,India,APAC,17405,12671,2.2,0.728,0.2888
+2025-07-28,Monday,1,New York,United States,US & Canada,17569,12537,2.1,0.7136,0.283
+2025-07-28,Monday,2,Los Angeles,United States,US & Canada,13122,9512,2.18,0.7249,0.2991
+2025-07-28,Monday,3,Chicago,United States,US & Canada,9294,6751,2.23,0.7264,0.289
+2025-07-28,Monday,4,Toronto,Canada,US & Canada,6799,4821,2.17,0.7091,0.2867
+2025-07-28,Monday,5,Miami,United States,US & Canada,5557,4067,2.06,0.7319,0.2943
+2025-07-28,Monday,6,London,United Kingdom,EMEA,13775,10154,2.11,0.7371,0.2891
+2025-07-28,Monday,7,Paris,France,EMEA,9920,7017,2.17,0.7074,0.2796
+2025-07-28,Monday,8,Amsterdam,Netherlands,EMEA,4632,3376,2.18,0.7288,0.2996
+2025-07-28,Monday,9,Berlin,Germany,EMEA,5559,3972,2.15,0.7146,0.2794
+2025-07-28,Monday,10,Dubai,UAE,EMEA,6190,4488,2.14,0.725,0.2887
+2025-07-28,Monday,11,São Paulo,Brazil,LatAm,15377,11102,2.07,0.722,0.2926
+2025-07-28,Monday,12,Mexico City,Mexico,LatAm,10712,7822,2.06,0.7302,0.2957
+2025-07-28,Monday,13,Buenos Aires,Argentina,LatAm,5961,4378,2.05,0.7345,0.2838
+2025-07-28,Monday,14,Bogotá,Colombia,LatAm,4959,3500,2.12,0.7057,0.2873
+2025-07-28,Monday,15,Lima,Peru,LatAm,3722,2706,2.22,0.7269,0.3009
+2025-07-28,Monday,16,Tokyo,Japan,APAC,8706,6153,2.08,0.7067,0.3002
+2025-07-28,Monday,17,Sydney,Australia,APAC,5628,3973,2.09,0.706,0.2995
+2025-07-28,Monday,18,Singapore,Singapore,APAC,7046,5014,2.25,0.7116,0.2938
+2025-07-28,Monday,19,Jakarta,Indonesia,APAC,10561,7474,2.2,0.7077,0.3
+2025-07-28,Monday,20,Mumbai,India,APAC,14554,10386,2.19,0.7136,0.2888
+2025-07-29,Tuesday,1,New York,United States,US & Canada,17846,13047,2.14,0.7311,0.2912
+2025-07-29,Tuesday,2,Los Angeles,United States,US & Canada,13995,10156,2.1,0.7257,0.294
+2025-07-29,Tuesday,3,Chicago,United States,US & Canada,9076,6651,2.1,0.7328,0.281
+2025-07-29,Tuesday,4,Toronto,Canada,US & Canada,6831,4846,2.14,0.7094,0.2796
+2025-07-29,Tuesday,5,Miami,United States,US & Canada,5666,4093,2.12,0.7224,0.2838
+2025-07-29,Tuesday,6,London,United Kingdom,EMEA,14139,9934,2.25,0.7026,0.3008
+2025-07-29,Tuesday,7,Paris,France,EMEA,10110,7326,2.23,0.7246,0.2929
+2025-07-29,Tuesday,8,Amsterdam,Netherlands,EMEA,4848,3471,2.23,0.716,0.2942
+2025-07-29,Tuesday,9,Berlin,Germany,EMEA,5682,4191,2.08,0.7376,0.2893
+2025-07-29,Tuesday,10,Dubai,UAE,EMEA,6398,4486,2.15,0.7011,0.2836
+2025-07-29,Tuesday,11,São Paulo,Brazil,LatAm,15774,11165,2.07,0.7078,0.2943
+2025-07-29,Tuesday,12,Mexico City,Mexico,LatAm,12265,8643,2.06,0.7047,0.2802
+2025-07-29,Tuesday,13,Buenos Aires,Argentina,LatAm,6159,4534,2.22,0.7361,0.2956
+2025-07-29,Tuesday,14,Bogotá,Colombia,LatAm,5043,3664,2.13,0.7265,0.2842
+2025-07-29,Tuesday,15,Lima,Peru,LatAm,3546,2516,2.23,0.7094,0.3014
+2025-07-29,Tuesday,16,Tokyo,Japan,APAC,9128,6600,2.15,0.7231,0.3009
+2025-07-29,Tuesday,17,Sydney,Australia,APAC,5656,3999,2.13,0.7071,0.2944
+2025-07-29,Tuesday,18,Singapore,Singapore,APAC,7139,5137,2.09,0.7196,0.2793
+2025-07-29,Tuesday,19,Jakarta,Indonesia,APAC,10175,7426,2.12,0.7298,0.2953
+2025-07-29,Tuesday,20,Mumbai,India,APAC,14441,10283,2.05,0.7121,0.2867
+2025-07-30,Wednesday,1,New York,United States,US & Canada,19217,14247,2.16,0.7414,0.2877
+2025-07-30,Wednesday,2,Los Angeles,United States,US & Canada,13952,10298,2.07,0.7381,0.2993
+2025-07-30,Wednesday,3,Chicago,United States,US & Canada,9290,6797,2.11,0.7317,0.2788
+2025-07-30,Wednesday,4,Toronto,Canada,US & Canada,6817,4867,2.22,0.7139,0.2831
+2025-07-30,Wednesday,5,Miami,United States,US & Canada,5839,4109,2.23,0.7037,0.2892
+2025-07-30,Wednesday,6,London,United Kingdom,EMEA,13801,10180,2.07,0.7376,0.2985
+2025-07-30,Wednesday,7,Paris,France,EMEA,10786,7672,2.15,0.7113,0.2936
+2025-07-30,Wednesday,8,Amsterdam,Netherlands,EMEA,4833,3472,2.12,0.7183,0.2893
+2025-07-30,Wednesday,9,Berlin,Germany,EMEA,5966,4321,2.18,0.7243,0.2793
+2025-07-30,Wednesday,10,Dubai,UAE,EMEA,6599,4731,2.11,0.7169,0.2985
+2025-07-30,Wednesday,11,São Paulo,Brazil,LatAm,15571,10984,2.13,0.7054,0.2786
+2025-07-30,Wednesday,12,Mexico City,Mexico,LatAm,12204,8565,2.21,0.7018,0.2815
+2025-07-30,Wednesday,13,Buenos Aires,Argentina,LatAm,6368,4565,2.18,0.7169,0.2841
+2025-07-30,Wednesday,14,Bogotá,Colombia,LatAm,5118,3687,2.16,0.7204,0.2981
+2025-07-30,Wednesday,15,Lima,Peru,LatAm,3615,2574,2.04,0.7121,0.2991
+2025-07-30,Wednesday,16,Tokyo,Japan,APAC,8957,6526,2.08,0.7286,0.2853
+2025-07-30,Wednesday,17,Sydney,Australia,APAC,5913,4269,2.13,0.7219,0.2796
+2025-07-30,Wednesday,18,Singapore,Singapore,APAC,7219,5231,2.07,0.7246,0.2795
+2025-07-30,Wednesday,19,Jakarta,Indonesia,APAC,10880,8049,2.21,0.7398,0.2839
+2025-07-30,Wednesday,20,Mumbai,India,APAC,14694,10409,2.15,0.7084,0.2866
+2025-07-31,Thursday,1,New York,United States,US & Canada,18688,13341,2.05,0.7139,0.2922
+2025-07-31,Thursday,2,Los Angeles,United States,US & Canada,13925,9949,2.18,0.7145,0.2897
+2025-07-31,Thursday,3,Chicago,United States,US & Canada,10654,7812,2.12,0.7332,0.297
+2025-07-31,Thursday,4,Toronto,Canada,US & Canada,6955,5080,2.05,0.7304,0.295
+2025-07-31,Thursday,5,Miami,United States,US & Canada,6021,4250,2.07,0.7059,0.2844
+2025-07-31,Thursday,6,London,United Kingdom,EMEA,14385,10213,2.09,0.71,0.2935
+2025-07-31,Thursday,7,Paris,France,EMEA,10375,7442,2.24,0.7173,0.2851
+2025-07-31,Thursday,8,Amsterdam,Netherlands,EMEA,5024,3716,2.22,0.7397,0.2893
+2025-07-31,Thursday,9,Berlin,Germany,EMEA,5967,4182,2.17,0.7009,0.2955
+2025-07-31,Thursday,10,Dubai,UAE,EMEA,6644,4641,2.22,0.6985,0.2856
+2025-07-31,Thursday,11,São Paulo,Brazil,LatAm,15940,11300,2.25,0.7089,0.2817
+2025-07-31,Thursday,12,Mexico City,Mexico,LatAm,11715,8552,2.15,0.73,0.299
+2025-07-31,Thursday,13,Buenos Aires,Argentina,LatAm,6269,4475,2.13,0.7139,0.2994
+2025-07-31,Thursday,14,Bogotá,Colombia,LatAm,5325,3948,2.21,0.7415,0.2836
+2025-07-31,Thursday,15,Lima,Peru,LatAm,3761,2710,2.18,0.7206,0.2919
+2025-07-31,Thursday,16,Tokyo,Japan,APAC,9429,6823,2.11,0.7236,0.2878
+2025-07-31,Thursday,17,Sydney,Australia,APAC,5967,4213,2.16,0.706,0.2911
+2025-07-31,Thursday,18,Singapore,Singapore,APAC,7451,5400,2.24,0.7247,0.2866
+2025-07-31,Thursday,19,Jakarta,Indonesia,APAC,10790,7912,2.19,0.7333,0.2861
+2025-07-31,Thursday,20,Mumbai,India,APAC,14884,10560,2.05,0.7095,0.2844

@@ -1,0 +1,111 @@
+city,country,mega_region,restaurant_name,cuisine,is_open,orders,gmv_usd,aov_usd,atd_min,sla_pct,cancel_pct,rating,idle_flag,segment
+Mumbai,India,APAC,The Bombay Canteen,Indian,1,7000,104370.0,14.91,48,0.12,0.08,3.4,0,Fix
+Mumbai,India,APAC,Trishna,Seafood,1,18400,300472.0,16.33,29,0.018,0.02,4.6,0,Invest
+Mumbai,India,APAC,Bastian,Seafood,1,9300,132060.0,14.2,38,0.045,0.04,4.1,0,Watch
+Mumbai,India,APAC,Theobroma,Bakery,1,460,4572.4,9.94,34,0.04,0.06,3.6,1,Fix
+Mumbai,India,APAC,Café Madras,South Indian,1,24800,299336.0,12.07,32,0.028,0.03,4.4,0,Invest
+Mumbai,India,APAC,Mahesh Lunch Home,Seafood,1,7400,110334.0,14.91,53,0.12,0.08,3.4,0,Fix
+Mumbai,India,APAC,Social Bandra,Casual,1,20400,333132.0,16.33,30,0.018,0.02,4.6,0,Invest
+Mumbai,India,APAC,Yauatcha,Chinese,1,10050,142710.0,14.2,38,0.045,0.04,4.1,0,Watch
+Mumbai,India,APAC,Highway Gomantak,Goan,1,560,5566.4,9.94,34,0.04,0.06,3.6,1,Fix
+Mumbai,India,APAC,Toit House Mumbai,Pub food,1,25800,311406.0,12.07,31,0.028,0.03,4.4,0,Invest
+Mumbai,India,APAC,Gajalee,Seafood,1,7800,116298.0,14.91,52,0.12,0.08,3.4,0,Fix
+Mumbai,India,APAC,Burma Burma,Burmese,1,22400,365792.0,16.33,31,0.018,0.02,4.6,0,Invest
+New York,United States,US & Canada,Joe's Pizza,Pizza,1,7000,308700.0,44.1,48,0.12,0.08,3.4,0,Fix
+New York,United States,US & Canada,Carbone,Italian,1,18400,888720.0,48.3,29,0.018,0.02,4.6,0,Invest
+New York,United States,US & Canada,Shake Shack Madison,Burgers,1,9300,390600.0,42.0,38,0.045,0.04,4.1,0,Watch
+New York,United States,US & Canada,Xi'an Famous Foods,Chinese,1,460,13524.0,29.4,34,0.04,0.06,3.6,1,Fix
+New York,United States,US & Canada,Prince Street Pizza,Pizza,1,24800,885360.0,35.7,32,0.028,0.03,4.4,0,Invest
+New York,United States,US & Canada,Los Tacos No.1,Mexican,1,7400,326340.0,44.1,53,0.12,0.08,3.4,0,Fix
+New York,United States,US & Canada,Katz's Delicatessen,Deli,1,20400,985320.0,48.3,30,0.018,0.02,4.6,0,Invest
+New York,United States,US & Canada,Momofuku Noodle Bar,Ramen,1,10050,422100.0,42.0,38,0.045,0.04,4.1,0,Watch
+New York,United States,US & Canada,Russ & Daughters,Jewish,1,560,16464.0,29.4,34,0.04,0.06,3.6,1,Fix
+New York,United States,US & Canada,Superiority Burger,Vegetarian,1,25800,921060.0,35.7,31,0.028,0.03,4.4,0,Invest
+New York,United States,US & Canada,The Halal Guys,Halal,1,7800,343980.0,44.1,52,0.12,0.08,3.4,0,Fix
+New York,United States,US & Canada,Ippudo Westside,Ramen,1,22400,1081920.0,48.3,31,0.018,0.02,4.6,0,Invest
+London,United Kingdom,EMEA,Dishoom Covent Garden,Indian,1,7000,283010.0,40.43,48,0.12,0.08,3.4,0,Fix
+London,United Kingdom,EMEA,Padella,Italian,1,18400,814568.0,44.27,29,0.018,0.02,4.6,0,Invest
+London,United Kingdom,EMEA,Franco Manca Brixton,Pizza,1,9300,358050.0,38.5,38,0.045,0.04,4.1,0,Watch
+London,United Kingdom,EMEA,Honest Burgers,Burgers,1,460,12397.0,26.95,34,0.04,0.06,3.6,1,Fix
+London,United Kingdom,EMEA,Bao Soho,Taiwanese,1,24800,811704.0,32.73,32,0.028,0.03,4.4,0,Invest
+London,United Kingdom,EMEA,The Palomar,Middle Eastern,1,7400,299182.0,40.43,53,0.12,0.08,3.4,0,Fix
+London,United Kingdom,EMEA,Wagamama,Asian,1,20400,903108.0,44.27,30,0.018,0.02,4.6,0,Invest
+London,United Kingdom,EMEA,Nando's Camden,Portuguese,1,10050,386925.0,38.5,38,0.045,0.04,4.1,0,Watch
+London,United Kingdom,EMEA,The Breakfast Club,Brunch,1,560,15092.0,26.95,34,0.04,0.06,3.6,1,Fix
+London,United Kingdom,EMEA,Kerbisher & Malt,Fish,1,25800,844434.0,32.73,31,0.028,0.03,4.4,0,Invest
+London,United Kingdom,EMEA,Hoppers,Sri Lankan,1,7800,315354.0,40.43,52,0.12,0.08,3.4,0,Fix
+London,United Kingdom,EMEA,Flat Iron,Steak,1,22400,991648.0,44.27,31,0.018,0.02,4.6,0,Invest
+São Paulo,Brazil,LatAm,A Casa do Porco,Brazilian,1,7000,213150.0,30.45,48,0.12,0.08,3.4,0,Fix
+São Paulo,Brazil,LatAm,Mocotó,Northeastern,1,18400,613640.0,33.35,29,0.018,0.02,4.6,0,Invest
+São Paulo,Brazil,LatAm,Bella Paulista,Cafe,1,9300,269700.0,29.0,38,0.045,0.04,4.1,0,Watch
+São Paulo,Brazil,LatAm,Templo da Carne,Steak,1,460,9338.0,20.3,34,0.04,0.06,3.6,1,Fix
+São Paulo,Brazil,LatAm,Habib's Augusta,Middle Eastern,1,24800,611320.0,24.65,32,0.028,0.03,4.4,0,Invest
+São Paulo,Brazil,LatAm,Spoleto Paulista,Italian,1,7400,225330.0,30.45,53,0.12,0.08,3.4,0,Fix
+São Paulo,Brazil,LatAm,Jun Sakamoto,Japanese,1,20400,680340.0,33.35,30,0.018,0.02,4.6,0,Invest
+São Paulo,Brazil,LatAm,D.O.M. Express,Contemporary,1,10050,291450.0,29.0,38,0.045,0.04,4.1,0,Watch
+São Paulo,Brazil,LatAm,Madero Steak,Burgers,1,560,11368.0,20.3,34,0.04,0.06,3.6,1,Fix
+São Paulo,Brazil,LatAm,Consulado Mineiro,Mineira,1,25800,635970.0,24.65,31,0.028,0.03,4.4,0,Invest
+São Paulo,Brazil,LatAm,Figueira Rubaiyat,Steak,1,7800,237510.0,30.45,52,0.12,0.08,3.4,0,Fix
+São Paulo,Brazil,LatAm,Origami Sushi,Japanese,1,22400,747040.0,33.35,31,0.018,0.02,4.6,0,Invest
+Tokyo,Japan,APAC,Ichiran Shibuya,Ramen,1,7000,176400.0,25.2,48,0.12,0.08,3.4,0,Fix
+Tokyo,Japan,APAC,Afuri Ebisu,Ramen,1,18400,507840.0,27.6,29,0.018,0.02,4.6,0,Invest
+Tokyo,Japan,APAC,Maisen Aoyama,Tonkatsu,1,9300,223200.0,24.0,38,0.045,0.04,4.1,0,Watch
+Tokyo,Japan,APAC,Uobei Shibuya,Sushi,1,460,7728.0,16.8,34,0.04,0.06,3.6,1,Fix
+Tokyo,Japan,APAC,Tsuta,Ramen,1,24800,505920.0,20.4,32,0.028,0.03,4.4,0,Invest
+Tokyo,Japan,APAC,Gonpachi,Izakaya,1,7400,186480.0,25.2,53,0.12,0.08,3.4,0,Fix
+Tokyo,Japan,APAC,Sushi Dai,Sushi,1,20400,563040.0,27.6,30,0.018,0.02,4.6,0,Invest
+Tokyo,Japan,APAC,Menya Saimi,Ramen,1,10050,241200.0,24.0,38,0.045,0.04,4.1,0,Watch
+Tokyo,Japan,APAC,Torikizoku,Yakitori,1,560,9408.0,16.8,34,0.04,0.06,3.6,1,Fix
+Tokyo,Japan,APAC,CoCo Ichibanya,Curry,1,25800,526320.0,20.4,31,0.028,0.03,4.4,0,Invest
+Tokyo,Japan,APAC,Ginza Kagari,Ramen,1,7800,196560.0,25.2,52,0.12,0.08,3.4,0,Fix
+Tokyo,Japan,APAC,Kura Sushi,Sushi,1,22400,618240.0,27.6,31,0.018,0.02,4.6,0,Invest
+Los Angeles,United States,US & Canada,Howlin' Ray's,Fried chicken,1,7000,294000.0,42.0,48,0.12,0.08,3.4,0,Fix
+Los Angeles,United States,US & Canada,Guelaguetza,Oaxacan,1,18400,846400.0,46.0,29,0.018,0.02,4.6,0,Invest
+Los Angeles,United States,US & Canada,Night + Market,Thai,1,9300,372000.0,40.0,38,0.045,0.04,4.1,0,Watch
+Los Angeles,United States,US & Canada,Republique,French,1,460,12880.0,28.0,34,0.04,0.06,3.6,1,Fix
+Los Angeles,United States,US & Canada,Grand Central Tacos,Mexican,1,24800,843200.0,34.0,32,0.028,0.03,4.4,0,Invest
+Los Angeles,United States,US & Canada,In-N-Out Westwood,Burgers,1,7400,310800.0,42.0,53,0.12,0.08,3.4,0,Fix
+Los Angeles,United States,US & Canada,Tsujita LA,Ramen,1,20400,938400.0,46.0,30,0.018,0.02,4.6,0,Invest
+Los Angeles,United States,US & Canada,Sqirl,Cafe,1,10050,402000.0,40.0,38,0.045,0.04,4.1,0,Watch
+Los Angeles,United States,US & Canada,Bestia,Italian,1,560,15680.0,28.0,34,0.04,0.06,3.6,1,Fix
+Los Angeles,United States,US & Canada,Hae Jang Chon,Korean,1,25800,877200.0,34.0,31,0.028,0.03,4.4,0,Invest
+Paris,France,EMEA,L'As du Fallafel,Falafel,1,7000,264600.0,37.8,48,0.12,0.08,3.4,0,Fix
+Paris,France,EMEA,Breizh Café,Crepes,1,18400,761760.0,41.4,29,0.018,0.02,4.6,0,Invest
+Paris,France,EMEA,Pink Mamma,Italian,1,9300,334800.0,36.0,38,0.045,0.04,4.1,0,Watch
+Paris,France,EMEA,Frenchie To Go,Casual,1,460,11592.0,25.2,34,0.04,0.06,3.6,1,Fix
+Paris,France,EMEA,Septime La Cave,Wine bar,1,24800,758880.0,30.6,32,0.028,0.03,4.4,0,Invest
+Paris,France,EMEA,Du Pain et Des Idées,Bakery,1,7400,279720.0,37.8,53,0.12,0.08,3.4,0,Fix
+Paris,France,EMEA,Clamato,Seafood,1,20400,844560.0,41.4,30,0.018,0.02,4.6,0,Invest
+Paris,France,EMEA,Holybelly,Brunch,1,10050,361800.0,36.0,38,0.045,0.04,4.1,0,Watch
+Paris,France,EMEA,Big Fernand,Burgers,1,560,14112.0,25.2,34,0.04,0.06,3.6,1,Fix
+Paris,France,EMEA,Kodawari Ramen,Ramen,1,25800,789480.0,30.6,31,0.028,0.03,4.4,0,Invest
+Singapore,Singapore,APAC,Tian Tian Hainanese,Chicken rice,1,7000,161700.0,23.1,48,0.12,0.08,3.4,0,Fix
+Singapore,Singapore,APAC,Jumbo Seafood,Seafood,1,18400,465520.0,25.3,29,0.018,0.02,4.6,0,Invest
+Singapore,Singapore,APAC,Liao Fan Hawker Chan,Hawker,1,9300,204600.0,22.0,38,0.045,0.04,4.1,0,Watch
+Singapore,Singapore,APAC,Burnt Ends,BBQ,1,460,7084.0,15.4,34,0.04,0.06,3.6,1,Fix
+Singapore,Singapore,APAC,Ya Kun Kaya Toast,Cafe,1,24800,463760.0,18.7,32,0.028,0.03,4.4,0,Invest
+Singapore,Singapore,APAC,Din Tai Fung,Chinese,1,7400,170940.0,23.1,53,0.12,0.08,3.4,0,Fix
+Singapore,Singapore,APAC,Jumbo Chili Crab,Seafood,1,20400,516120.0,25.3,30,0.018,0.02,4.6,0,Invest
+Singapore,Singapore,APAC,Song Fa Bak Kut Teh,Soup,1,10050,221100.0,22.0,38,0.045,0.04,4.1,0,Watch
+Singapore,Singapore,APAC,A Noodle Story,Noodles,1,560,8624.0,15.4,34,0.04,0.06,3.6,1,Fix
+Singapore,Singapore,APAC,Sunday Folks,Dessert,1,25800,482460.0,18.7,31,0.028,0.03,4.4,0,Invest
+Dubai,United Arab Emirates,EMEA,Al Fanar Restaurant,Emirati,1,7000,242550.0,34.65,48,0.12,0.08,3.4,0,Fix
+Dubai,United Arab Emirates,EMEA,Ravi Restaurant,Pakistani,1,18400,698280.0,37.95,29,0.018,0.02,4.6,0,Invest
+Dubai,United Arab Emirates,EMEA,Zuma Dubai,Japanese,1,9300,306900.0,33.0,38,0.045,0.04,4.1,0,Watch
+Dubai,United Arab Emirates,EMEA,Ravi Karama,Pakistani,1,460,10626.0,23.1,34,0.04,0.06,3.6,1,Fix
+Dubai,United Arab Emirates,EMEA,Logma,Emirati,1,24800,695640.0,28.05,32,0.028,0.03,4.4,0,Invest
+Dubai,United Arab Emirates,EMEA,Operation Falafel,Levantine,1,7400,256410.0,34.65,53,0.12,0.08,3.4,0,Fix
+Dubai,United Arab Emirates,EMEA,The Maine Oyster,Seafood,1,20400,774180.0,37.95,30,0.018,0.02,4.6,0,Invest
+Dubai,United Arab Emirates,EMEA,Comptoir 102,Cafe,1,10050,331650.0,33.0,38,0.045,0.04,4.1,0,Watch
+Dubai,United Arab Emirates,EMEA,Al Ustad Special Kabab,Iranian,1,560,12936.0,23.1,34,0.04,0.06,3.6,1,Fix
+Dubai,United Arab Emirates,EMEA,Jones the Grocer,Cafe,1,25800,723690.0,28.05,31,0.028,0.03,4.4,0,Invest
+Mexico City,Mexico,LatAm,Contramar,Seafood,1,7000,183750.0,26.25,48,0.12,0.08,3.4,0,Fix
+Mexico City,Mexico,LatAm,El Califa,Tacos,1,18400,529000.0,28.75,29,0.018,0.02,4.6,0,Invest
+Mexico City,Mexico,LatAm,Pujol Taqueria,Mexican,1,9300,232500.0,25.0,38,0.045,0.04,4.1,0,Watch
+Mexico City,Mexico,LatAm,Tacos El Paisa,Tacos,1,460,8050.0,17.5,34,0.04,0.06,3.6,1,Fix
+Mexico City,Mexico,LatAm,Rosetta,Italian,1,24800,527000.0,21.25,32,0.028,0.03,4.4,0,Invest
+Mexico City,Mexico,LatAm,Maximo Bistrot,Contemporary,1,7400,194250.0,26.25,53,0.12,0.08,3.4,0,Fix
+Mexico City,Mexico,LatAm,El Vilsito,Tacos,1,20400,586500.0,28.75,30,0.018,0.02,4.6,0,Invest
+Mexico City,Mexico,LatAm,Panadería Rosetta,Bakery,1,10050,251250.0,25.0,38,0.045,0.04,4.1,0,Watch
+Mexico City,Mexico,LatAm,Quintonil Lunch,Mexican,1,560,9800.0,17.5,34,0.04,0.06,3.6,1,Fix
+Mexico City,Mexico,LatAm,Tacos Orinoco,Tacos,1,25800,548250.0,21.25,31,0.028,0.03,4.4,0,Invest

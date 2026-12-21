@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uber Eats Delivery</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/favicon.svg') }}?v=eats61" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=eats61" />
+  <style>
+    .ea-fab {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 90;
+      width: 48px;
+      height: 48px;
+      border: 0;
+      border-radius: 50%;
+      background: #2a2a2a;
+      color: #f3f3f3;
+      font-size: 20px;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+    .ea-chat[hidden] { display: none !important; }
+    .ea-chat {
+      position: fixed;
+      right: 20px;
+      bottom: 80px;
+      z-index: 90;
+      width: 380px;
+      height: 560px;
+      max-width: calc(100vw - 24px);
+      max-height: calc(100vh - 110px);
+      display: flex;
+      flex-direction: column;
+      background: #111;
+      border: 1px solid #2b2b2b;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
+    }
+    .ea-chat__head {
+      flex: 0 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px 18px;
+      background: #1a1a1a;
+      color: #f3f3f3;
+      border-bottom: 1px solid #2b2b2b;
+    }
+    .ea-chat__head strong { display: block; font-size: 16px; }
+    .ea-chat__head span { display: block; margin-top: 3px; font-size: 12px; color: #a1a1a1; }
+    .ea-chat__head button {
+      width: 32px;
+      height: 32px;
+      border: 0;
+      background: transparent;
+      color: #f3f3f3;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .ea-chat__log {
+      flex: 1 1 auto;
+      min-height: 0;
+      min-width: 0;
+      overflow-x: hidden;
+      overflow-y: auto;
+      padding: 16px;
+      background: #111;
+    }
+    .ea-bubble {
+      display: block;
+      width: fit-content;
+      max-width: 86%;
+      margin: 0 0 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .ea-bubble--bot {
+      margin-right: auto;
+      background: #1a1a1a;
+      color: #f3f3f3;
+      border: 1px solid #2b2b2b;
+    }
+    .ea-bubble--user {
+      margin-left: auto;
+      background: #2a2a2a;
+      color: #f3f3f3;
+    }
+    .ea-chat__form {
+      flex: 0 0 auto;
+      display: flex;
+      gap: 8px;
+      padding: 12px 14px 14px;
+      border-top: 1px solid #2b2b2b;
+      background: #111;
+    }
+    .ea-chat__form input {
+      flex: 1 1 auto;
+      min-width: 0;
+      height: 44px;
+      border: 1px solid #333;
+      border-radius: 999px;
+      background: #1a1a1a;
+      color: #fff;
+      padding: 0 16px;
+      font: inherit;
+      outline: none;
+    }
+    .ea-chat__form input:focus { border-color: #8d8d8d; }
+    .ea-suggest {
+      flex: 0 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 0 14px 10px;
+      background: #111;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .ea-suggest button {
+      height: auto;
+      width: auto;
+      max-width: 100%;
+      padding: 6px 10px;
+      border: 1px solid #2b2b2b;
+      border-radius: 999px;
+      background: #1a1a1a;
+      color: #e8e8e8;
+      font-size: 11px;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+    .ea-suggest button:hover {
+      border-color: #8d8d8d;
+      color: #fff;
+    }
+    .ea-chat__form button {
+      width: 44px;
+      height: 44px;
+      border: 0;
+      border-radius: 50%;
+      background: #2a2a2a;
+      color: #f3f3f3;
+      font-size: 16px;
+      cursor: pointer;
+      flex: 0 0 44px;
+    }
+  </style>
+  <script src="{{ url_for('static', filename='js/chart.umd.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='vendor/leaflet.js') }}"></script>
+</head>
+<body data-base="{{ request.script_root }}">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <div>
+        <strong>Uber Eats</strong>
+        <small id="brand-role">GM / All</small>
+      </div>
+    </div>
+
+    <p class="nav-label">Partner role</p>
+    <div class="role-switch" id="role-switch">
+      <button type="button" class="role-btn active" data-role="gm">GM / All</button>
+      <button type="button" class="role-btn" data-role="delivery">Delivery</button>
+      <button type="button" class="role-btn" data-role="courier">Courier</button>
+      <button type="button" class="role-btn" data-role="restaurant">Restaurants</button>
+    </div>
+    <p class="role-hint" id="role-hint">All five decisions. Every partner’s KPIs.</p>
+
+    <p class="nav-label">Navigation</p>
+    <nav class="side-nav">
+      <button class="nav-item active" data-tab="overview">Overview</button>
+      <button class="nav-item" data-tab="insights">Insights</button>
+      <button class="nav-item" data-tab="courier" data-hide="delivery restaurant">Couriers</button>
+      <button class="nav-item" data-tab="delivery" data-hide="courier restaurant">Delivery</button>
+      <button class="nav-item" data-tab="restaurant" data-hide="delivery courier">Restaurants</button>
+      <button class="nav-item" data-tab="map" data-hide="courier restaurant">City Map</button>
+      <button class="nav-item" data-tab="alerts">Alerts <span class="badge" id="alert-badge">0</span></button>
+      <button class="nav-item" data-tab="whatif" data-hide="delivery courier restaurant">What-if</button>
+      <button class="nav-item" data-tab="compare">City compare</button>
+    </nav>
+
+    <p class="nav-label">Quick city</p>
+    <div class="pills" id="quick-cities"></div>
+
+    <p class="nav-label">Favorites</p>
+    <div id="favorites"></div>
+
+    <p class="nav-label">Quick region</p>
+    <div class="pills" id="quick-regions"></div>
+  </aside>
+
+  <div class="app">
+    <div id="error-banner" class="error-banner" hidden></div>
+
+    <section class="filter-card" id="filter-card">
+      <div class="filter-head">
+        <h2>Filters</h2>
+        <p class="card-sub">Applies to every tab immediately. Other pages keep this selection.</p>
+      </div>
+      <div class="filter-grid">
+        <label>Mega region
+          <select id="mega_region"></select>
+        </label>
+        <label>Country
+          <select id="country"></select>
+        </label>
+        <label>City
+          <select id="city"></select>
+        </label>
+        <label>Day of week
+          <select id="day_of_week"></select>
+        </label>
+        <label id="kpi-set-label">KPI set
+          <select id="kpi_set">
+            <option value="overview">Delivery overview</option>
+            <option value="reliability">Reliability</option>
+            <option value="courier">Courier supply</option>
+            <option value="restaurant">Restaurants</option>
+            <option value="value">Value &amp; GMV</option>
+          </select>
+        </label>
+        <label>Date from
+          <input type="date" id="start" />
+        </label>
+        <label>Date to
+          <input type="date" id="end" />
+        </label>
+        <div class="filter-actions">
+          <button type="button" id="reset" class="ghost">Reset</button>
+          <button type="button" id="export-brief" class="ghost">Export briefing</button>
+        </div>
+      </div>
+      <div class="filter-foot">
+        <button type="button" id="save-fav" class="gold">★ Save as Favorite</button>
+        <span id="match-count"></span>
+      </div>
+    </section>
+
+    <div class="scope-bar" id="scope-label">Loading…</div>
+
+    <header class="page-head">
+      <h1 id="page-title">This week</h1>
+      <p id="page-sub">Summary for this filter.</p>
+    </header>
+
+    <main>
+      <section class="panel active" id="panel-overview">
+        <p class="card-sub" id="overview-lead" hidden></p>
+        <ol class="top-issues" id="top-issues"></ol>
+        <p class="pulse-line" id="pulse-line" data-hide="delivery courier restaurant" hidden></p>
+        <div class="objective-grid shot-board" id="objective-cards"></div>
+        <p class="card-sub" data-hide="delivery courier restaurant">Courier supply is on the Couriers tab. Restaurant quality is on the Restaurants tab.</p>
+        <section class="score-wrap score-wrap--thin" id="score-wrap" data-hide="delivery courier restaurant">
+          <div class="score-head">
+            <h2 id="kpi-set-title">KPI scorecards</h2>
+            <p class="card-sub" id="kpi-set-sub">Volume, money, speed, and on-time for this filter.</p>
+          </div>
+          <div class="set-tabs" id="set-tabs"></div>
+          <div class="kpi-grid" id="kpis"></div>
+        </section>
+        <section class="kitchen" id="kitchen-line" hidden data-hide="gm delivery courier restaurant"></section>
+        <section class="proof-details" id="proof-details" data-hide="delivery courier restaurant">
+          <p class="proof-label">Proof / charts</p>
+          <div class="grid proof-grid">
+          <article class="card span-8">
+            <h2 id="ov-h1">Completed orders &amp; GMV</h2>
+            <canvas id="chart-orders-gmv"></canvas>
+          </article>
+          <article class="card span-4">
+            <h2 id="ov-h2">Orders by meal period</h2>
+            <canvas id="chart-meals"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2 id="ov-h3">Average delivery time</h2>
+            <canvas id="chart-atd-late"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2 id="ov-h4">City ranking</h2>
+            <canvas id="chart-cities"></canvas>
+          </article>
+          <article class="card span-12" id="price-value-card" data-hide="courier restaurant">
+            <h2>Basket size by city</h2>
+            <p class="card-sub" id="price-rec">High basket = high-value market. High bookings + low basket = volume market. Do not promo where trips are late and riders are already busy.</p>
+            <canvas id="chart-price-city"></canvas>
+          </article>
+        </div>
+        </section>
+      </section>
+
+      <section class="panel" id="panel-map" data-hide="courier restaurant">
+        <article class="card map-stage">
+          <div class="map-title-row">
+            <div>
+              <h2 id="map-heading">City Map</h2>
+              <p class="card-sub">City pins. Click a pin for city stats.</p>
+            </div>
+            <p class="card-sub" id="map-count"></p>
+          </div>
+          <div class="map-toolbar">
+            <div class="pills" id="map-regions"></div>
+            <label class="map-metric">Heatmap metric
+              <select id="map-metric">
+                <option value="orders">Orders</option>
+                <option value="atd">Delivery time</option>
+                <option value="sla_breach">Late share</option>
+                <option value="utilization" data-hide="delivery restaurant">Courier util</option>
+              </select>
+            </label>
+            <div class="heat-legend"><span>Low</span><i></i><span>High</span></div>
+            <div class="map-status-chips">
+              <span class="status-chip ok">On time</span>
+              <span class="status-chip watch">Watch</span>
+              <span class="status-chip late">Running late</span>
+            </div>
+          </div>
+          <div class="map-split">
+            <div class="map-canvas-wrap">
+              <div id="city-map" class="city-map"></div>
+            </div>
+            <aside class="map-detail" id="map-detail">
+              <p id="map-detail-empty">Click a city pin to see details.</p>
+              <div id="map-detail-body" hidden>
+                <section class="city-ops" id="track-board">
+                  <p class="ops-kicker">City ops</p>
+                  <h2 id="track-place">All cities</h2>
+                  <p id="track-detail">Click a pin for on-time, ATD, and bookings.</p>
+                  <p class="ops-metric"><strong id="track-mins">–</strong> <span id="track-status">On time</span></p>
+                  <div class="track-stats" id="track-stats"></div>
+                </section>
+                <button type="button" id="map-open-city" class="primary">View this city</button>
+              </div>
+            </aside>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel" id="panel-insights">
+        <p class="card-sub" id="insight-lead">Proof behind the decisions.</p>
+        <div class="insight-grid" id="insight-cards"></div>
+        <div class="grid">
+          <article class="card span-6">
+            <h2>First half vs second half</h2>
+            <p class="card-sub" id="split-label">Orders in the first half vs the second half of the date window. Taller is more orders.</p>
+            <canvas id="chart-period"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2>Weekday vs weekend</h2>
+            <p class="card-sub">Orders on weekdays vs weekends. Taller is more orders.</p>
+            <canvas id="chart-weekend"></canvas>
+          </article>
+          <article class="card span-12">
+            <h2>Region scoreboard</h2>
+            <p class="card-sub">Gross bookings by mega region. Taller is more money.</p>
+            <canvas id="chart-region"></canvas>
+          </article>
+          <article class="card span-12" data-hide="restaurant">
+            <h2>SLA by city</h2>
+            <p class="card-sub">Share of orders over 45 minutes. Taller is worse.</p>
+            <canvas id="chart-insights-sla"></canvas>
+          </article>
+          <article class="card span-6 table-card">
+            <h2>Period numbers</h2>
+            <div class="table-wrap">
+              <table id="period-table">
+                <thead>
+                  <tr>
+                    <th>Metric</th>
+                    <th>First half</th>
+                    <th>Second half</th>
+                    <th>Change</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card span-6 table-card">
+            <h2>Weekend numbers</h2>
+            <div class="table-wrap">
+              <table id="weekend-table">
+                <thead>
+                  <tr>
+                    <th>Metric</th>
+                    <th>Weekday</th>
+                    <th>Weekend</th>
+                    <th>Read</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card span-12 table-card">
+            <h2>City health scorecard</h2>
+            <p class="card-sub">Faster and more on-time is better. Columns match the partner role.</p>
+            <div class="table-wrap tall">
+              <table id="scorecard-table">
+                <thead>
+                  <tr>
+                    <th>City</th>
+                    <th>Health</th>
+                    <th>Band</th>
+                    <th>Orders</th>
+                    <th>ATD</th>
+                    <th>SLA</th>
+                    <th>Util.</th>
+                    <th>AOV</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-courier" data-hide="delivery restaurant">
+        <div class="objective-grid shot-board" id="objective-cards-courier"></div>
+        <p class="decision-blurb" id="courier-blurb">If utilization is 78%+ and SLA is elevated, add dinner and weekend hours. If utilization is low and SLA is still high, riders are not the problem.</p>
+        <div class="grid">
+          <article class="card span-8">
+            <h2>Where to put hours</h2>
+            <p class="card-sub">Share of rider hours spent on a trip. Higher means riders have less spare time.</p>
+            <canvas id="chart-util"></canvas>
+          </article>
+          <article class="card span-4">
+            <h2>Trips per online hour</h2>
+            <canvas id="chart-tph"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2>Busy days to staff first</h2>
+            <p class="card-sub">Tall bars are the days to add hours first.</p>
+            <canvas id="chart-dow-util"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2>On-trip vs idle hours</h2>
+            <p class="card-sub">Green is rider hours on a trip, gold is idle hours. Less gold means no spare riders.</p>
+            <canvas id="chart-supply-hours"></canvas>
+          </article>
+          <article class="card span-12 table-card">
+            <h2>Tightest courier markets</h2>
+            <p class="card-sub">Highest share of busy riders in this filter. Add hours here if trips are also late.</p>
+            <div class="table-wrap">
+              <table id="tight-cities-table">
+                <thead>
+                  <tr>
+                    <th>City</th>
+                    <th>Busy %</th>
+                    <th>Hrs / 1k orders</th>
+                    <th>Late %</th>
+                    <th>Mins</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-delivery" data-hide="courier restaurant">
+        <div class="grid">
+          <article class="card span-6">
+            <h2>Delivery time by meal period</h2>
+            <canvas id="chart-atd-meals"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2>Orders by day of week</h2>
+            <canvas id="chart-dow-orders"></canvas>
+          </article>
+          <article class="card span-12">
+            <h2>Average order value</h2>
+            <p class="card-sub">Basket size over time. Do not push GMV in markets that are already late and over-utilized.</p>
+            <canvas id="chart-aov"></canvas>
+          </article>
+          <article class="card span-12">
+            <h2>On-time</h2>
+            <p class="card-sub">Orders over 45 minutes and late-delivery share</p>
+            <canvas id="chart-sla-delivery"></canvas>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-restaurant" data-hide="delivery courier">
+        <div class="objective-grid shot-board" id="objective-cards-restaurant"></div>
+        <p class="card-sub">City coverage is from the production extract.</p>
+        <p class="card-sub" data-hide="gm delivery courier">The restaurant choice list is sample restaurants (illustrative) — not from the production extract.</p>
+        <div class="grid">
+          <article class="card span-12">
+            <h2>Online vs active restaurants</h2>
+            <p class="card-sub">Blue is restaurants open on the app. Green is restaurants that received an order. Gap = coverage waste.</p>
+            <canvas id="chart-rest"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2>Idle restaurants</h2>
+            <p class="card-sub">Share of online restaurants with zero orders that day</p>
+            <canvas id="chart-zero"></canvas>
+          </article>
+          <article class="card span-6">
+            <h2>Restaurant utilization</h2>
+            <p class="card-sub">Share of open kitchens that received an order. Higher is better.</p>
+            <canvas id="chart-rest-util-tab"></canvas>
+          </article>
+          <article class="card span-12 table-card" data-hide="gm delivery courier">
+            <h2>Which restaurants to choose</h2>
+            <p class="card-sub" id="sample-rest-note">Sample restaurants (illustrative) — not from the production extract.</p>
+            <p class="card-sub">Invest / Watch / Review. Sample stores only.</p>
+            <div class="table-wrap tall">
+              <table id="sample-rest-table">
+                <thead>
+                  <tr>
+                    <th>City</th>
+                    <th>Restaurant</th>
+                    <th>Cuisine</th>
+                    <th>Orders</th>
+                    <th>AOV</th>
+                    <th>ATD</th>
+                    <th>SLA</th>
+                    <th>Rating</th>
+                    <th>Segment</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card span-12 table-card">
+            <h2>City restaurant coverage</h2>
+            <p class="card-sub">Production city-level: how many kitchens are working. Idle high means coverage is not converting.</p>
+            <div class="table-wrap tall">
+              <table id="city-table">
+                <thead>
+                  <tr>
+                    <th>City</th>
+                    <th>Orders</th>
+                    <th>Active restaurants</th>
+                    <th>Active / online</th>
+                    <th>Idle</th>
+                    <th>ATD</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-alerts">
+        <div class="grid">
+          <article class="card span-12 table-card">
+            <h2>Alerts</h2>
+            <p class="card-sub">Cities and restaurants that need attention in the current filters.</p>
+            <div id="alert-list" class="insight-grid"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-whatif" data-hide="delivery courier restaurant">
+        <p class="card-sub">Move the levers to see the predicted change on the current filters. These are model estimates from past city-days, not guarantees. Alerts use the same rules as the rest of the dashboard.</p>
+        <div class="grid">
+          <article class="card span-4">
+            <h2>Levers</h2>
+            <label class="sim-lever">Courier supply <output id="sim-supply-val">0%</output>
+              <input type="range" id="sim-supply" min="-30" max="30" step="1" value="0" />
+            </label>
+            <label class="sim-lever">Order demand <output id="sim-demand-val">0%</output>
+              <input type="range" id="sim-demand" min="-30" max="30" step="1" value="0" />
+            </label>
+            <label class="sim-lever">Restaurant coverage <output id="sim-coverage-val">0%</output>
+              <input type="range" id="sim-coverage" min="-30" max="30" step="1" value="0" />
+            </label>
+            <div class="sim-actions">
+              <button type="button" id="sim-run">Run scenario</button>
+              <button type="button" id="sim-reset" class="ghost">Reset</button>
+            </div>
+            <p class="card-sub" id="sim-status">Move a lever to start.</p>
+            <p class="card-sub" id="sim-model"></p>
+          </article>
+          <article class="card span-8">
+            <h2>Metric changes</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Metric</th><th>Now</th><th>Scenario</th><th>Change</th></tr></thead>
+                <tbody id="sim-kpi-body"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card span-6">
+            <h2>Alerts resolved</h2>
+            <div id="sim-resolved" class="insight-grid"></div>
+          </article>
+          <article class="card span-6">
+            <h2>Alerts newly triggered</h2>
+            <div id="sim-added" class="insight-grid"></div>
+          </article>
+          <article class="card span-12 table-card">
+            <h2>City changes</h2>
+            <div class="table-wrap tall">
+              <table>
+                <thead><tr><th>City</th><th>ATD</th><th>SLA breach</th><th>Utilization</th><th>Health</th></tr></thead>
+                <tbody id="sim-city-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-compare">
+        <div class="grid">
+          <article class="card span-12 table-card">
+            <h2>City compare</h2>
+            <p class="card-sub">Pick two cities. The table updates as soon as you change a city.</p>
+            <div class="compare-picks">
+              <label>City A
+                <select id="compare-a"></select>
+              </label>
+              <label>City B
+                <select id="compare-b"></select>
+              </label>
+              <button type="button" id="run-compare" class="primary" hidden>Compare</button>
+            </div>
+            <div class="table-wrap">
+              <table id="compare-table">
+                <thead>
+                  <tr>
+                    <th>Metric</th>
+                    <th id="compare-a-name">City A</th>
+                    <th id="compare-b-name">City B</th>
+                    <th>Winner</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <aside class="ea-chat" id="bot-panel" hidden>
+    <div class="ea-chat__head">
+      <div>
+        <strong>Eats Assistant</strong>
+        <span>Answers only from your KPI &amp; analysis engine</span>
+      </div>
+      <button type="button" id="bot-close" aria-label="Close chat">×</button>
+    </div>
+    <div class="ea-chat__log" id="bot-log"></div>
+    <div class="ea-suggest" id="bot-suggest">
+      <button type="button" data-q="What should we do this week?">This week</button>
+      <button type="button" data-q="Where is GMV at risk?">GMV at risk</button>
+      <button type="button" data-q="Should we promo?">Should we promo?</button>
+      <button type="button" data-q="Where to add hours?">Where to add hours</button>
+      <button type="button" data-q="Slowest city">Slowest city</button>
+      <button type="button" data-q="Weekend">Weekend</button>
+      <button type="button" data-q="Explain SLA">Explain SLA</button>
+    </div>
+    <form class="ea-chat__form" id="bot-form">
+      <input id="bot-input" type="text" placeholder="Ask about SLA, Tokyo, filters..." autocomplete="off" />
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </aside>
+  <button type="button" class="ea-fab" id="bot-toggle" aria-label="Open helper bot">💬</button>
+
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}?v=eats61"></script>
+</body>
+</html>

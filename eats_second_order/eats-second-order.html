@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Uber Eats second-order rate</title>
+  <style>
+    :root { --bg:#f6f5f3; --paper:#fff; --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --bar:#1c1917; --ref:#b45309; --bad:#9f1239; --good:#047857; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 "Segoe UI", Helvetica, Arial, sans-serif; }
+    main { max-width:1080px; margin:0 auto; padding:32px 20px 64px; }
+    h1 { font-size:28px; font-weight:650; margin:0 0 8px; letter-spacing:-0.02em; }
+    h2 { font-size:18px; margin:32px 0 12px; }
+    h3 { font-size:14px; margin:0 0 8px; font-weight:650; }
+    p { margin:0 0 10px; }
+    .muted { color:var(--muted); }
+    .small { font-size:12px; color:var(--muted); }
+    .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:20px 0; }
+    .kpi { background:var(--paper); border:1px solid var(--line); padding:14px 16px; }
+    .kpi b { display:block; font-size:26px; letter-spacing:-0.03em; }
+    .kpi span { color:var(--muted); font-size:12px; }
+    .note { background:#fff7ed; border:1px solid #fed7aa; padding:12px 14px; margin:8px 0 20px; }
+    .toggle { display:flex; gap:8px; align-items:center; margin:8px 0 16px; }
+    button { border:1px solid var(--line); background:var(--paper); padding:6px 12px; font:inherit; cursor:pointer; }
+    button.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .panel { background:var(--paper); border:1px solid var(--line); padding:14px 16px 8px; }
+    .row { display:grid; grid-template-columns:180px 1fr 52px; gap:8px; align-items:center; margin:7px 0; }
+    .track { position:relative; height:10px; background:#f5f5f4; }
+    .fill { height:10px; background:var(--bar); }
+    .ref { position:absolute; top:-3px; bottom:-3px; width:0; border-left:1.5px dashed var(--ref); }
+    table { width:100%; border-collapse:collapse; background:var(--paper); font-size:13px; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { font-size:12px; color:var(--muted); font-weight:600; }
+    td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+    tr.bad td:first-child { box-shadow:inset 3px 0 0 var(--bad); }
+    tr.good td:first-child { box-shadow:inset 3px 0 0 var(--good); }
+    .actions td:nth-child(1) { white-space:nowrap; font-weight:650; width:190px; }
+    @media (max-width:800px) { .kpis, .grid { grid-template-columns:1fr; } .row { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Uber Eats second-order rate</h1>
+  <p>845,807 eaters placed their first completed order in the week of 17–23 Aug 2026. <b>41.9%</b> placed a second completed order within 28 days. 491,310 did not.</p>
+  <p class="small">First orders 17–23 Aug 2026. Second order observed through 21 Sep 2026. A new eater is a customer placing their first completed order.</p>
+  <section class="kpis">
+    <div class="kpi"><b>845,807</b><span>New eaters in the cohort</span></div>
+    <div class="kpi"><b>29.0%</b><span>Second order within 7 days</span></div>
+    <div class="kpi"><b>41.9%</b><span>Second order within 28 days</span></div>
+    <div class="kpi"><b>491,310</b><span>No second order by day 28</span></div>
+  </section>
+  <div class="note"><b>The drop-off is in the first week.</b> Of the eaters who order again by day 28, 69.2% have already done so by day 7. Grocery and other new-vertical first orders repeat more often (46.1% at 28 days) than restaurant first orders (41.6%).</div>
+  <div class="toggle">
+    <span class="small">Chart window</span>
+    <button id="b28" class="active" type="button">28-day rate</button>
+    <button id="b7" type="button">7-day rate</button>
+    <span class="small" id="avg"></span>
+  </div>
+  <div class="grid">
+    <section class="panel"><h3 id="t-device"></h3><div id="c-device"></div></section>
+    <section class="panel"><h3 id="t-pass"></h3><div id="c-pass"></div></section>
+  </div>
+  <div class="grid" style="margin-top:20px">
+    <section class="panel"><h3 id="t-fare"></h3><div id="c-fare"></div></section>
+    <section class="panel"><h3 id="t-ful"></h3><div id="c-ful"></div></section>
+  </div>
+  <section class="panel" style="margin-top:20px">
+    <h3 id="t-del"></h3><div id="c-del"></div>
+    <p class="small">Delivery time is request-to-dropoff on Uber courier trips. No Uber courier time is mostly pickup, merchant delivery, and scheduled orders. Among timed Uber deliveries, 30 minutes or less is 44.5% at 28 days and over 60 minutes is 40.3%.</p>
+  </section>
+  <h2>Geography</h2>
+  <div class="grid">
+    <section class="panel"><h3 id="t-reg"></h3><div id="c-reg"></div></section>
+    <section>
+      <h3>28-day second-order rate, largest countries</h3>
+      <table id="countries"><thead><tr><th>Country</th><th class="num">New eaters</th><th class="num">7-day</th><th class="num">28-day</th><th class="num">Gap vs 41.9%</th></tr></thead><tbody></tbody></table>
+      <p class="small">Gap is percentage points versus the cohort 28-day rate. Countries with at least about 16,000 new eaters in the week.</p>
+    </section>
+  </div>
+
+  <h2>Dataset</h2>
+  <p>Cohort: first completed orders 17–23 Aug 2026. Each row is one segment.</p>
+  <ul>
+    <li><a href="/eats_second_order_dataset.csv">Full dataset (both cuts, 90 rows)</a></li>
+    <li><a href="/eats_second_order_by_product.csv">Product cut: app, fulfillment, category, vertical</a></li>
+    <li><a href="/eats_second_order_by_experience.csv">Experience cut: country, device, fare, Pass, delivery time</a></li>
+  </ul>
+  <p class="small">Columns: segment_type, segment_value, new_eaters, second_7d, second_28d, rate_7d, rate_28d.</p>
+  <h2>What to do</h2>
+  <p class="muted">These gaps overlap. The same eater can be on the web, in Mexico, and without a Pass discount. Treat the Pass gap as a test, not as proof that a discount causes the repeat order.</p>
+  <table class="actions"><thead><tr><th>Priority</th><th>Evidence</th><th>Action</th></tr></thead><tbody>
+    <tr class="bad"><td>1. Pass on the first order</td><td>512,067 new eaters (60.5%) had no Pass discount and a 37.2% 28-day rate. 333,740 with a Pass discount were at 49.1%. Closing that gap is about 61,000 second orders, if the gap is incremental.</td><td>Experiment a first-order Uber One offer or delivery-fee waiver for eaters who are not already members. Judge it on 28-day second completed orders.</td></tr>
+    <tr class="bad"><td>2. Web and Uber-app webview</td><td>Native iPhone is 48.9% and native Android is 46.0%. Uber-app webviews are 38.0% (iOS) and 34.6% (Android). Mobile web is about 23%. These weaker surfaces are 367k new eaters at 34.0% versus 48.1% on the native apps.</td><td>After a web or webview first order, ask for the Eats app install and send the day-2 and day-6 reorder on push or email. The Apple Maps app clip is 5,738 eaters at a 7.2% 28-day rate.</td></tr>
+    <tr><td>3. Mexico and Germany</td><td>Mexico is 72,574 new eaters at 34.1%. Germany is 27,806 at 32.1%. LatAm is 36.7% and APAC is 47.5%. Finland is 59.5%.</td><td>Review Mexico first, then Germany: fees, restaurant coverage, payment failures, and promo depth.</td></tr>
+    <tr><td>4. Pickup and third-party delivery</td><td>Pickup is 44,174 eaters at 28.6%. Third-party delivery is 63,643 at 37.0%. Marketplace delivery is 43.2%.</td><td>Give pickup first-timers a delivery reorder path. For third-party trips, audit late and failed handoffs before a blanket coupon.</td></tr>
+    <tr><td>5. High first-order spend</td><td>Under $15 repeats at 47.8%. $30–50 is 37.8%. $50+ is 32.3%.</td><td>Offer a smaller second basket, not another large-order coupon.</td></tr>
+    <tr><td>6. Fix the scorecard</td><td>Guest checkout is 6,615 eaters and 35 second orders (0.5%). White-label ordering is 3,786 eaters at 2.4%. Credits barely move the rate (42.6% vs 41.9%).</td><td>Keep guest and white-label outside the core KPI. Segment by the device used to order.</td></tr>
+  </tbody></table>
+  <p class="small" style="margin-top:16px">Each week, take every new eater's first completed order and check whether a second order follows within 7 and 28 days. Hold the cohort until day 28 has fully elapsed.</p>
+</main>
+<script>
+const OVERALL = { n: 845807, s7: 245355, s28: 354497 };
+const GROUPS = {
+  device: [["iPhone app",324275,111225,158576],["Android app",119904,38584,55178],["Uber app webview (iOS)",190601,49711,72494],["Uber app webview (Android)",93334,21116,32277],["Mobile web (iOS)",30503,4971,7116],["Mobile web (Android)",19871,3113,4562],["Desktop web",26849,5584,7701],["Orchid web (iOS)",18094,5038,7670]],
+  pass: [["Pass discount on order 1",333740,118532,164033],["No Pass discount",512067,126823,190464]],
+  fare: [["Under $15",262696,91728,125662],["$15-30",313042,89510,132193],["$30-50",170423,42639,64447],["$50+",99622,21475,32191]],
+  ful: [["Marketplace delivery",709287,212363,306164],["Third-party delivery",63643,16198,23541],["Pickup",44174,8386,12646],["Over the top",28577,8383,12119]],
+  del: [["30 min or less",321523,99733,142974],["30-45 min",236448,70007,101182],["45-60 min",108432,31188,45353],["Over 60 min",70932,19667,28567],["No Uber courier time",108472,24760,36421]],
+  reg: [["US & Canada",343633,101223,144812],["EMEA",279472,82480,116034],["LatAm",112617,25522,41382],["APAC",110085,36130,52269]]
+};
+const COUNTRIES = [["United States",309432,90951,129824],["United Kingdom",72824,20904,30719],["Mexico",72574,14699,24751],["Japan",47318,15961,22641],["France",47143,14162,19978],["Canada",36095,10944,15915],["Australia",30107,8314,13151],["Germany",27806,5798,8932],["Spain",25673,7183,9538],["Finland",19778,9258,11770],["South Africa",18432,6067,8359],["Taiwan",16632,6360,8467]];
+const TITLES = { device:"second-order rate by device", pass:"second-order rate by Pass discount", fare:"second-order rate by first-order fare (USD)", ful:"second-order rate by fulfillment", del:"second-order rate by first-order delivery time", reg:"second-order rate by mega region" };
+let horizon = "28d";
+function rate(row) { const num = horizon === "7d" ? row[2] : row[3]; return Math.round((num / row[1]) * 1000) / 10; }
+function fmt(n) { return n.toLocaleString("en-US"); }
+function draw(id, rows) {
+  const avg = rate(["all", OVERALL.n, OVERALL.s7, OVERALL.s28]);
+  document.getElementById("c-" + id).innerHTML = rows.map((row) => {
+    const r = rate(row);
+    return '<div class="row"><span>' + row[0] + '</span><div class="track"><div class="fill" style="width:' + r + '%"></div><div class="ref" style="left:' + avg + '%"></div></div><span>' + r.toFixed(1) + '%</span></div>';
+  }).join("");
+  document.getElementById("t-" + id).textContent = (horizon === "7d" ? "7-day " : "28-day ") + TITLES[id];
+}
+function render() {
+  const avg = rate(["all", OVERALL.n, OVERALL.s7, OVERALL.s28]);
+  document.getElementById("avg").textContent = "Cohort average " + avg.toFixed(1) + "%";
+  document.getElementById("b28").classList.toggle("active", horizon === "28d");
+  document.getElementById("b7").classList.toggle("active", horizon === "7d");
+  Object.keys(GROUPS).forEach((id) => draw(id, GROUPS[id]));
+}
+document.getElementById("b28").onclick = () => { horizon = "28d"; render(); };
+document.getElementById("b7").onclick = () => { horizon = "7d"; render(); };
+const body = document.querySelector("#countries tbody");
+COUNTRIES.forEach((c) => {
+  const r7 = Math.round((c[2] / c[1]) * 1000) / 10;
+  const r28 = Math.round((c[3] / c[1]) * 1000) / 10;
+  const gap = Math.round((r28 - 41.9) * 10) / 10;
+  const cls = gap <= -5 ? "bad" : gap >= 5 ? "good" : "";
+  const sign = gap > 0 ? "+" : "";
+  body.insertAdjacentHTML("beforeend", '<tr class="' + cls + '"><td>' + c[0] + '</td><td class="num">' + fmt(c[1]) + '</td><td class="num">' + r7.toFixed(1) + '%</td><td class="num">' + r28.toFixed(1) + '%</td><td class="num">' + sign + gap.toFixed(1) + ' pp</td></tr>');
+});
+render();
+</script>
+</body>
+</html>

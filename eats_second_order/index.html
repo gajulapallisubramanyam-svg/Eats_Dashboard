@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weak-group picture | New-eater return board</title>
+  <style>
+    :root {
+      --sidebar: #1b4338;
+      --sidebar-text: #f4f8f4;
+      --sidebar-dim: #c5ddd2;
+      --active: #e0a106;
+      --page: #f3f6f2;
+      --ink: #17332c;
+      --muted: #5c6e66;
+      --line: #e2ebe4;
+      --card-line: #e4c56a;
+      --accent: #c4890a;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body { font-family: "Avenir Next", "Segoe UI", sans-serif; color: var(--ink); background: var(--page); }
+    .app { display: flex; min-height: 100%; }
+    aside {
+      width: 248px; flex: 0 0 248px; background: var(--sidebar); color: var(--sidebar-text);
+      display: flex; flex-direction: column; padding: 28px 18px 16px;
+    }
+    .brand { font-size: 16px; font-weight: 700; line-height: 1.25; padding: 0 8px 16px; }
+    nav { display: flex; flex-direction: column; gap: 2px; }
+    nav button {
+      display: flex; align-items: center; gap: 10px; text-align: left; border: 0; border-left: 3px solid transparent;
+      background: transparent; color: var(--sidebar-dim); padding: 10px 10px; cursor: pointer; font: inherit; font-size: 14px;
+    }
+    nav button svg { width: 16px; height: 16px; flex: 0 0 16px; }
+    nav button.active { background: rgba(255,255,255,0.06); color: var(--active); border-left-color: var(--active); font-weight: 650; }
+    .foot { margin-top: auto; color: #b9a4c4; font-size: 12px; line-height: 1.35; padding: 16px 8px 0; }
+    main { flex: 1; min-width: 0; padding: 26px 28px 40px; }
+    h1 { margin: 0 0 4px; font-size: 22px; font-weight: 650; }
+    .sub { margin: 0 0 4px; color: var(--muted); font-size: 14px; max-width: 760px; }
+    .legend { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+    .legend b.ink { color: var(--ink); }
+    .legend b.accent { color: var(--accent); }
+    .filterbar {
+      background: var(--white); border-radius: 14px; padding: 12px 14px;
+      display: flex; align-items: flex-end; gap: 14px; margin-bottom: 16px; flex-wrap: wrap;
+    }
+    .filterbar label { flex: 0 0 200px; }
+    .filterbar label { font-size: 11px; letter-spacing: 0.08em; color: #5c6e66; font-weight: 700; display: flex; flex-direction: column; gap: 6px; }
+    select, .refresh {
+      font: inherit; color: var(--ink); background: var(--white); border: 1px solid #ddd4e0; border-radius: 10px; padding: 10px 12px;
+    }
+    .refresh {
+      width: auto; cursor: pointer; background: var(--sidebar); color: var(--white); border-color: var(--sidebar);
+      border-radius: 999px; padding: 8px 16px; font-weight: 650;
+    }
+    .lift {
+      flex: 1; min-width: 240px; display: flex; align-items: center; gap: 10px;
+      background: #f4f1e6; border-radius: 12px; padding: 8px 12px;
+    }
+    .lift span { font-weight: 650; white-space: nowrap; }
+    .lift input { flex: 1; accent-color: var(--accent); }
+    .lift b { color: var(--accent); min-width: 42px; text-align: right; }
+    .section { margin: 8px 0 10px; font-size: 12px; letter-spacing: 0.08em; color: #5c6e66; font-weight: 750; }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 8px; }
+    .card {
+      background: var(--white); border: 1.5px solid var(--card-line); border-radius: 12px; padding: 10px 12px 8px;
+    }
+    .card-label { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; letter-spacing: 0.03em; color: #5c6e66; font-weight: 650; }
+    .info { position: relative; width: 15px; height: 15px; border-radius: 50%; border: 1px solid #8aa396; background: #fff; color: #3d524a; font-size: 10px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; font-style: normal; cursor: help; flex: 0 0 15px; }
+    .info .tip {
+      display: none; position: absolute; z-index: 4; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%);
+      width: 220px; padding: 8px 10px; border-radius: 6px; background: #1b2a26; color: #fff;
+      font-size: 11px; font-weight: 650; letter-spacing: 0.03em; line-height: 1.35; text-transform: uppercase;
+    }
+    .info:hover .tip, .info:focus .tip { display: block; }
+    .card-value { margin-top: 4px; font-size: 20px; font-weight: 650; }
+    .card-value.accent { color: var(--accent); }
+    .insights, .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 8px; }
+    .chart svg { display: block; width: 100%; height: auto; margin-top: 8px; }
+    .steps { margin: 0; padding-left: 18px; color: var(--muted); }
+    .steps li { margin: 6px 0; }
+    .gloss-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+    .gloss-tabs button { border: 1px solid var(--line); background: var(--white); border-radius: 999px; padding: 6px 12px; cursor: pointer; font: inherit; }
+    .gloss-tabs button.on { background: var(--sidebar); color: var(--white); border-color: var(--sidebar); }
+    tr.on td { background: #f8f3e4; }
+    .insight h2, .chart h2 { margin: 0 0 6px; font-size: 16px; }
+    .insight p, .chart p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+    .pair { display: grid; gap: 8px; margin-top: 12px; }
+    .pair-row { display: grid; grid-template-columns: 64px 1fr 52px; gap: 8px; align-items: center; font-size: 13px; }
+    .track { height: 10px; background: #e7efe8; border-radius: 99px; }
+    .track i { display: block; height: 10px; border-radius: 99px; }
+    .track i.actual { background: var(--ink); }
+    .track i.lift { background: var(--accent); }
+    .sheet { background: var(--white); border-radius: 16px; padding: 8px 12px 12px; border: 1px solid var(--line); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-size: 12px; font-weight: 700; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    td.accent { color: var(--accent); font-weight: 700; }
+    .stack { display: flex; flex-direction: column; gap: 12px; }
+    .bot-btn {
+      position: fixed; left: 16px; bottom: 16px; z-index: 30;
+      width: 56px; height: 56px; padding: 0; border: 0; border-radius: 50%;
+      background: var(--sidebar); color: #fff; cursor: pointer;
+      display: grid; place-items: center;
+      box-shadow: 0 6px 16px rgba(23, 51, 44, 0.28);
+    }
+    .bot-btn svg { width: 32px; height: 32px; display: block; }
+    .bot-panel {
+      position: fixed; left: 16px; bottom: 84px; z-index: 30;
+      width: 320px; height: 440px; max-height: calc(100vh - 90px);
+      display: flex; flex-direction: column; background: #fff;
+      border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+    }
+    .bot-panel[hidden] { display: none; }
+    .bot-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; background: var(--sidebar); color: #fff; }
+    .bot-head strong { font-size: 14px; font-weight: 650; }
+    .bot-head button { border: 0; background: transparent; color: #fff; font-size: 18px; cursor: pointer; }
+    .bot-log { flex: 1; overflow: auto; padding: 12px; background: #f7faf8; }
+    .bot-msg { max-width: 92%; margin: 0 0 8px; padding: 8px 10px; border-radius: 10px; font-size: 13px; line-height: 1.4; white-space: pre-wrap; }
+    .bot-msg.bot { background: #fff; border: 1px solid var(--line); }
+    .bot-msg.me { margin-left: auto; background: #e7f2ec; }
+    .bot-suggest { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 12px 8px; background: #f7faf8; }
+    .bot-suggest button { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 4px 8px; font: inherit; font-size: 11px; cursor: pointer; }
+    .bot-form { display: flex; gap: 6px; padding: 10px; border-top: 1px solid var(--line); }
+    .bot-form input { flex: 1; border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; font: inherit; font-size: 13px; }
+    .bot-form button { border: 0; border-radius: 999px; background: var(--accent); color: #fff; padding: 8px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+    @media (max-width: 900px) {
+      .app { flex-direction: column; }
+      aside { width: auto; flex-basis: auto; }
+      .cards, .insights, .charts { grid-template-columns: 1fr; }
+      .card-value { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside>
+      <div class="brand">New-eater<br>Return<br>Board</div>
+      <nav id="nav"></nav>
+      <div class="foot">New-eater return board</div>
+    </aside>
+    <main id="main"></main>
+  </div>
+  <button class="bot-btn" id="bot-open" type="button" aria-label="Ask the board" title="Ask the board">
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <path fill="currentColor" d="M10 8h22a8 8 0 0 1 8 8v10a8 8 0 0 1-8 8H22l-8 7v-7h-4a8 8 0 0 1-8-8V16a8 8 0 0 1 8-8z"/>
+      <circle cx="17" cy="21" r="2.2" fill="#1b4338"/>
+      <circle cx="24" cy="21" r="2.2" fill="#1b4338"/>
+      <circle cx="31" cy="21" r="2.2" fill="#1b4338"/>
+    </svg>
+  </button>
+  <section class="bot-panel" id="bot-panel" hidden>
+    <div class="bot-head"><strong>Board assistant</strong><button id="bot-close" type="button" aria-label="Close">×</button></div>
+    <div class="bot-log" id="bot-log"></div>
+    <div class="bot-suggest" id="bot-suggest"></div>
+    <form class="bot-form" id="bot-form">
+      <input id="bot-input" type="text" placeholder="Ask about the second-order rate" autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </section>
+  <script>
+
+const ROWS = [
+      ["fulfillment_type","DELIVERY",709287,212363,306164],
+      ["fulfillment_type","DELIVERY_THIRD_PARTY",63643,16198,23541],
+      ["fulfillment_type","PICKUP",44174,8386,12646],
+      ["fulfillment_type","DELIVERY_OVER_THE_TOP",28577,8383,12119],
+      ["fulfillment_type","DINE_IN",126,25,27],
+      ["order_category","DEFAULT",767521,219623,318973],
+      ["order_category","GROCERY",63961,21521,29460],
+      ["order_category","RDI",10538,4153,5972],
+      ["order_category","WHITELABEL_ONLINE_ORDERING",3786,58,92],
+      ["originating_app","UNKNOWN",807429,233365,336781],
+      ["originating_app","ORCHID",23424,6477,9907],
+      ["originating_app","POSTMATES",14954,5513,7809],
+      ["overall","all",845807,245355,354497],
+      ["vertical","restaurant",781725,223785,324965],
+      ["vertical","new_vertical",64082,21570,29532],
+      ["country","United States",309432,90951,129824],
+      ["country","United Kingdom",72824,20904,30719],
+      ["country","Mexico",72574,14699,24751],
+      ["country","Japan",47318,15961,22641],
+      ["country","France",47143,14162,19978],
+      ["country","Canada",36095,10944,15915],
+      ["country","Australia",30107,8314,13151],
+      ["country","Germany",27806,5798,8932],
+      ["country","Spain",25673,7183,9538],
+      ["country","Finland",19778,9258,11770],
+      ["country","South Africa",18432,6067,8359],
+      ["country","Taiwan (ROC)",16632,6360,8467],
+      ["country","Poland",16501,4310,6038],
+      ["country","Chile",13985,2888,4730],
+      ["country","Portugal",13284,4123,5472],
+      ["country","Belgium",9056,2475,3700],
+      ["country","Argentina",8895,3369,5042],
+      ["country","Netherlands",6729,1535,2096],
+      ["country","New Zealand",6507,1848,2730],
+      ["country","Sri Lanka",6218,2152,3018],
+      ["country","Switzerland",5990,1355,2139],
+      ["country","Kenya",4561,1872,2218],
+      ["country","Ireland",4227,1422,1983],
+      ["country","Costa Rica",3627,787,1345],
+      ["country","Sweden",3423,842,1224],
+      ["country","Dominican Republic",3372,1001,1441],
+      ["country","Ecuador",3308,768,1210],
+      ["country","India",3303,1495,2262],
+      ["country","Denmark",2697,782,1202],
+      ["country","El Salvador",1468,268,443],
+      ["country","Guatemala",1362,314,479],
+      ["country","Panama",1318,399,544],
+      ["country","Brazil",814,357,470],
+      ["credits","no_credits",802519,232371,336053],
+      ["credits","used_credits",43288,12984,18444],
+      ["delivery_time","le_30min",321523,99733,142974],
+      ["delivery_time","30_to_45min",236448,70007,101182],
+      ["delivery_time","no_uber_delivery_time",108472,24760,36421],
+      ["delivery_time","45_to_60min",108432,31188,45353],
+      ["delivery_time","over_60min",70932,19667,28567],
+      ["device","iphone",324275,111225,158576],
+      ["device","helix-webview-nava-ios",190601,49711,72494],
+      ["device","android",119904,38584,55178],
+      ["device","helix-webview-nava-android",93334,21116,32277],
+      ["device","web-mobile-ios",30503,4971,7116],
+      ["device","web-desktop",26849,5584,7701],
+      ["device","web-mobile-android",19871,3113,4562],
+      ["device","orchid-web-eats-ios",18094,5038,7670],
+      ["device","UNKNOWN",9806,3889,5651],
+      ["device","eats-app-clip-apple-maps",5738,229,412],
+      ["device","orchid-web-eats-android",5330,1439,2237],
+      ["device","Dashboard",741,267,325],
+      ["fare_bucket","15_to_30",313042,89510,132193],
+      ["fare_bucket","under_15",262696,91728,125662],
+      ["fare_bucket","30_to_50",170423,42639,64447],
+      ["fare_bucket","50_plus",99622,21475,32191],
+      ["guest","signed_in",839192,245320,354462],
+      ["guest","guest",6615,35,35],
+      ["mega_region","US & Canada",343633,101223,144812],
+      ["mega_region","EMEA",279472,82480,116034],
+      ["mega_region","LatAm",112617,25522,41382],
+      ["mega_region","APAC",110085,36130,52269],
+      ["merchant_type","MERCHANT_TYPE_RESTAURANT",776755,222140,322768],
+      ["merchant_type","MERCHANT_TYPE_GROCERY",34592,12344,16798],
+      ["merchant_type","MERCHANT_TYPE_CONVENIENCE",19184,6392,8632],
+      ["merchant_type","MERCHANT_TYPE_RETAIL",5824,1738,2401],
+      ["merchant_type","MERCHANT_TYPE_LIQUOR",3975,1296,1754],
+      ["merchant_type","MERCHANT_TYPE_PHARMACY",3610,894,1389],
+      ["merchant_type","MERCHANT_TYPE_SPECIALTY_FOOD",674,179,269],
+      ["merchant_type","MERCHANT_TYPE_PET_SUPPLY",502,119,173],
+      ["pass_discount","no_pass_discount",512067,126823,190464],
+      ["pass_discount","pass_discount",333740,118532,164033],
+      ["schedule","asap",810779,236090,340778],
+      ["schedule","scheduled",35028,9265,13719]
+    ].map(([segment_type, segment_value, new_eaters, second_7d, second_28d]) => ({
+      segment_type, segment_value, new_eaters, second_7d, second_28d
+    }));
+
+    const LABELS = {
+      DELIVERY: "Uber delivery",
+      DELIVERY_THIRD_PARTY: "Third-party delivery",
+      PICKUP: "Pickup",
+      DELIVERY_OVER_THE_TOP: "Over-the-top delivery",
+      DINE_IN: "Dine-in",
+      no_pass_discount: "No Pass discount",
+      pass_discount: "Pass discount",
+      under_15: "Under $15",
+      "15_to_30": "$15–30",
+      "30_to_50": "$30–50",
+      "50_plus": "$50+",
+      le_30min: "30 min or less",
+      "30_to_45min": "30–45 min",
+      "45_to_60min": "45–60 min",
+      over_60min: "Over 60 min",
+      no_uber_delivery_time: "No Uber delivery time",
+      iphone: "iPhone",
+      android: "Android",
+      "helix-webview-nava-ios": "Helix webview, iOS",
+      "helix-webview-nava-android": "Helix webview, Android",
+      "web-mobile-ios": "Mobile web, iOS",
+      "web-mobile-android": "Mobile web, Android",
+      "web-desktop": "Desktop web",
+      "orchid-web-eats-ios": "Orchid web, iOS",
+      "orchid-web-eats-android": "Orchid web, Android",
+      "eats-app-clip-apple-maps": "App clip, Apple Maps",
+      UNKNOWN: "Unknown",
+      no_credits: "No credits",
+      used_credits: "Used credits",
+      signed_in: "Signed in",
+      guest: "Guest",
+      asap: "ASAP",
+      scheduled: "Scheduled",
+      restaurant: "Restaurant",
+      new_vertical: "New vertical",
+      MERCHANT_TYPE_RESTAURANT: "Restaurant",
+      MERCHANT_TYPE_GROCERY: "Grocery",
+      MERCHANT_TYPE_CONVENIENCE: "Convenience",
+      MERCHANT_TYPE_RETAIL: "Retail",
+      MERCHANT_TYPE_LIQUOR: "Liquor",
+      MERCHANT_TYPE_PHARMACY: "Pharmacy",
+      MERCHANT_TYPE_SPECIALTY_FOOD: "Specialty food",
+      MERCHANT_TYPE_PET_SUPPLY: "Pet supply",
+      DEFAULT: "Default",
+      GROCERY: "Grocery",
+      RDI: "RDI",
+      WHITELABEL_ONLINE_ORDERING: "Whitelabel ordering",
+      ORCHID: "Orchid",
+      POSTMATES: "Postmates"
+    };
+
+        const PAGES = [
+      ["guide", "Start here"],
+      ["current", "Picture today"],
+      ["drivers", "Rate what-if"],
+      ["scenario", "Weak-group picture"],
+      ["defs", "Name list"]
+    ];
+
+    const overall = ROWS.find((r) => r.segment_type === "overall");
+    const OVERALL_28 = overall.second_28d / overall.new_eaters;
+
+    function byType(type) { return ROWS.filter((r) => r.segment_type === type); }
+    function find(type, value) { return byType(type).find((r) => r.segment_value === value); }
+    function label(value) { return LABELS[value] || value; }
+    function pct(n) { return (n * 100).toFixed(1) + "%"; }
+    function num(n) { return Math.round(n).toLocaleString("en-US"); }
+    function rate28(r) { return r.second_28d / r.new_eaters; }
+    function rate7(r) { return r.second_7d / r.new_eaters; }
+    function lifted(rate, lift) { return rate * (1 + lift / 100); }
+    function pp(n) {
+      const v = (n * 100).toFixed(1);
+      return (n > 0 ? "+" : "") + v + " pp";
+    }
+
+    function params() {
+      const q = new URLSearchParams(location.search);
+      const page = PAGES.some(([id]) => id === q.get("page")) ? q.get("page") : "scenario";
+      let lift = parseInt(q.get("lift") || "14", 10);
+      if (!Number.isFinite(lift)) lift = 14;
+      lift = Math.max(0, Math.min(40, lift));
+      return { page, region: q.get("region") || "All", country: q.get("country") || "All", lift };
+    }
+    function writeParams(next) {
+      const q = new URLSearchParams();
+      q.set("page", next.page);
+      q.set("region", next.region);
+      q.set("country", next.country);
+      q.set("lift", String(next.lift));
+      history.replaceState(null, "", "?" + q.toString());
+    }
+    function scopeSlice(state) {
+      if (state.country !== "All") return find("country", state.country) || overall;
+      if (state.region !== "All") return find("mega_region", state.region) || overall;
+      return overall;
+    }
+    function scopeName(state) {
+      if (state.country !== "All") return state.country;
+      if (state.region !== "All") return state.region;
+      return "All new eaters";
+    }
+
+    function head(title, sub, legend) {
+      return `<h1>${title}</h1><p class="sub">${sub}</p><p class="legend">${legend}</p>`;
+    }
+    function card(name, value, accent, tip) {
+      const safe = String(tip).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+      return `<article class="card"><div class="card-label">${name}<i class="info" tabindex="0">i<span class="tip">${safe}</span></i></div><div class="card-value${accent ? " accent" : ""}">${value}</div></article>`;
+    }
+    function cards(items) {
+      return `<div class="cards">${items.map(([name, value, accent, tip]) => card(name, value, accent, tip)).join("")}</div>`;
+    }
+
+    function filters(state, withLift) {
+      const regions = byType("mega_region").map((r) => `<option value="${r.segment_value}">${r.segment_value}</option>`).join("");
+      const countries = byType("country").map((r) => r.segment_value).sort((a, b) => a.localeCompare(b))
+        .map((n) => `<option value="${n}">${n}</option>`).join("");
+      const lift = withLift
+        ? `<div class="lift"><span>Repeat-rate lift</span><input id="lift" type="range" min="0" max="30" value="${state.lift}" /><b>${state.lift}%</b></div>`
+        : "";
+      return `<div class="filterbar">
+        <label>REGION<select id="region"><option value="All">All Regions</option>${regions}</select></label>
+        <label>COUNTRY<select id="country"><option value="All">All Countries</option>${countries}</select></label>
+        ${lift}
+        <button class="refresh" id="refresh" type="button">Refresh</button>
+      </div>`;
+    }
+
+    function lineChart(title, caption, cats, left, right) {
+      const W = 560, H = 220, L = 42, R = right ? 46 : 16, T = 16, B = 36;
+      const iw = W - L - R, ih = H - T - B;
+      const maxL = Math.max(...left.data, 0.01);
+      const maxR = right ? Math.max(...right.data, 1) : 1;
+      const x = (i) => L + (cats.length === 1 ? iw / 2 : (i / (cats.length - 1)) * iw);
+      const yOf = (v, max) => T + ih - (v / max) * ih;
+      const path = (data, max) => data.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${yOf(v, max).toFixed(1)}`).join(" ");
+      const dots = (data, max, color) => data.map((v, i) => `<circle cx="${x(i).toFixed(1)}" cy="${yOf(v, max).toFixed(1)}" r="3.4" fill="${color}"/>`).join("");
+      const labels = cats.map((c, i) => `<text x="${x(i).toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#5c6e66">${c}</text>`).join("");
+      const rightPath = right
+        ? `<path d="${path(right.data, maxR)}" fill="none" stroke="#c4890a" stroke-width="2.2" stroke-dasharray="5 4"/>${dots(right.data, maxR, "#c4890a")}<text x="${W - 8}" y="14" text-anchor="end" font-size="11" fill="#c4890a">${right.name}</text>`
+        : "";
+      return `<article class="card chart"><h2>${title}</h2><p>${caption}</p><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}">
+        <line x1="${L}" y1="${T + ih}" x2="${L + iw}" y2="${T + ih}" stroke="#e2ebe4"/>
+        <text x="8" y="14" font-size="11" fill="#17332c">${left.name}</text>
+        <path d="${path(left.data, maxL)}" fill="none" stroke="#17332c" stroke-width="2.2"/>
+        ${dots(left.data, maxL, "#17332c")}
+        ${rightPath}
+        ${labels}
+      </svg></article>`;
+    }
+
+    function liftCurve(lift) {
+      const cats = [0, 5, 10, 15, 20, 25, 30];
+      const data = cats.map((n) => cohortAt(n) * 100);
+      const W = 560, H = 220, L = 42, R = 16, T = 16, B = 36;
+      const iw = W - L - R, ih = H - T - B;
+      const max = Math.max(...data, OVERALL_28 * 100) + 4;
+      const min = Math.min(...data, OVERALL_28 * 100) - 2;
+      const x = (n) => L + (n / 30) * iw;
+      const y = (v) => T + ih - ((v - min) / (max - min)) * ih;
+      const path = cats.map((n, i) => `${i ? "L" : "M"}${x(n).toFixed(1)},${y(cohortAt(n) * 100).toFixed(1)}`).join(" ");
+      const yToday = y(OVERALL_28 * 100);
+      const ySel = y(cohortAt(lift) * 100);
+      const labels = cats.map((n) => `<text x="${x(n).toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#5c6e66">${n}%</text>`).join("");
+      return `<article class="card chart"><h2>Cohort day-28 rate as the lift rises</h2><p>Forest line is today's ${pct(OVERALL_28)}. Gold dot is the ${lift}% lift you picked. Only the no-Pass group moves.</p><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Cohort day-28 rate as the lift rises">
+        <line x1="${L}" y1="${T + ih}" x2="${L + iw}" y2="${T + ih}" stroke="#e2ebe4"/>
+        <line x1="${L}" y1="${yToday.toFixed(1)}" x2="${L + iw}" y2="${yToday.toFixed(1)}" stroke="#17332c" stroke-dasharray="4 4"/>
+        <path d="${path}" fill="none" stroke="#17332c" stroke-width="2.2"/>
+        <line x1="${x(lift).toFixed(1)}" y1="${T}" x2="${x(lift).toFixed(1)}" y2="${T + ih}" stroke="#e4c56a"/>
+        <circle cx="${x(lift).toFixed(1)}" cy="${ySel.toFixed(1)}" r="5" fill="#c4890a"/>
+        ${labels}
+        <text x="8" y="14" font-size="11" fill="#17332c">Day-28 rate</text>
+      </svg></article>`;
+    }
+
+    function noPass() { return find("pass_discount", "no_pass_discount"); }
+    function passRow() { return find("pass_discount", "pass_discount"); }
+    function cohortAt(lift) {
+      const weak = noPass();
+      const held = passRow();
+      return (weak.new_eaters * lifted(rate28(weak), lift) + held.second_28d) / overall.new_eaters;
+    }
+    function extraOrders(lift) {
+      return noPass().new_eaters * rate28(noPass()) * (lift / 100);
+    }
+
+    function pageScenario(state) {
+      const lift = state.lift;
+      const weak = noPass();
+      const high = find("fare_bucket", "50_plus");
+      const fare = ["under_15", "15_to_30", "30_to_50", "50_plus"].map((id) => find("fare_bucket", id));
+      const speed = ["le_30min", "30_to_45min", "45_to_60min", "over_60min"].map((id) => find("delivery_time", id));
+      const fareLabels = ["Under $15", "$15–30", "$30–50", "$50+"];
+      const speedLabels = ["≤30m", "30–45m", "45–60m", "60m+"];
+      return head(
+        "Weak-group picture",
+        "The two weak groups today, and what the repeat-rate lift does to them.",
+        `Forest = actual rate &nbsp; <b class="accent">Gold = after the lift</b> &nbsp;|&nbsp; ${scopeName(state)}`
+      ) + filters(state, true) +
+        `<div class="section">PASS GAP</div>` +
+        cards([
+          ["NO-PASS DAY-28 RATE", pct(rate28(weak)), false, "Share of no-Pass first orders that return within 28 days"],
+          ["NO-PASS EATERS", num(weak.new_eaters), false, "New eaters with no Pass discount"],
+          ["NO-PASS DAY-28 AFTER LIFT", pct(lifted(rate28(weak), lift)), true, "Same group if the rate rises by the slider percent"]
+        ]) +
+        `<div class="section">FARE GAP</div>` +
+        cards([
+          ["$50+ DAY-28 RATE", pct(rate28(high)), false, "Share of $50+ first orders that return within 28 days"],
+          ["$50+ EATERS", num(high.new_eaters), false, "New eaters whose first fare is $50 or more"],
+          ["$50+ DAY-28 AFTER LIFT", pct(lifted(rate28(high), lift)), true, "Same group if the rate rises by the slider percent"]
+        ]) +
+        `<div class="section">IN PLAIN WORDS</div>` +
+        `<div class="insights">
+          <article class="card insight"><h2>Pass gap</h2><p>No Pass returns at ${pct(rate28(weak))}. Pass returns at ${pct(rate28(passRow()))}. A ${lift}% lift takes no-Pass to ${pct(lifted(rate28(weak), lift))} and adds about ${num(extraOrders(lift))} second orders.</p></article>
+          <article class="card insight"><h2>Fare gap</h2><p>A $50+ first order returns at ${pct(rate28(high))}. Under $15 returns at ${pct(rate28(fare[0]))}. The line falls as the first fare rises.</p></article>
+        </div>` +
+        `<div class="section">HOW THE RATE MOVES</div>` +
+        `<div class="charts">
+          ${lineChart("Day-28 rate by first fare", "Solid line is the 28-day return rate. Dashed line is new eaters.", fareLabels, { name: "Day-28 %", data: fare.map((r) => rate28(r) * 100) }, { name: "Eaters", data: fare.map((r) => r.new_eaters) })}
+          ${lineChart("Day-28 rate by delivery time", "Solid line is the 28-day return rate. Dashed line is new eaters.", speedLabels, { name: "Day-28 %", data: speed.map((r) => rate28(r) * 100) }, { name: "Eaters", data: speed.map((r) => r.new_eaters) })}
+        </div>`;
+    }
+
+    function pageCurrent(state) {
+      const slice = scopeSlice(state);
+      const regionName = state.region === "All" ? "All Regions" : state.region;
+      const countryName = state.country === "All" ? "All Countries" : state.country;
+      const fare = ["under_15", "15_to_30", "30_to_50", "50_plus"].map((id) => find("fare_bucket", id));
+      const speed = ["le_30min", "30_to_45min", "45_to_60min", "over_60min"].map((id) => find("delivery_time", id));
+      const big = byType("country").slice().sort((a, b) => b.new_eaters - a.new_eaters).slice(0, 8);
+      return head(
+        "Picture today",
+        "What the second-order rate looks like before any lift.",
+        `Region: <b class="ink">${regionName}</b> &nbsp;|&nbsp; Country: <b class="ink">${countryName}</b>`
+      ) + filters(state, false) +
+        `<div class="section">28-DAY PICTURE</div>` +
+        cards([
+          ["NEW EATERS", num(slice.new_eaters), false, "People in this filter on their first order"],
+          ["DAY-7 RETURN", pct(rate7(slice)), false, "Share who order again within 7 days"],
+          ["DAY-28 RETURN", pct(rate28(slice)), false, "Share who order again within 28 days"],
+          ["NO SECOND ORDER", pct(1 - rate28(slice)), true, "Share still gone at day 28"],
+          ["PASS DAY-28", pct(rate28(passRow())), false, "Full-file rate when the first order had Pass"],
+          ["NO-PASS DAY-28", pct(rate28(noPass())), true, "Full-file rate with no Pass discount"]
+        ]) +
+        `<div class="section">IN PLAIN WORDS</div>` +
+        `<div class="insights">
+          <article class="card insight"><h2>Most second orders are early</h2><p>${pct(overall.second_7d / overall.second_28d)} of people who return by day 28 have already returned by day 7. ${scopeName(state)} is at ${pct(rate28(slice))} on day 28.</p></article>
+          <article class="card insight"><h2>The weak cut is no Pass</h2><p>Pass is ${pct(rate28(passRow()))}. No Pass is ${pct(rate28(noPass()))}, and that group is ${num(noPass().new_eaters)} eaters. A higher first fare also returns less often.</p></article>
+        </div>` +
+        `<div class="section">LINES TO READ</div>` +
+        `<div class="charts">
+          ${lineChart("Return rate by first fare", "Solid is day 28. Dashed is day 7. Both are percents, so they share one scale.", ["Under $15", "$15–30", "$30–50", "$50+"], { name: "Day 28", data: fare.map((r) => rate28(r) * 100) }, { name: "Day 7", data: fare.map((r) => rate7(r) * 100) })}
+          ${lineChart("Return rate in the largest countries", "Solid is day 28 for the eight countries with the most new eaters.", big.map((r) => r.segment_value.split(" ")[0]), { name: "Day 28", data: big.map((r) => rate28(r) * 100) })}
+        </div>` +
+        lineChart("Return rate by delivery time", "Solid is day 28. Dashed is day 7.", ["≤30m", "30–45m", "45–60m", "60m+"], { name: "Day 28", data: speed.map((r) => rate28(r) * 100) }, { name: "Day 7", data: speed.map((r) => rate7(r) * 100) });
+    }
+
+    function pageDrivers(state) {
+      const lift = state.lift;
+      const levels = [5, 10, 14, 15, 20, 25];
+      if (!levels.includes(lift)) levels.push(lift);
+      levels.sort((a, b) => a - b);
+      const body = levels.map((n) => {
+        const on = n === lift ? "on" : "";
+        const beat = cohortAt(n) > OVERALL_28;
+        return `<tr class="${on}"><td>${n}%${n === lift ? " selected" : ""}</td><td class="num">${pct(lifted(rate28(noPass()), n))}</td><td class="num">${num(extraOrders(n))}</td><td class="num">${pct(cohortAt(n))}</td><td>${beat ? "Yes, above today" : "No, not above today"}</td></tr>`;
+      }).join("");
+      return head(
+        "Rate what-if",
+        "How many extra second orders you get if the no-Pass rate rises by the lift you pick.",
+        `Forest line = today ${pct(OVERALL_28)} &nbsp; <b class="accent">Gold dot = the lift you picked</b>`
+      ) + filters(state, true) +
+        `<div class="section">AT ${lift}% LIFT</div>` +
+        cards([
+          ["TODAY'S DAY-28 RATE", pct(OVERALL_28), false, "All new eaters, before any lift"],
+          ["NO-PASS AFTER LIFT", pct(lifted(rate28(noPass()), lift)), true, "No-Pass day-28 rate after the slider"],
+          ["COHORT AFTER LIFT", pct(cohortAt(lift)), true, "All new eaters if only the no-Pass rate moves"],
+          ["EXTRA SECOND ORDERS", num(extraOrders(lift)), false, "Added 28-day returns from the no-Pass group"],
+          ["PASS STAYS AT", pct(rate28(passRow())), false, "Pass is not changed by the slider"],
+          ["STILL SHORT OF PASS", pp(rate28(passRow()) - lifted(rate28(noPass()), lift)), true, "How far the lifted no-Pass rate remains from Pass"]
+        ]) +
+        `<div class="section">IN PLAIN WORDS</div>` +
+        `<div class="insights">
+          <article class="card insight"><h2>What ${lift}% does</h2><p>No-Pass moves from ${pct(rate28(noPass()))} to ${pct(lifted(rate28(noPass()), lift))}. The whole cohort moves from ${pct(OVERALL_28)} to ${pct(cohortAt(lift))}. That is about ${num(extraOrders(lift))} more second orders.</p></article>
+          <article class="card insight"><h2>What the slider does not do</h2><p>Pass, a fare under $15, and the native app stay at their actual rates. This is arithmetic on the file, not a forecast.</p></article>
+        </div>` +
+        `<div class="charts">${liftCurve(lift)}</div>` +
+        `<div class="section">EVERY LIFT STEP</div>` +
+        `<div class="sheet"><table><thead><tr><th>Lift</th><th class="num">No-Pass day 28</th><th class="num">Extra second orders</th><th class="num">Cohort day 28</th><th>Above today?</th></tr></thead><tbody>${body}</tbody></table></div>`;
+    }
+
+    function pageGuide() {
+      return head("Start here", "How to read the board, and what each page is for.", "Forest is an actual rate. Gold is the lift you choose.") +
+        `<div class="stack">
+          <article class="card insight"><h2>The filters</h2><ul class="steps"><li>Region and Country change the scorecards on Picture today.</li><li>Repeat-rate lift is only on Rate what-if and Weak-group picture. It starts at 14%.</li><li>Pass, fare, and device charts always use the full file.</li></ul></article>
+          <article class="card insight"><h2>The lines</h2><ul class="steps"><li>A solid forest line is the day-28 return rate.</li><li>A dashed gold line on the same chart is the day-7 rate, or new eaters when the caption says so.</li><li>On Rate what-if, the gold dot is the lift you picked. The flat forest line is today's 41.9%.</li></ul></article>
+          <article class="card insight"><h2>How to use it</h2><ul class="steps"><li>Read Picture today.</li><li>Move the lift on Rate what-if.</li><li>Check the two weak groups on Weak-group picture.</li><li>Look up a name on Name list.</li></ul></article>
+        </div>`;
+    }
+
+    function pageDefs() {
+      const rows = [
+        ["New eaters", "Actual", "People in the file on their first order.", "Count of rows in the segment"],
+        ["Day-7 return", "Actual", "Share who place another order within 7 days.", "Second orders by day 7 / new eaters"],
+        ["Day-28 return", "Actual", "Share who place another order within 28 days.", "Second orders by day 28 / new eaters"],
+        ["No second order", "Actual", "Share with no second order by day 28.", "1 − day-28 return"],
+        ["No-Pass day-28", "Actual", "Day-28 return when the first order had no Pass discount.", "190,464 / 512,067"],
+        ["After lift", "Lift", "The actual weak rate multiplied by 1 plus the slider percent.", "37.2% × 1.14 = 42.4% at a 14% lift"],
+        ["Extra second orders", "Lift", "Added returns if only the no-Pass rate rises.", "No-Pass eaters × no-Pass rate × lift"],
+        ["Cohort after lift", "Lift", "All new eaters if Pass stays put and no-Pass rises.", "(Lifted no-Pass orders + Pass orders) / 845,807"]
+      ];
+      return head("Name list", "What each number means, and whether it is from the file or from the lift.", "Forest = actual &nbsp; <b class=\"accent\">Gold = lift</b> &nbsp;|&nbsp; Source: eats_second_order_dataset.csv") +
+        `<div class="sheet"><table><thead><tr><th>Name</th><th>Kind</th><th>Meaning</th><th>How it is counted</th></tr></thead><tbody>${rows.map(([n, k, m, f]) => `<tr><td><b>${n}</b></td><td class="${k === "Lift" ? "accent" : ""}">${k}</td><td>${m}</td><td>${f}</td></tr>`).join("")}</tbody></table></div>`;
+    }
+
+
+    const ICONS = {
+      guide: "",
+      current: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12V7l5-3 5 3v5"/><path d="M6.5 12V9h3v3"/></svg>',
+      drivers: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12l4-4 2.5 2.5L14 4"/></svg>',
+      scenario: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="8" width="3" height="5"/><rect x="6.5" y="5" width="3" height="8"/><rect x="11" y="3" width="3" height="10"/></svg>',
+      defs: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 2.5h6.5L13 5v8.5H4z"/><path d="M10 2.5V5h3"/></svg>'
+    };
+
+    function render() {
+      const state = params();
+      document.getElementById("nav").innerHTML = PAGES.map(([id, name]) =>
+        `<button type="button" data-page="${id}" class="${id === state.page ? "active" : ""}">${ICONS[id]}<span>${name}</span></button>`
+      ).join("");
+      const views = { guide: pageGuide, current: pageCurrent, drivers: pageDrivers, scenario: pageScenario, defs: pageDefs };
+      document.getElementById("main").innerHTML = views[state.page](state);
+      document.title = PAGES.find(([id]) => id === state.page)[1] + " | New-eater return board";
+      const region = document.getElementById("region");
+      const country = document.getElementById("country");
+      if (region) region.value = state.region;
+      if (country) country.value = state.country;
+      const onFilter = () => {
+        const next = params();
+        next.region = region.value;
+        next.country = country.value;
+        const lift = document.getElementById("lift");
+        if (lift) next.lift = parseInt(lift.value, 10);
+        writeParams(next);
+        render();
+      };
+      if (region) region.addEventListener("change", onFilter);
+      if (country) country.addEventListener("change", onFilter);
+      const lift = document.getElementById("lift");
+      if (lift) lift.addEventListener("input", onFilter);
+      const refresh = document.getElementById("refresh");
+      if (refresh) refresh.addEventListener("click", render);
+    }
+
+    document.getElementById("nav").addEventListener("click", (event) => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      const next = params();
+      next.page = button.dataset.page;
+      writeParams(next);
+      render();
+    });
+    render();
+
+    function answer(raw) {
+      const q = raw.toLowerCase();
+      const weak = noPass();
+      const held = passRow();
+      const high = find("fare_bucket", "50_plus");
+      const low = find("fare_bucket", "under_15");
+      const asked = q.match(/(\d+)\s*%/);
+      const lift = asked ? Math.max(0, Math.min(40, parseInt(asked[1], 10))) : params().lift;
+      const country = byType("country").find((r) => q.includes(r.segment_value.toLowerCase()));
+      const go = (page) => { const next = params(); next.page = page; writeParams(next); render(); };
+
+      if (/open|show|go to|take me/.test(q) && /picture|today|current/.test(q)) { go("current"); return "Opened Picture today. That page is the current 28-day rate, before any lift."; }
+      if (/open|show|go to|take me/.test(q) && /what-if|what if|lift|slider/.test(q)) { go("drivers"); return "Opened Rate what-if. Move the slider to scale only the no-Pass rate."; }
+      if (/open|show|go to|take me/.test(q) && /weak|pass gap|fare/.test(q)) { go("scenario"); return "Opened Weak-group picture. The two rows are no Pass and a $50+ first fare."; }
+      if (/open|show|go to|take me/.test(q) && /start|guide|how to read/.test(q)) { go("guide"); return "Opened Start here."; }
+      if (/open|show|go to|take me/.test(q) && /name|gloss|defin/.test(q)) { go("defs"); return "Opened Name list."; }
+
+      if (/present|slide|say this|pitch/.test(q)) {
+        return "Use six beats. 1) 845,807 new eaters, and 58.1% have no second order by day 28. 2) When a return happens, 69.2% of those returns are already in by day 7. 3) No Pass is the weak group: 37.2% versus 49.1% with Pass. 4) A $50+ first fare is 32.3%; a late delivery only moves the rate a few points. 5) Do not buy retention with another first-order credit. 6) Test a second-order offer or a short Pass trial, and judge it on the 28-day rate.";
+      }
+      if (/solution|recommend|what should|what do we|next test|fix/.test(q)) {
+        return "Keep a first-order offer only to acquire the customer. For retention, test a second-order offer or a short Eats Pass trial for people with no Pass discount, a $30+ first fare, or a web checkout. Judge that test on the 28-day second-order rate.";
+      }
+      if (/problem|why|what is wrong|drop/.test(q) && !country) {
+        return "The problem is a low second order, not a slow fade. Of 845,807 new eaters, 41.9% order again by day 28 and 58.1% do not. The large weak group is no Pass discount: 512,067 eaters at 37.2%, against 49.1% with Pass.";
+      }
+      if (country) {
+        return country.segment_value + " has " + num(country.new_eaters) + " new eaters. Day 7 is " + pct(rate7(country)) + ". Day 28 is " + pct(rate28(country)) + ", which is " + pp(rate28(country) - OVERALL_28) + " versus the overall 41.9%.";
+      }
+      if (/pass/.test(q)) {
+        return "Pass day-28 is " + pct(rate28(held)) + " on " + num(held.new_eaters) + " eaters. No Pass is " + pct(rate28(weak)) + " on " + num(weak.new_eaters) + " eaters. A " + lift + "% lift would take no-Pass to " + pct(lifted(rate28(weak), lift)) + " and the full cohort to " + pct(cohortAt(lift)) + ". Pass itself does not move.";
+      }
+      if (/fare|\$50|price|basket|expensive/.test(q)) {
+        return "Under $15 returns at " + pct(rate28(low)) + ". A first fare of $50 or more returns at " + pct(rate28(high)) + " on " + num(high.new_eaters) + " eaters. The rate steps down as the first fare rises.";
+      }
+      if (/late|deliver|speed|minute/.test(q)) {
+        const fast = find("delivery_time", "le_30min");
+        const slow = find("delivery_time", "over_60min");
+        return "Delivery time is a small gap. 30 minutes or less is " + pct(rate28(fast)) + ". Over 60 minutes is " + pct(rate28(slow)) + ". That is not the main reason people skip the second order.";
+      }
+      if (/credit/.test(q)) {
+        const used = find("credits", "used_credits");
+        const none = find("credits", "no_credits");
+        return "Credits barely matter. With credits the day-28 rate is " + pct(rate28(used)) + ". Without credits it is " + pct(rate28(none)) + ".";
+      }
+      if (/web|iphone|android|device|app/.test(q)) {
+        const phone = find("device", "iphone");
+        const web = find("device", "web-mobile-ios");
+        return "iPhone day-28 is " + pct(rate28(phone)) + ". Mobile web on iOS is " + pct(rate28(web)) + ". Native checkout comes back more often than mobile web.";
+      }
+      if (/lift|slider|what if|what-if|14/.test(q)) {
+        return "At a " + lift + "% lift, only the no-Pass rate is scaled. It moves from " + pct(rate28(weak)) + " to " + pct(lifted(rate28(weak), lift)) + ". The cohort moves from " + pct(OVERALL_28) + " to " + pct(cohortAt(lift)) + ", about " + num(extraOrders(lift)) + " extra second orders. This is arithmetic on the file, not a forecast.";
+      }
+      if (/metric|day 28|day-28|day 7|overall|how many/.test(q)) {
+        return "There are " + num(overall.new_eaters) + " new eaters. Day 7 is " + pct(rate7(overall)) + ". Day 28 is " + pct(OVERALL_28) + ". No second order by day 28 is " + pct(1 - OVERALL_28) + ". Day 28 is the number to judge.";
+      }
+      return "I can answer from this board: the problem, the Pass gap, fare, delivery time, a country, the lift, or the presentation. Try “what is the solution?” or “how is Mexico doing?”";
+    }
+
+    const botLog = document.getElementById("bot-log");
+    const botPanel = document.getElementById("bot-panel");
+    function botSay(text, who) {
+      const line = document.createElement("div");
+      line.className = "bot-msg " + who;
+      line.textContent = text;
+      botLog.appendChild(line);
+      botLog.scrollTop = botLog.scrollHeight;
+    }
+    const chatTurns = [];
+    async function botAsk(text) {
+      const clean = text.trim();
+      if (!clean) return;
+      botSay(clean, "me");
+      const hold = document.createElement("div");
+      hold.className = "bot-msg bot";
+      hold.textContent = "…";
+      botLog.appendChild(hold);
+      botLog.scrollTop = botLog.scrollHeight;
+      const state = params();
+      chatTurns.push({ role: "user", content: clean });
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            messages: chatTurns.slice(-12),
+            page: state.page,
+            region: state.region,
+            country: state.country,
+            lift: state.lift
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.reply) throw new Error("no reply");
+        hold.textContent = data.reply;
+        chatTurns.push({ role: "assistant", content: data.reply });
+      } catch (err) {
+        const local = answer(clean);
+        hold.textContent = local;
+        chatTurns.push({ role: "assistant", content: local });
+      }
+      botLog.scrollTop = botLog.scrollHeight;
+    }
+    document.getElementById("bot-open").addEventListener("click", () => {
+      botPanel.hidden = !botPanel.hidden;
+      if (!botPanel.hidden && !botLog.childElementCount) {
+        botSay("Ask me about the second-order rate, a country, the lift, or how to present this.", "bot");
+      }
+    });
+    document.getElementById("bot-close").addEventListener("click", () => { botPanel.hidden = true; });
+    document.getElementById("bot-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const input = document.getElementById("bot-input");
+      botAsk(input.value);
+      input.value = "";
+    });
+    ["What is the problem?", "What is the solution?", "Explain Pass", "Presentation"].forEach((label) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = label;
+      button.addEventListener("click", () => botAsk(label));
+      document.getElementById("bot-suggest").appendChild(button);
+    });
+  </script>
+</body>
+</html>
